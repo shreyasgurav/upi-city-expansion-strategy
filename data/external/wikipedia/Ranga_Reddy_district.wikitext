@@ -1,0 +1,224 @@
+{{Use dmy dates|date=February 2020}}
+{{Use Indian English|date=February 2020}}
+{{Infobox settlement
+| name = Ranga Reddy district
+| official_name = 
+| other_name = 
+| native_name = 
+| type = [[List of districts in Telangana|District of Telangana]]
+| image = {{Photomontage
+| photo1a      = Outer ring road for multi-purpose transportation.jpg
+| photo2a      = |thumb|susnet at lake
+| photo2b      = Gopuram at Chilkur Temple1.jpg
+| photo3a      = Gandipet1.jpg
+| photo3b      = Indian Airlines VT-SCF at Rajiv Gandhi Airport, Jan 2012 (2).jpg
+| spacing      = 2
+| color_border = white
+| color        = black
+| size         = 280
+| foot_montage = '''Clockwise from top:'''<br />[[Outer Ring Road, Hyderabad|Outer Ring Road]], [[Chilkoor Balaji Temple]], [[Rajiv Gandhi International Airport]], [[Osman Sagar|View of Osman Sagar]], Residential buildings at [[Miyapur]]
+}}
+| nickname = '''RR District'''
+| image_map = Ranga Reddy in Telangana (India).svg
+| image_map1 = {{maplink |frame=yes
+|frame-width=225 |frame-height=225 |frame-align=center
+|text= '''Ranga Reddy district'''
+|type=shape |id=Q15388
+|stroke-colour=#C60C30
+|stroke-width=2
+|title= Ranga Reddy district of Telangana
+|type2=line|id2=Q677037|stroke-width2=1|stroke-colour2=#0000ff|title2=Telangana
+}}
+| map_alt = 
+| map_caption = Location in Telangana
+| coordinates = {{coord|17.3|78.1|display= inline,title}}
+| subdivision_type = Country
+| subdivision_name = {{IND}}
+| subdivision_type1 = [[States and territories of India|State]]
+| subdivision_name1 = {{seal|Telangana}}
+| subdivision_type2 = [[Headquarters]]
+| subdivision_name2 = [[Kongara Kalan]] Village, [[Ibrahimpatnam, Ranga Reddy district|Ibrahimpatnam Mandal]]
+| subdivision_type3 = [[List of mandals in Telangana|Mandals]]
+| subdivision_name3 = 27
+| subdivision_type4 = Revenue Divisions
+| subdivision_name4 = 5
+| established_title = Established
+| established_date = 15 August 1978
+| established_title1 = Reorganisation
+| established_date1 = 11 October 2016
+| founder = [[Government of Telangana]]
+| named_for = [[K. V. Ranga Reddy]]
+| government_type = Zilla Parishad (Zilla Panchayat) or District Administration
+| governing_body = Ranga Reddy Zilla Parishad (Panchayat)
+| leader_title1 = District Election Commissioner and [[District Collector]]
+| leader_name1 = Sri. C. Narayana Reddy I.A.S
+| unit_pref = Metric
+| area_footnotes = 
+| area_total_km2 = 5031
+| area_rank = 
+| elevation_footnotes = 
+| elevation_m = 
+| population_footnotes = 
+| population_total = 2446265
+| population_as_of = 2011
+| population_rank = 2nd
+| population_density_km2 = 486
+| population_demonym = 
+| demographics_type1 = Languages
+| demographics1_title1 = Official
+| demographics1_info1 = [[Telugu language|Telugu]]
+| time_zone1 = [[Indian Standard Time|IST]]
+| utc_offset1 = +5:30
+| postal_code_type = [[Postal Index Number|PIN]]
+| postal_code = 500 0XX, 501 5XX, 501 2XX, 501 1XX, 509 3XX
+| area_code_type = Telephone code
+| area_code = 91-, 040, 08413, 08414, 08417
+| registration_plate = TG–07<ref>{{cite web|title=District Codes|url=http://www.transport.telangana.gov.in/html/registration-districtcodes.html|publisher=Government of Telangana Transport Department|access-date=4 September 2014}}</ref>
+| custom_label_sec1 = Nominal GDP (2022-23)
+| custom_data_sec1 = {{INRConvert|283419.12|c|year=2022|mode=historical}} <ref>url=https://www.telangana.gov.in/wp-content/uploads/2024/07/Telangana-Socio-Economic-Outlook-2024.pdf</ref>
+| custom_label1_sec1 = Per Capita Income (2022-23)
+| custom_data1_sec1 = {{INRConvert|946862|year=2022|mode=historical}}
+| website = {{URL|http://rangareddy.telangana.gov.in/}}
+| population_urban = 1,420,152
+| population_rural = 1,026,113
+}}
+
+'''Ranga Reddy district''' is a district in the [[Indian state]] of [[Telangana]]. The district headquarters is located at [[Kongara Kalan]] Village, [[Ibrahimpatnam, Ranga Reddy district|Ibrahimpatnam Mandal]].<ref name="clc">{{cite web |title=Collectorate |url=https://rangareddy.telangana.gov.in/collectorate/ |website=Ranga Reddy district |access-date=19 September 2021}}</ref><ref name="district">{{cite web|title=Rangareddy district|url=http://newdistrictsformation.telangana.gov.in/uploads/gos-circulars/1476130761931250.Rangareddy.pdf|website=New Districts Formation Portal|publisher=Government of Telangana|access-date=26 March 2017|archive-url=https://web.archive.org/web/20161013221458/http://newdistrictsformation.telangana.gov.in/uploads/gos-circulars/1476130761931250.Rangareddy.pdf|archive-date=13 October 2016}}</ref> The district was named after the former deputy chief minister of the [[United Andhra Pradesh]], [[K. V. Ranga Reddy]].<ref name="new">{{cite news|title=Ranga Reddy district set to shrink|url=https://www.thehindu.com/news/cities/Hyderabad/Ranga-Reddy-district-set-to-shrink/article15422990.ece|archive-url=https://web.archive.org/web/20220117185403/https://www.thehindu.com/news/cities/Hyderabad/Ranga-Reddy-district-set-to-shrink/article15422990.ece|url-status=live|archive-date=17 January 2022|access-date=3 October 2016|work=The Hindu|date=3 October 2016|url-access=limited|language=en-IN}}</ref> The district shares boundaries with [[Nalgonda district|Nalgonda]], [[Yadadri Bhuvanagiri|Yadadri]], [[Hyderabad district, India|Hyderabad]], [[Medchal–Malkajgiri]], [[Nagarkurnool district|Nagarkurnool]], [[Mahabubnagar district|Mahabubnagar]], [[Sangareddy district|Sangareddy]] and [[Vikarabad district|Vikarabad]] districts.
+
+== History ==
+ 
+=== Dynasties ===
+Chronological order of kingdoms who ruled Rangareddy and Hyderabad regions is as follows:<ref>{{Cite book |last=Sunkireddy |first=Narayan Reddy |title=Telangana Charitra |publisher=Telangana Prachuranalu |year=2016 |location=Hyderabad |language=Telugu}}</ref>
+# [[ Nanda Empire|Nandas]]
+# [[ Maurya Empire|Mauryas]]
+# [[ Satavahana dynasty|Satavahanas]]
+# [[ Andhra Ikshvaku|Ikshvakus]]
+# [[Vakataka dynasty|Vakatakas]]
+# [[Vishnukundina dynasty|Vishnukundinas]]
+# [[Chalukya dynasty|Badami Chalukyas]]
+# [[Rashtrakuta dynasty|Rashtrakutas]]
+# [[Western Chalukya Empire|Kalyani Chalukyas]]
+# [[Kakatiya dynasty|Kakatiyas]]
+# [[Delhi Sultanate|Delhi Sultanate (Khilji & Tughlaq dynasties)]]
+# [[Musunuri Nayakas]]
+# [[Recherla Nayakas|Recherla Padmanayakas (Rachakonda & Devarakonda Velamas)]]
+# [[Bahmani Sultanate|Bahamanis]]
+# [[Qutb Shahi dynasty|Qutub Shahis]]
+# [[Mughal Empire|Mughals]]
+# [[Asaf Jahi dynasty|Asaf Jahis]]
+
+=== Formation of district ===
+The district was formed in 1978 when it was split from [[Hyderabad District, India|Hyderabad district]].<ref name='Statoids'>{{cite web | url = http://www.statoids.com/yin.html | title = Districts of India | access-date = 2011-10-11 | last = Law | first = Gwillim | date = 2011-09-25 | work = Statoids}}</ref><ref>{{cite web|title=Salient Features of Rangareddy District|url=http://rangareddy.ap.nic.in/|work=Rangareddy District Official Website|publisher=Collectorate Rangareddy District|access-date=19 December 2012|url-status=dead|archive-url=https://web.archive.org/web/20120621052353/http://rangareddy.ap.nic.in/|archive-date=21 June 2012}}</ref> Originally named Hyderabad Rural district, it was renamed after Konda Venkata Ranga Reddy, a freedom fighter who fought for the independence of Telangana from the Nizams, and who went on to become the deputy chief minister of Andhra Pradesh.<ref>{{Cite web|title=History {{!}} RangaReddy District Government of Telangana {{!}} India|url=https://rangareddy.telangana.gov.in/history/|access-date=2021-08-10|language=en-US}}</ref> In 2016, it was carved out during the district's reorganisation to create the new [[Vikarabad district]] and [[Medchal–Malkajgiri district]].<ref name="new" />
+
+== Geography ==
+Ranga Reddy District occupies an area of approximately {{convert|5031|km2|sqmi}}.<ref name='Reference Annual'>{{cite book | editor-last1 = Srivastava |editor-first1=Dayawanti |display-editors=etal | title = India 2010: A Reference Annual | chapter = States and Union Territories: Andhra Pradesh: Government | edition = 54th | publisher = Additional Director General, Publications Division, [[Ministry of Information and Broadcasting (India)]], [[Government of India]] | year = 2010 | location = New Delhi, India | pages = 1111–1112 | isbn = 978-81-230-1617-7}}</ref>
+
+A freshwater reservoir, called [[Osman Sagar]], [[Himayath Sagar]], on the river [[Musi River (India)|Musi]] at [[Gandipet]], is the prime drinking water source for the capital city of Hyderabad/Secunderabad.
+
+== Demographics ==
+
+{{bar box
+|title=Religion in Rangareddy district (2011)<ref name="religion">{{Cite web|date=2011|title=Population by Religion - Andhra Pradesh|url=https://censusindia.gov.in/nada/index.php/catalog/11363/download/14476/DDW28C-01%20MDDS.XLS|website=[[Census of India]]|publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+|titlebar=#fcd116
+|float=left
+|bars=
+{{bar percent|[[Hinduism in Telangana|Hinduism]]|darkorange|84.34}}
+{{bar percent|[[Islam]]|green|12.67}}
+{{bar percent|[[Telugu Christians|Christianity]]|dodgerblue|1.86}}
+{{bar percent|Other or not stated|black|1.13}}
+}}
+
+According to the [[2011 census of India|2011 census]], Ranga Reddy District has a population of 2,446,265, of which 1,254,184 were males and 1,192,081 were females.<ref>{{cite web |url=http://www.rangareddy.telangana.gov.in/rangareddy/censusRangareddy.apo |url-status=dead |archive-url=https://web.archive.org/web/20150306200724/http://www.rangareddy.telangana.gov.in/rangareddy/censusRangareddy.apo |archive-date=6 March 2015 |title=:: RANGAREDDY ::}}</ref> The [[Sex ratio|Sex Ratio]] (Females per 1000 Males) was 950. The rural population in the district was 1,026,113 (41.95%) while the urban population was 1420152 (58.05%). The literacy rate was calculated to be 71.95%, higher than the state's [[Literacy in India|literacy rate]] of 66.54%. 300,511 (12.28%) were under 6 years of age.<ref>{{Cite web|title=RANGAREDDY DISTRICT PROFILE {{!}} RangaReddy District Government of Telangana {{!}} India|url=https://rangareddy.telangana.gov.in/document/rangareddy-district-profile/|access-date=2021-08-10|language=en-US}}</ref> Scheduled Castes and Scheduled Tribes made up 337,023 (13.78%) and 138,710 (5.67%) of the population respectively.<ref>{{Cite web|title=RANGAREDDY DISTRICT PROFILE|url=https://cdn.s3waas.gov.in/s3addfa9b7e234254d26e9c7f2af1005cb/uploads/2020/06/2020060811.pdf}}</ref>
+
+{{Pie chart
+|thumb = left
+|caption = Languages of Rangareddy district (2011)<ref name="language"/>
+|label1 = [[Telugu language|Telugu]] |value1 = 77.47 |color1 = steelblue
+|label2 = [[Urdu]] |value2 = 11.86 |color2 = green
+|label3 = [[Lambadi]] |value3 = 4.76 |color3 = khaki
+|label4 = [[Hindi]] |value4 = 2.72 |color4 = orange
+|label5 = Others |value5 = 3.19 |color5 = grey
+}}
+
+At the time of the 2011 census, 77.47% of the population spoke [[Telugu language|Telugu]], 11.86% [[Urdu]], 4.76% [[Lambadi]] and 2.72% [[Hindi]] as their first language.<ref name="language">{{Cite web |title=Table C-16 Population by Mother Tongue: Andhra Pradesh |url=https://censusindia.gov.in/nada/index.php/catalog/10193/download/13305/DDW-C16-STMT-MDDS-2800.XLSX |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+
+== Economy ==
+* Medium-scale industries and [[Cement Corporation Of India (CCI)]]'s cement factories are established at [[Tandur]].
+* Another major company is Hyderabad Chemicals and Fertilizers, established at [[Moula-Ali]] in 1942.
+
+In 2006 the Indian government named Ranga Reddy one of the country's 250 [[Poverty in India|most backward districts]] (out of a total of [[Districts of India|640]]).<ref name=brgf /> It is one of the 33 districts in Telangana currently receiving funds from the Backward Regions Grant Fund Programme (BRGF).<ref name=brgf>{{cite web|author=Ministry of Panchayati Raj|date=8 September 2009|title=A Note on the Backward Regions Grant Fund Programme|publisher=National Institute of Rural Development|url=http://www.nird.org.in/brgf/doc/brgf_BackgroundNote.pdf|access-date=27 September 2011|url-status=dead|archive-url=https://web.archive.org/web/20120405033402/http://www.nird.org.in/brgf/doc/brgf_BackgroundNote.pdf|archive-date=5 April 2012}}</ref>
+
+As of 2025, Ranga Reddy district has the highest per-capita GDP in India.<ref>url=https://www.cnbctv18.com/photos/economy/top-10-richest-districts-india-gdp-per-capita-gurugram-bengaluru-mumbai-and-more-19657441.htm</ref>
+
+== Administrative divisions ==
+The district will have five [[List of revenue divisions in Telangana|revenue divisions]]: Chevella, Ibrahimpatnam, Rajendranagar, Kandukur and Shadnagar. They are sub-divided into 27 [[mandal]]s.<ref name="district" /> Amoy Kumar IAS is the present collector of the district.<ref>{{cite news | url=https://www.thehansindia.com/telangana/suryapet-collector-amoy-kumar-transferred-to-rangareddy-600543 | title=Suryapet collector Amoy Kumar transferred to Rangareddy|first=Roja|last=Mayabrahma|publisher=The Hans|date=28 January 2020|access-date=19 February 2020}}</ref><ref name=":0">{{Cite web|url=https://www.telangana.gov.in/contacts/district-officials|title = Telangana State Portal District Officials}}</ref>
+
+=== Municipalities/municipal corporations ===
+There are 14 Municipalities and 3 municipal corporations in Ranga Reddy district. They are [[Adibatla]], [[Amangal]], [[Badangpet]], [[Bandlaguda Jagir]], [[Chevella]], [[Ibrahimpatnam, Ranga Reddy district|Ibrahimpatnam]], [[Jalpally]], [[Manikonda]], [[Meerpet]], [[Moinabad, Rangareddy|Moinabad]], [[Narsingi, Ranga Reddy|Narsingi]], [[Pedda Amberpet]], [[Shadnagar]], [[Shamshabad, Hyderabad|Shamshabad]], [[Shankarpally]], [[Thukkuguda]], [[Thurkayamjal]].
+
+=== Mandals ===
+
+The table below categorizes mandals into their respective revenue divisions in the district:<ref name="district" />
+
+{| class="wikitable" style="width:425pt;"
+|-
+! # !! Chevella revenue division !! Ibrahimpatnam revenue division !! Kandukur revenue division !! Rajendranagar revenue division !! Shadnagar revenue division
+|-
+|1
+|[[Chevella]] || Abdullapuramet || [[Amangal]] || [[Gandipet]] || [[Chowderguda]]
+|-
+|2
+|[[Moinabad, Ranga Reddy district|Moinabad]] || [[Hayathnagar]] || [[Balapur, Hyderabad|Balapur]] || [[Rajendranagar mandal|Rajendranagar]] || [[Farooqnagar]]
+|-
+|3
+|Shahbad || [[Ibrahimpatnam, Ranga Reddy district|Ibrahimpatnam]] || [[Kandukur, Ranga Reddy district|Kandukur]] || [[Serilingampally]] || [[Keshampeta]]
+|-
+|4
+|[[Shankarpalle]] || [[Madgul]] ||[[Kadthal]] || [[Shamshabad, Hyderabad|Shamshabad]] || [[Kondurg]]
+|-
+|5 ||  || [[Manchal (mandal)|Manchal]] || [[Maheswaram]] || || [[Kothur]]
+|-
+|6 || || [[Yacharam]] || [[Talakondapalle]] ||  || Nandigama
+|-
+|7 || || [[Irwin, Rangareddy district|Irwin]] || [[Saroornagar]] || ||
+|}
+
+=== Villages ===
+<!---♦♦♦ Only add a location to this list if they already have their own article on the English Wikipedia ♦♦♦---> 
+<!---♦♦♦ Please keep the list in alphabetical order ♦♦♦--->
+*[[Bacharam]]
+*[[Bakaram Jagir]]
+*[[Bandamadharam]]
+*[[Barkathpally]]
+*[[Chakrampally]]
+*[[Eliminedu]]<ref>{{cite news |title=Andhra Pradesh / Hyderabad News : Four killed in road accidents |date=27 October 2006 |work=The Hindu |url=http://www.hindu.com/2006/10/27/stories/2006102716870500.htm |url-status=dead |archive-url=https://web.archive.org/web/20070214060826/http://www.hindu.com/2006/10/27/stories/2006102716870500.htm |archive-date=14 February 2007 }}</ref>
+*[[Gaddamallaiahguda]]
+*[[Girmapur]]
+*[[Hajipalle]]<ref>{{Cite web |url=http://www.indianine.com/index.php/districts-in-andhra-pradesh/mahbubnagar-district/farooqnagar/805-andhra-pradesh/mahbubnagar-district/farooqnagar-mandal/13746-hajipalle |title=Hajipalle &#124; Farooqnagar Mandal &#124; Mahbubnagar District &#124; Andhra Pradesh &#124; Farooqnagar &#124; Mahbubnagar District &#124; Districts in Andhra Pradesh &#124; Home |access-date=15 September 2013 |archive-date=15 September 2013 |archive-url=https://archive.today/20130915201217/http://www.indianine.com/index.php/districts-in-andhra-pradesh/mahbubnagar-district/farooqnagar/805-andhra-pradesh/mahbubnagar-district/farooqnagar-mandal/13746-hajipalle |url-status=dead }}</ref>
+*[[Injapur]]<ref name="hindu">{{cite news|url=https://www.thehindu.com/todays-paper/tragic-end-to-pleasure-trip/article3091256.ece |archive-url=https://web.archive.org/web/20230831203018/https://www.thehindu.com/todays-paper/tragic-end-to-pleasure-trip/article3091256.ece |url-status=live |archive-date=31 August 2023 | date=16 August 2006 | newspaper=The Hindu | title=Tragic end to pleasure trip|url-access=subscription |accessdate=17 September 2018}}</ref>
+*[[Kammeta]]
+*[[Koheda, Rangareddy district|Koheda]]
+*[[Kawadipally]]
+*[[Korremula]]
+*[[Medipally Nakkartha]]
+*[[Nagaram, Shamshabad mandal]]
+*[[Nagireddiguda]]
+*[[Ponnal]]
+*[[Sreerangavaram]]
+
+=== Assembly constituencies ===
+There are eight assembly constituencies in Ranga Reddy district. They are [[Chevella]], [[Rajendranagar]], [[L. B. Nagar]], [[Shadnagar]], [[Kalwakurthy]], [[Serlingampally]], [[Ibrahimpatnam, Ranga Reddy district|Ibrahimpatnam]] and [[Maheshwaram]].
+
+== See also ==
+*[[List of districts in Telangana]]
+
+== References ==
+{{Reflist}}
+
+{{Telangana |state=collapsed}}
+{{Ranga Reddy district}}
+{{Authority control}}
+
+[[Category:Ranga Reddy district| ]]
+[[Category:1978 establishments in Andhra Pradesh]]
+[[Category:Districts of Telangana]]

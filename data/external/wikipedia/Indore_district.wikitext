@@ -1,0 +1,289 @@
+{{Short description|District of Madhya Pradesh, India}}
+{{About|the Indian district of Indore|the [[Indore|city]] named Indore|Indore|other uses|Indore (disambiguation)}}
+{{Use dmy dates|date=December 2020}}
+{{Use Indian English|date=April 2015}}
+<!--This infobox is about the DISTRICT of Indore; please do not add info to it as if it were about City of Indore.-->
+{{Infobox settlement
+| name                   = Indore district
+| type                   = [[List of districts of Madhya Pradesh|District]] of [[Madhya Pradesh]]
+| total_type             = Total
+| native_name            = 
+| image                  = {{Photomontage
+|size = 300
+|photo1a = 010272 Annapurna Temple Indore MP 01.jpg
+|photo1b = Bhim Janmabhoomi Memorial in Dr. Ambedkar Nagar (Mhow).jpg
+|photo2a = Maharani Usha Raje Cricket Stadium Indore - panoramio.jpg
+|photo2b = Rajwada Palace, Indore.jpg
+|photo3a = Patalpani Waterfall.jpg
+}}
+| caption                = Clockwise from top-left: Annpurna Temple, [[Bhim Janmabhoomi]] in [[Mhow]], Rajwada Palace, [[Patalpani waterfall]], Stadium in [[Indore]]
+| image_map              = MP Indore district map.svg
+| map_caption            = Location of Indore district in Madhya Pradesh
+| coordinates            = 
+| coor_pinpoint          = Indore
+| subdivision_type       = Country
+| subdivision_name       = {{flag|India}}
+| subdivision_type1      = [[States and union territories of India|State]]
+| subdivision_name1      = [[Madhya Pradesh]]
+| subdivision_type2      = Division
+| subdivision_name2      = [[Indore division|Indore]]
+| established_title      = Established
+| established_date       = 
+| seat_type              = Headquarters
+| seat                   = [[Indore]]
+| parts_type             = [[Tehsils of India|Tehsils]]
+| parts_style            = para
+| p1                     = 
+| area_total_km2         = 3,898
+| area_footnotes         = 
+| population_as_of       = 2011
+| population_total       = 5,276,697 (provisional)<ref>nme="censusindia.gov.in">{{cite web|title=Distribution of population, sex ratio, density and decadal growth rate of population - State and District : 2011|url=http://censusindia.gov.in/2011-prov-results/data_files/mp/table-1.xls|publisher=Office of The Registrar General & Census Commissioner, India|access-date=18 July 2011}}</ref>
+| population_footnotes   = 
+| population_urban       = 
+| population_density_km2 = auto
+| demographics_type1     = Demographics
+| demographics1_title1   = [[Literacy in India|Literacy]]
+| demographics1_info1    = 82.3%<ref name="http">{{cite web|title=Total Population, child population in the age group 0-6, literates and literacy rates by sex: 2011|url=http://censusindia.gov.in/2011-prov-results/data_files/mp/table-2.xls|publisher=Office of The Registrar General & Census Commissioner, Government of India|access-date=18 July 2011}}</ref>
+| demographics1_title2   = Sex ratio
+| demographics1_info2    = 924<ref name="censusindia.gov.in">{{cite web|title=Distribution of population, sex ratio, density and decadal growth rate of population - State and District : 2011|url=http://censusindia.gov.in/2011-prov-results/data_files/mp/table-1.xls|publisher=Office of The Registrar General & Census Commissioner, India|access-date=18 July 2011}}</ref>
+| leader_title           = 
+| leader_name            = 
+| leader_title1          = [[Lok Sabha|Lok Sabha constituencies]]
+| leader_name1           = [[Indore (Lok Sabha constituency)|Indore]], [[Dhar (Lok Sabha constituency)|Dhar]]
+| leader_title2          = [[Vidhan Sabha|Vidhan Sabha constituencies]]
+| leader_name2           = 9
+| time_zone1             = [[Indian Standard Time|IST]]
+| utc_offset1            = +05:30
+| registration_plate     = 
+| custom_label_sec1      = 
+| custom_data_sec1       = 
+| custom_label_sec2      = Average annual precipitation
+| custom_data_sec2       = 1062 mm
+| website                = {{URL|http://imcindore.mp.gov.in}}, {{URL|https://indore.nic.in}}
+}}
+
+'''Indore district''' ({{IPA|hi|ɪn̪d̪ɔːɾ}}) is a [[List of districts of Madhya Pradesh|district]] of [[Madhya Pradesh]] state in central [[India]]. It is believed that the city is named after its Indreshwar Mahadev Temple, where Indra is the presiding deity as Indra+Oor. The Gupta inscriptions name Indore as "Indrapura". It is also called the administrative capital. This district forms part of the [[Indore Division]].
+
+As of 2011, it was the most populous of the [[Districts of Madhya Pradesh|50 districts]] in Madhya Pradesh.<ref name="districtcensus">{{Cite web |date=2011 |title=District Census Handbook: Indore |url=https://censusindia.gov.in/nada/index.php/catalog/712/download/2496/DH_2011_2322_PART_A_DCHB_INDORE.pdf |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+
+Indore is the administrative center of district, and largest city of Madhya Pradesh.
+
+==Location==
+The Indore District has an area of 3,898&nbsp;km<sup>2</sup><ref>{{cite web|title=Indore District - Statistics|url=http://indore.nic.in/statistics.htm|publisher=Collectorate, Indore, Madhya Pradesh|access-date=20 July 2011|url-status=dead|archive-url=https://web.archive.org/web/20110721170412/http://indore.nic.in/statistics.htm|archive-date=21 July 2011}}</ref> and borders the districts of [[Ujjain District|Ujjain]] to the north, [[Dewas District|Dewas]] to the east, [[Khargone District|Khargone]] to the south, and [[Dhar District|Dhar]] to the west.
+
+===Rivers===
+The two main rivers of the Indore district are the [[Chambal River|Chambal]], in the west, (originating in the Vindhya range south of Mhow) and the [[Kshipra River|Kshipra]], a tributary of the [[Chambal River|Chambal river]], in the east. Other small rivers include the [[Gambhir River (Madhya Pradesh)|Gambhir]] and the Kanh, both tributaries of the [[Kshipra River|Kshipra river]].
+
+===Cities and towns===
+Indore is the administrative centre and main city in the district. [[Mhow|Dr. Ambedkar Nagar (Mhow)]] is an important [[cantonment]] town in the Indore District that contains three of the [[Indian Army]]'s premier training institutes, as well as the [[Border Security Force]]'s Central School of Weapons and Tactics (CSWT). Other towns in Indore include [[Depalpur (India)|Depalpur]], Sanwer and Hatod.
+
+The [[Municipal council (India)|municipalities]] of Indore district are listed as follows:
+* [[Indore]]
+* [[Betma]]
+* [[Depalpur, India|Depalpur]]
+* [[Goutampura]]
+* [[Hatod]]
+* [[Manpur, Indore|Manpur]]
+* [[Mhowgaon]]
+* [[Rau]]
+* [[Sanwer]]
+
+===Villages===
+<!---♦♦♦ Only add a location to this list if they already have their own article on the English Wikipedia ♦♦♦---> 
+<!---♦♦♦ Please keep the list in alphabetical order ♦♦♦--->
+* [[Mothala, Madhya Pradesh|Mothala]]
+
+==Divisions==
+===Tehsils===
+The Indore district has 10 administrative divisions<ref>{{cite web |title=Tehsil |url=https://indore.nic.in/en/tehsil/ |website=indore.nic.in |access-date=21 January 2022}}</ref> (tehsils) : 
+*[[Bicholi Hapsi]]
+*[[Depalpur, India|Depalpur]]
+*[[Dr. Ambedkar Nagar]]
+*[[Hatod]]
+*[[Indore|Juni Indore]]
+*[[Kanadia]]
+*[[Khudel]]
+*[[Malharganj]]
+*[[Rau]]
+*[[Sanwer]]
+
+===Blocks===
+
+There are also four [[Block (district subdivision)|blocks]]<ref>{{cite web |title=Subdivision & Blocks |url=https://indore.nic.in/en/subdivision-blocks/ |website=indore.nic.in |access-date=21 January 2022}}</ref> in the district, with 51 police stations.<ref>{{cite web |title=Police |url=https://indore.nic.in/en/police/ |website=indore.nic.in |access-date=21 January 2022}}</ref>
+
+*[[Indore]]
+*[[Dr. Ambedkar Nagar]]
+*[[Sanwer]]
+*[[Depalpur, India|Depalpur]]
+
+There are a total of 335 Panchayats and 649 villages in the four blocks.
+
+==Politics==
+
+On June 4, 2024, Shri.Shankar Lalwani of Bharatiya Janata Party has been re-elected as the Member of Parliament from Indore constituency, with the highest national margin.[8]
+
+In May 2019, Shankar Lalwani of [[Bharatiya Janata Party]] had been elected as the [[Member of parliament, Lok Sabha|Member of Parliament]] from Indore constituency.<ref>{{Cite web|url=https://www.news18.com/news/politics/indore-election-results-2019-live-updates-winner-loser-leading-trailing-2154435.html|title=Indore Election Results 2019 Live Updates: Shankar Lalvani of BJP wins|website=News18|date=23 May 2019 |access-date=24 May 2019}}</ref>
+
+The previous member of the Lok Sabha from the Indore constituency was [[Sumitra Mahajan]] of the [[Bharatiya Janata Party]] (BJP). She was a Member of Parliament from 1989 to May 2019.
+
+Since parliamentary and legislative assembly constituency boundaries were redrawn in 2008, there have been nine [[Madhya Pradesh Vidhan Sabha|Vidhan Sabha]] constituencies in this district: Depalpur, Indore-1, Indore-2, Indore-3, Indore-4, Indore-5, [[Dr. Ambedkar Nagar-Mhow (Vidhan Sabha constituency)|Dr. Ambedkar Nagar-Mhow]], Rau and Sanwer.<ref>{{cite web|url=http://ceomadhyapradesh.nic.in/DACList.aspx|title=District Assembly list|publisher=Chief Electoral Officer, Madhya Pradesh website|access-date=18 April 2010|url-status=dead|archive-url=https://web.archive.org/web/20151201083311/http://ceomadhyapradesh.nic.in/(S(4ftawu55w1soru45gswzuz55))/DACList.aspx|archive-date=1 December 2015}}</ref> [[Dr. Ambedkar Nagar-Mhow (Vidhan Sabha constituency)|Dr. Ambedkar Nagar-Mhow]] is part of the [[Dhar (Lok Sabha constituency)|Dhar Lok Sabha constituency]] and the others are part of the [[Indore (Lok Sabha constituency)|Indore Lok Sabha constituency]].
+
+==Electricity==
+The electricity in Indore district is distributed by Madhya Pradesh Paschim Kshetra Vidyut Vitaran Company Limited.<ref>{{cite web |title=Electricity |url=https://indore.nic.in/en/public-utility-category/electricity/ |website=indore.nic.in |access-date=21 January 2022}}</ref>
+
+==Demographics==
+
+{{historical populations|11=1901|12=3,02,057|13=1911|14=2,72,396|15=1921|16=3,38,992|17=1931|18=3,80,889|19=1941|20=4,54,541|21=1951|22=6,01,035|23=1961|24=7,53,594|25=1971|26=10,25,150|27=1981|28=14,09,473|29=1991|30=18,35,915|31=2001|32=24,65,827|33=2011|34=32,76,697|percentages=pagr|footnote=source:<ref>{{cite web |title=Table A-02 Decadal Variation in Population Since 1901: Madhya Pradesh |url=https://censusindia.gov.in/nada/index.php/catalog/43356/download/47048/23%20A-2%20Madhya%20Pradesh.pdf |website=census.gov.in|publisher=[[Registrar General and Census Commissioner of India]]}}</ref>|align=center}}
+
+{{bar box
+|title=Religions in Indore district (2011)<ref name="Religion">{{cite web |title=Table C-01 Population By Religion: Madhya Pradesh |url=https://censusindia.gov.in/nada/index.php/catalog/11381/download/14494/DDW23C-01%20MDDS.XLS |website=census.gov.in|publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+|titlebar=#FCD116
+|left1=Religion
+|right1=Percent
+|float=left
+|bars=
+{{bar percent|[[Hinduism]]|darkorange|83.26}}
+{{bar percent|[[Islam]]|green|12.67}}
+{{bar percent|[[Jainism in India|Jainism]]|brown|2.19}}
+{{bar percent|[[Sikhism]]|darkkhaki|0.78}}
+{{bar percent|[[Christianity in Madhya Pradesh|Christianity]]|dodgerblue|0.56}}
+{{bar percent|Other or not stated|black|0.54}}
+}}
+
+According to the [[2011 census of India|2011 census]], the Indore District has a [[Demographics of India|population]] of 3,276,697,<ref name="districtcensus"/> which roughly equals the nation of [[Mauritania]]<ref name="cia">{{cite web | author = US Directorate of Intelligence | title = Country Comparison:Population | url = https://www.cia.gov/library/publications/the-world-factbook/rankorder/2119rank.html | archive-url = https://web.archive.org/web/20070613004507/https://www.cia.gov/library/publications/the-world-factbook/rankorder/2119rank.html | url-status = dead | archive-date = 13 June 2007 | access-date = 1 October 2011 | quote = Mauritania 3,281,634 July 2011 est. }}</ref> or the US state of [[Iowa]].<ref>{{cite web |url=http://2010.census.gov/2010census/data/apportionment-pop-text.php |title=2010 Resident Population Data |publisher=U. S. Census Bureau |access-date=30 September 2011 |quote=Iowa 3,046,355 |url-status=dead |archive-url=https://web.archive.org/web/20131019160532/http://2010.census.gov/2010census/data/apportionment-pop-text.php |archive-date=19 October 2013 }}</ref> This makes it the 105th most populous in India (out of a total of [[Districts of India|640]]) districts.<ref name=districtcensus/> The district has a population density of {{convert|841|PD/sqkm|PD/sqmi}}.<ref name=districtcensus/> Its [[Family planning in India|population growth rate]] over the decade 2001-2011 was 32.88%.<ref name=districtcensus/> Indore has a [[sex ratio]] of 928 [[Women in India|females]] for every 1,000 males,<ref name=districtcensus/> and a [[Literacy in India|literacy rate]] of 80.87% (male 87.25% and female 74.02%). 74.09% of the population lives in urban areas. Scheduled Castes and Scheduled Tribes make up 16.64% and 6.64% of the population respectively.<ref name=districtcensus/>
+
+{{Pie chart
+|caption = Languages of Indore district (2011)<ref name="language"/>
+|label1 = [[Hindi]] |value1 = 71.39 |color1 = orange
+|label2 = [[Malvi language|Malvi]] |value2 = 15.05 |color2 = deeppink
+|label3 = [[Marathi language|Marathi]] |value3 = 3.54 |color3 = red
+|label4 = [[Urdu]] |value4 = 2.81 |color4 = green
+|label5 = [[Sindhi language|Sindhi]] |value5 = 1.74 |color5 = limegreen
+|label6 = [[Nimadi language|Nimadi]] |value6 = 1.39 |color6 = mediumvioletred
+|label7 = [[Gujarati language|Gujarati]] |value7 = 0.98 |color7 = skyblue
+|other=3.10|other-label=Others|other-color=grey}}
+
+At the time of the [[2011 Census of India]], 71.39% of the population in the district spoke [[Hindi]], 15.05% [[Malvi language|Malvi]], 3.54% [[Marathi language|Marathi]], 2.81% [[Urdu]], 1.74% [[Sindhi language|Sindhi]], 1.39% [[Nimadi language|Nimadi]], 0.98% [[Gujarati language|Gujarati]], 0.81% [[Punjabi language|Punjabi]] and 0.49% [[Bhili language|Bhili]] as their first language.<ref name="language">{{Cite web |url=https://censusindia.gov.in/nada/index.php/catalog/10211/download/13323/DDW-C16-STMT-MDDS-2300.XLSX |title=Table C-16 Population by Mother Tongue: Madhya Pradesh |website=censusindia.gov.in|publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+
+== Climate ==
+{{Weather box|location = Indore district
+|metric first = yes
+|single line = yes
+|Jan high C = 27.5
+|Feb high C = 28.8
+|Mar high C = 38.3
+|Apr high C = 42.7
+|May high C = 46.4
+|Jun high C = 36.2
+|Jul high C = 30.3
+|Aug high C = 28.2
+|Sep high C = 30.9
+|Oct high C = 32.4
+|Nov high C = 22.7
+|Dec high C = 16.9
+|year high C = 
+|Jan low C = 5.8
+|Feb low C = 9.4
+|Mar low C = 16.2
+|Apr low C = 21.2
+|May low C = 24.4
+|Jun low C = 24.1
+|Jul low C = 22.6
+|Aug low C = 21.9
+|Sep low C = 21.1
+|Oct low C = 18.1
+|Nov low C = 11.9
+|Dec low C = 6.6
+|year low C = 
+|precipitation colour = green
+|Jan precipitation mm = 4
+|Feb precipitation mm = 3
+|Mar precipitation mm = 1
+|Apr precipitation mm = 3
+|May precipitation mm = 11
+|Jun precipitation mm = 136
+|Jul precipitation mm = 279
+|Aug precipitation mm = 360
+|Sep precipitation mm = 185
+|Oct precipitation mm = 52
+|Nov precipitation mm = 21
+|Dec precipitation mm = 7
+|year precipitation mm = 
+|Jan precipitation days = 0.8
+|Feb precipitation days = 0.8
+|Mar precipitation days = 0.3
+|Apr precipitation days = 0.3
+|May precipitation days = 1.8
+|Jun precipitation days = 8.6
+|Jul precipitation days = 15.9
+|Aug precipitation days = 18.3
+|Sep precipitation days = 8.6
+|Oct precipitation days = 3.1
+|Nov precipitation days = 1.4
+|Dec precipitation days = 0.6
+|Jan sun = 288.3
+|Feb sun = 274.4
+|Mar sun = 288.3
+|Apr sun = 306.0
+|May sun = 325.5
+|Jun sun = 210.0
+|Jul sun =  105.4
+|Aug sun = 80.6
+|Sep sun = 180.0
+|Oct sun = 269.7
+|Nov sun = 273.0
+|Dec sun = 282.1
+|year sun = 
+|source 1 = [http://www.hko.gov.hk/wxinfo/climat/world/eng/asia/india/indore_e.htm HKO]|date=August 2011}}
+
+==Tourism==
+Indore district has the variety of tourist spots, historical spots and natural spots for the purpose of tourism. [[Indore]] city has palaces of the erstwhile [[House of Holkar|Holkar]] rulers.
+
+==Tourist places==
+*Dr. Babasaheb Ambedkar, Birth Place
+
+===Historical places===
+
+* [[Rajwada]] - Also known as the Holkar Palace, Rajwada is a seven-story palace in the heart of Indore. It was built in the 18th century by the Holkar dynasty and is an example of the fusion of Maratha, Mughal, and French architecture.<ref>{{cite web |title=Rajwada Palace in Indore |url=https://www.mptourism.com/rajwada-palace-in-indore.html |website=MP Tourism |access-date=25 August 2025}}</ref>
+* [[Lalbagh Palace|Lal Bagh Palace]] - Lal Bagh Palace is another palace built by the Holkar dynasty, located on the outskirts of Indore. It was built in the 19th century and is now a museum that houses the Holkar family's belongings, including paintings, weapons, and furniture.
+* Annapurna Temple<ref>{{Cite web |title=Annapurna Temple {{!}} District Indore, Government Of Madhya Pradesh {{!}} India |url=https://indore.nic.in/en/tourist-place/annapurna-temple/ |access-date=2023-03-07 |language=en-US}}</ref> - The Annapurna Temple is dedicated to the Hindu goddess of food and nourishment, Annapurna. It is located in the heart of Indore and is known for its stunning architecture and intricate carvings.
+* [[Khajrana Ganesh Temple]] - The Khajrana Ganesh Temple is one of the most popular temples in Indore, dedicated to Lord Ganesha, the elephant-headed god of wisdom and prosperity. It is believed to be one of the oldest temples in the city and is visited by thousands of devotees every day.
+* [[Kanch Mandir]] - Kanch Mandir, also known as the Glass Temple, is a Jain temple in Indore that is entirely made of glass. It was built in the early 20th century and is known for its intricate glasswork and stunning architecture.<ref>{{Cite web |title=Tourist Places {{!}} District Indore, Government Of Madhya Pradesh {{!}} India |url=https://indore.nic.in/en/tourist-places/ |access-date=2023-03-07 |language=en-US}}</ref>
+
+* [[Jam Gate]] – Jam Gate is a historic gateway located near Mhow on the Indore–Mandleshwar Road. It is known for its historical significance and panoramic views.<ref>{{Cite web |title=Must-Visit Tourist Destinations Around Indore |url=https://www.mptourism.com/must-visit-tourist-destinations-around-indore.html |website=MP Tourism |access-date=22 September 2025}}</ref>[[File:Jam_Gate,_Indore_district,Monuments_and_memorials_in_Madhya_Pradesh,_Gates_in_India.jpg|thumb|Jam Gate near Mhow, Indore district, Madhya Pradesh]]<br />
+===Natural wonders===
+
+* [[Patalpani waterfall|Patalpani Waterfall]] - Patalpani Waterfall is a stunning waterfall located on the outskirts of Indore. It is one of the highest waterfalls in Madhya Pradesh, with water cascading down from a height of 300 feet. The surrounding area is covered with lush green forests, making it a popular spot for picnics and treks.
+* [[Tincha waterfall|Tincha Falls]] - Tincha Falls is another waterfall located near Indore, surrounded by dense forests and hills. It is a picturesque spot for nature lovers and adventure enthusiasts, offering activities like trekking, rappelling, and rock climbing.
+* [[Ralamandal Wildlife Sanctuary]] - Ralamandal Wildlife Sanctuary is a lush green forest located in the outskirts of Indore. It is home to several species of [[Organism|flora and fauna]], including the Indian leopard, [[sambar deer]], [[wild boar]], and Indian giant squirrel. Visitors can enjoy trekking, bird watching, and nature walks in the sanctuary.
+* [[Mandu, Madhya Pradesh|Mandu]] - Mandu is a historical town located in the Dhar district of Madhya Pradesh. It is surrounded by forests and hills and is home to several ancient ruins, including the Jahaz Mahal, [[Hindola Mahal]], and the Baz Bahadur Palace.
+* Choral Dam - Choral Dam is located near Indore. The surrounding area is covered with lush green forests and hills, making it an ideal spot for picnics and water sports like [[boating]] and [[fishing]].{{citation needed|date=August 2023}}
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+* {{official website|http://indore.nic.in}}
+
+{{Geographic location
+|Centre    = Indore district
+|North     = [[Ujjain district]]
+|Northeast = 
+|East      = [[Dewas district]]
+|Southeast = 
+|South     = [[West Nimar district]]
+|Southwest = 
+|West      = [[Dhar district]]
+|Northwest = 
+}}
+
+{{Districts of Madhya Pradesh}}
+{{Indore Division}}
+{{Narmada basin}}
+{{Indore}}
+{{Authority control}}
+
+{{Coord|22|40|N|75|45|E|display=title|region:IN_type:adm2nd_source:GNS-enwiki}}
+
+[[Category:Indore district| ]]
+[[Category:Districts of Madhya Pradesh]]

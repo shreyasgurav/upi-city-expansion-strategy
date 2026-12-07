@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw PhonePe Pulse clone (51 MB). Get it with `make data`.
+data/raw/
+
+# Scratch copy written by scripts/recalc_excel.py
+model/recalculated/
+
+# Deck renders used for visual checks
+deck/render/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+~$*

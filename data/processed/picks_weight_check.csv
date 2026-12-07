@@ -1,0 +1,7 @@
+weights,pick_1,pick_2,pick_3
+default,Hyderabad,Surat,Ahmedabad
+equal,Surat,Hyderabad,Ahmedabad
+size heavy,Hyderabad,Bengaluru,Ahmedabad
+growth heavy,Surat,Ahmedabad,Hyderabad
+no judgement (ops 0),Hyderabad,Surat,Bengaluru
+ops heavy,Surat,Ahmedabad,Hyderabad

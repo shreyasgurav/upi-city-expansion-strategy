@@ -1,0 +1,736 @@
+shape_id,map_name,state,pulse_district,method
+76128533B75548370501185,Ashoknagar,madhya-pradesh,ashoknagar,exact
+76128533B57893545331548,Raisen,madhya-pradesh,raisen,exact
+76128533B70646408240587,Chhindwara,madhya-pradesh,chhindwara,exact
+76128533B82559220423608,Betul,madhya-pradesh,betul,exact
+76128533B45314020251888,Hoshangabad,madhya-pradesh,narmadapuram,alias
+76128533B39959897010345,Sehore,madhya-pradesh,sehore,exact
+76128533B27615708126939,Jabalpur,madhya-pradesh,jabalpur,exact
+76128533B20683890392439,Narsimhapur,madhya-pradesh,narsinghpur,alias
+76128533B81607600692021,Panna,madhya-pradesh,panna,exact
+76128533B89286042589317,Ujjain,madhya-pradesh,ujjain,exact
+76128533B31161316175613,Rewa,madhya-pradesh,rewa,exact
+76128533B20502827346807,Dindori,madhya-pradesh,dindori,exact
+76128533B66134271591289,Balaghat,madhya-pradesh,balaghat,exact
+76128533B668165975951,Barwani,madhya-pradesh,barwani,exact
+76128533B39705008578419,Satna,madhya-pradesh,satna,exact
+76128533B42922918567330,Chhatarpur,madhya-pradesh,chhatarpur,exact
+76128533B60360721573267,Indore,madhya-pradesh,indore,exact
+76128533B19341883513630,Ratlam,madhya-pradesh,ratlam,exact
+76128533B21179322085415,Harda,madhya-pradesh,harda,exact
+76128533B30447764775083,Sagar,madhya-pradesh,sagar,exact
+76128533B77191913035963,Neemuch,madhya-pradesh,neemuch,exact
+76128533B1566053393466,Tikamgarh,madhya-pradesh,tikamgarh,exact
+76128533B79048012717121,Guna,madhya-pradesh,guna,exact
+76128533B53549946596470,Dewas,madhya-pradesh,dewas,exact
+76128533B25679991785711,Mandsaur,madhya-pradesh,mandsaur,exact
+76128533B69481535535995,Khargone (West Nimar),madhya-pradesh,khargone,alias
+76128533B82240600990321,Sheopur,madhya-pradesh,sheopur,exact
+76128533B12343314564708,Morena,madhya-pradesh,morena,exact
+76128533B57712033428660,Bhind,madhya-pradesh,bhind,exact
+76128533B67004768724668,Jhabua,madhya-pradesh,jhabua,exact
+76128533B78482805703540,Seoni,madhya-pradesh,seoni,exact
+76128533B71271011331008,Khandwa (East Nimar),madhya-pradesh,khandwa,alias
+76128533B4466876522971,Umaria,madhya-pradesh,umaria,exact
+76128533B90551733723251,Gwalior,madhya-pradesh,gwalior,exact
+76128533B44250373880839,Damoh,madhya-pradesh,damoh,exact
+76128533B42880544505675,Dhar,madhya-pradesh,dhar,exact
+76128533B16674973717653,Katni,madhya-pradesh,katni,exact
+76128533B53791014455989,Sidhi,madhya-pradesh,sidhi,exact
+76128533B35167844027544,Alirajpur,madhya-pradesh,alirajpur,exact
+76128533B50014751336341,Singrauli,madhya-pradesh,singrauli,exact
+76128533B22439249004073,Bhopal,madhya-pradesh,bhopal,exact
+76128533B28521131010314,Rajgarh,madhya-pradesh,rajgarh,exact
+76128533B79087524886024,Mandla,madhya-pradesh,mandla,exact
+76128533B30477486088156,Shajapur,madhya-pradesh,shajapur,exact
+76128533B66335428496945,Shivpuri,madhya-pradesh,shivpuri,exact
+76128533B80958502091898,Datia,madhya-pradesh,datia,exact
+76128533B37096001761063,Burhanpur,madhya-pradesh,burhanpur,exact
+76128533B25468964623139,Anuppur,madhya-pradesh,anuppur,exact
+76128533B79303776608295,Shahdol,madhya-pradesh,shahdol,exact
+76128533B64834018186186,Vidisha,madhya-pradesh,vidisha,exact
+76128533B75262864015847,Una,himachal-pradesh,una,exact
+76128533B58569599021232,Solan,himachal-pradesh,solan,exact
+76128533B11802210119774,Sirmaur,himachal-pradesh,sirmaur,exact
+76128533B50011981829203,Kinnaur,himachal-pradesh,kinnaur,exact
+76128533B97425778881707,Kullu,himachal-pradesh,kullu,exact
+76128533B58537895532859,Chamba,himachal-pradesh,chamba,exact
+76128533B77537928419507,Shimla,himachal-pradesh,shimla,exact
+76128533B85695392289827,Bilaspur,himachal-pradesh,bilaspur,exact
+76128533B13697452453823,Kangra,himachal-pradesh,kangra,exact
+76128533B75359793481950,Lahul & Spiti,himachal-pradesh,lahaul and spiti,alias
+76128533B23735146933631,Mandi,himachal-pradesh,mandi,exact
+76128533B35956162202704,Hamirpur,himachal-pradesh,hamirpur,exact
+76128533B2782141712775,DATA NOT AVAILABLE,ladakh,,no match
+76128533B6393836306469,Anantnag,jammu-&-kashmir,anantnag,exact
+76128533B15567489974292,Baramula,jammu-&-kashmir,baramulla,alias
+76128533B87327155385261,Kulgam,jammu-&-kashmir,kulgam,exact
+76128533B37825396764028,Shupiyan,jammu-&-kashmir,shopian,alias
+76128533B50784044604286,Reasi,jammu-&-kashmir,reasi,exact
+76128533B45655211862788,Rajouri,jammu-&-kashmir,rajouri,exact
+76128533B3371867518692,Jammu,jammu-&-kashmir,jammu,exact
+76128533B57183548666997,Leh(Ladakh),ladakh,leh ladakh,exact
+76128533B32249045995424,Srinagar,jammu-&-kashmir,srinagar,exact
+76128533B48708628358161,Doda,jammu-&-kashmir,doda,exact
+76128533B74958462315105,Pulwama,jammu-&-kashmir,pulwama,exact
+76128533B92985585225784,Ramban,jammu-&-kashmir,ramban,exact
+76128533B20504715877560,Ganderbal,jammu-&-kashmir,ganderbal,exact
+76128533B31127900859310,Udhampur,jammu-&-kashmir,udhampur,exact
+76128533B88214376170788,Badgam,jammu-&-kashmir,budgam,alias
+76128533B32998994032811,Punch,jammu-&-kashmir,poonch,alias
+76128533B68195849750399,Kupwara,jammu-&-kashmir,kupwara,exact
+76128533B49429513424897,Samba,jammu-&-kashmir,samba,exact
+76128533B41744580856133,Bandipore,jammu-&-kashmir,bandipore,exact
+76128533B79652855441225,Kathua,jammu-&-kashmir,kathua,exact
+76128533B47664895117076,Kargil,ladakh,kargil,exact
+76128533B20458430922604,Kishtwar,jammu-&-kashmir,kishtwar,exact
+76128533B15180319517641,Daman,dadra-&-nagar-haveli-&-daman-&-diu,daman,exact
+76128533B56857410767766,Diu,dadra-&-nagar-haveli-&-daman-&-diu,diu,exact
+76128533B93450974047240,Bhavnagar,gujarat,bhavnagar,exact
+76128533B93113981386565,Ahmadabad,gujarat,ahmedabad,alias
+76128533B69417260894674,Chhota Udaipur,gujarat,chhotaudepur,close spelling
+76128533B48885555323596,Batod,gujarat,botad,alias
+76128533B33151011563565,Vadodara,gujarat,vadodara,exact
+76128533B62153454383166,Aravali,gujarat,aravalli,close spelling
+76128533B35129325000613,Sabar Kantha,gujarat,sabarkantha,exact
+76128533B52902360321344,Banas Kantha,gujarat,banaskantha,exact
+76128533B7851306475665,Surendranagar,gujarat,surendranagar,exact
+76128533B69438085511257,Anand,gujarat,anand,exact
+76128533B46866455993508,Narmada,gujarat,narmada,exact
+76128533B43737470294384,Amreli,gujarat,amreli,exact
+76128533B70576899889534,Dohad,gujarat,dahod,alias
+76128533B74992405432705,Rajkot,gujarat,rajkot,exact
+76128533B91881382098572,Kachchh,gujarat,kachchh,exact
+76128533B16271917438029,The Dangs,gujarat,dangs,alias
+76128533B81661995166840,Mahesana,gujarat,mahesana,exact
+76128533B42839853072341,Patan,gujarat,patan,exact
+76128533B63599385776584,Bharuch,gujarat,bharuch,exact
+76128533B45037556977273,Gir Somnath,gujarat,gir somnath,exact
+76128533B40923846274136,Junagadh,gujarat,junagadh,exact
+76128533B74381554567803,Devbhumi Dwarka,gujarat,devbhumi dwarka,exact
+76128533B6397758882978,Navsari,gujarat,navsari,exact
+76128533B97372652494648,Surat,gujarat,surat,exact
+76128533B35205406647638,Jamnagar,gujarat,jamnagar,exact
+76128533B12519626815499,Tapi,gujarat,tapi,exact
+76128533B84417945851362,Porbandar,gujarat,porbandar,exact
+76128533B60261306484775,Valsad,gujarat,valsad,exact
+76128533B7606365706860,Gandhinagar,gujarat,gandhinagar,exact
+76128533B49615943426842,Mahisagar,gujarat,mahisagar,exact
+76128533B2080752988715,Morbi,gujarat,morbi,exact
+76128533B16476001647323,Panch Mahals,gujarat,panchmahals,exact
+76128533B39046535416628,Kheda,gujarat,kheda,exact
+76128533B43252171579976,Dadra & Nagar Haveli,dadra-&-nagar-haveli-&-daman-&-diu,dadra and nagar haveli,close spelling
+76128533B95075104846315,Prakasam,andhra-pradesh,prakasam,exact
+76128533B4481773749911,Krishna,andhra-pradesh,krishna,exact
+76128533B29138015770556,East Godavari,andhra-pradesh,east godavari,exact
+76128533B71485440235524,Visakhapatnam,andhra-pradesh,visakhapatnam,exact
+76128533B55622097933343,Sri Potti Sriramulu Nellore,andhra-pradesh,sri potti sriramulu nellore,exact
+76128533B22471914548132,Chittoor,andhra-pradesh,chittoor,exact
+76128533B59405966069108,Srikakulam,andhra-pradesh,srikakulam,exact
+76128533B28294794137747,Kurnool,andhra-pradesh,kurnool,exact
+76128533B72541188260561,Guntur,andhra-pradesh,guntur,exact
+76128533B36164606132718,Vizianagaram,andhra-pradesh,vizianagaram,exact
+76128533B52664671961643,Anantapur,andhra-pradesh,ananthapuramu,alias
+76128533B19792346411952,West Godavari,andhra-pradesh,west godavari,exact
+76128533B72109128179340,Kadapa(YSR),andhra-pradesh,ysr kadapa,alias
+76128533B17261532861377,Jamtara,jharkhand,jamtara,exact
+76128533B50275440439236,Saraikela-Kharsawan,jharkhand,seraikela kharsawan,close spelling
+76128533B15601995412161,Simdega,jharkhand,simdega,exact
+76128533B35143550659673,Latehar,jharkhand,latehar,exact
+76128533B27414563922025,Khunti,jharkhand,khunti,exact
+76128533B60893804631193,Pashchimi Singhbhum,jharkhand,west singhbhum,alias
+76128533B1222571856670,Hazaribagh,jharkhand,hazaribag,close spelling
+76128533B44632955875385,Chatra,jharkhand,chatra,exact
+76128533B18931932305748,Purbi Singhbhum,jharkhand,east singhbhum,alias
+76128533B43180268042348,Kodarma,jharkhand,koderma,alias
+76128533B75529869544465,Giridih,jharkhand,giridih,exact
+76128533B35439951183692,Lohardaga,jharkhand,lohardaga,exact
+76128533B49805675626253,Sahibganj,jharkhand,sahibganj,exact
+76128533B58697472287618,Godda,jharkhand,godda,exact
+76128533B6050540865870,Palamu,jharkhand,palamu,exact
+76128533B94847743365739,Dhanbad,jharkhand,dhanbad,exact
+76128533B18802630191461,Dumka,jharkhand,dumka,exact
+76128533B30016122738302,Bokaro,jharkhand,bokaro,exact
+76128533B90068096507942,Deoghar,jharkhand,deoghar,exact
+76128533B80916614857890,Gumla,jharkhand,gumla,exact
+76128533B79263581040575,Ramgarh,jharkhand,ramgarh,exact
+76128533B12294379827032,Garhwa,jharkhand,garhwa,exact
+76128533B71439508543442,Ranchi,jharkhand,ranchi,exact
+76128533B45381195840581,Pakur,jharkhand,pakur,exact
+76128533B45623818137574,Arwal,bihar,arwal,exact
+76128533B83462627230182,Bhagalpur,bihar,bhagalpur,exact
+76128533B32499449492865,Purnia,bihar,purnea,alias
+76128533B29293163114565,Madhepura,bihar,madhepura,exact
+76128533B65773363805797,Kishanganj,bihar,kishanganj,exact
+76128533B91871300208785,Gaya,bihar,gaya,exact
+76128533B54517225652088,Banka,bihar,banka,exact
+76128533B21485639457044,Aurangabad,bihar,aurangabad,exact
+76128533B36625800127334,Nawada,bihar,nawada,exact
+76128533B4745348385341,Araria,bihar,araria,exact
+76128533B17762399278073,Pashchim Champaran,bihar,pashchim champaran,exact
+76128533B88481188307630,Muzaffarpur,bihar,muzaffarpur,exact
+76128533B19903856317609,Saran,bihar,saran,exact
+76128533B29672216830072,Sheikhpura,bihar,sheikhpura,exact
+76128533B24101991435637,Jehanabad,bihar,jehanabad,exact
+76128533B24755983727265,Saharsa,bihar,saharsa,exact
+76128533B93214480696409,Gopalganj,bihar,gopalganj,exact
+76128533B91445917652173,Vaishali,bihar,vaishali,exact
+76128533B14033116794334,Siwan,bihar,siwan,exact
+76128533B74961596993088,Sheohar,bihar,sheohar,exact
+76128533B12244320360965,Buxar,bihar,buxar,exact
+76128533B90384580518633,Madhubani,bihar,madhubani,exact
+76128533B62794162648247,Supaul,bihar,supaul,exact
+76128533B60721316645780,Patna,bihar,patna,exact
+76128533B66426066081507,Bhojpur,bihar,bhojpur,exact
+76128533B12694285477701,Darbhanga,bihar,darbhanga,exact
+76128533B66790149147330,Samastipur,bihar,samastipur,exact
+76128533B78904410352326,Kaimur (Bhabua),bihar,kaimur,alias
+76128533B33458049385696,Rohtas,bihar,rohtas,exact
+76128533B78970756356546,Khagaria,bihar,khagaria,exact
+76128533B40868676647207,Munger,bihar,munger,exact
+76128533B21922686388534,Sitamarhi,bihar,sitamarhi,exact
+76128533B49017555803526,Purba Champaran,bihar,purbi champaran,close spelling
+76128533B98985252129882,Lakhisarai,bihar,lakhisarai,exact
+76128533B16781044866906,Jamui,bihar,jamui,exact
+76128533B5855800361016,Begusarai,bihar,begusarai,exact
+76128533B51363853289247,Nalanda,bihar,nalanda,exact
+76128533B27432148084533,Katihar,bihar,katihar,exact
+76128533B67580812983244,Gurgaon,haryana,gurugram,alias
+76128533B23956636471502,Yamunanagar,haryana,yamunanagar,exact
+76128533B71088079535368,Palwal,haryana,palwal,exact
+76128533B58876508630362,Panchkula,haryana,panchkula,exact
+76128533B80016894369263,Mewat,haryana,nuh,alias
+76128533B70554191137208,Jhajjar,haryana,jhajjar,exact
+76128533B42646400584570,Bhiwani,haryana,bhiwani,exact
+76128533B64596101949699,Kaithal,haryana,kaithal,exact
+76128533B69536039643660,Sonipat,haryana,sonipat,exact
+76128533B6330405394721,Karnal,haryana,karnal,exact
+76128533B94710820075529,Kurukshetra,haryana,kurukshetra,exact
+76128533B45106682783501,Jind,haryana,jind,exact
+76128533B86048662040782,Panipat,haryana,panipat,exact
+76128533B64161607349718,Mahendragarh,haryana,mahendragarh,exact
+76128533B10727492375508,Fatehabad,haryana,fatehabad,exact
+76128533B40638696154891,Faridabad,haryana,faridabad,exact
+76128533B84837672903805,Sirsa,haryana,sirsa,exact
+76128533B22732185131019,Hisar,haryana,hisar,exact
+76128533B22722327711505,Rewari,haryana,rewari,exact
+76128533B12244045944458,Rohtak,haryana,rohtak,exact
+76128533B95049353851516,Ambala,haryana,ambala,exact
+76128533B56050914259601,Chandigarh,chandigarh,chandigarh,exact
+76128533B1711704044407,North Goa,goa,north goa,exact
+76128533B63117839967753,South Goa,goa,south goa,exact
+76128533B28397307540277,North  & Middle Andaman,andaman-&-nicobar-islands,north and middle andaman,alias
+76128533B22587307937261,South Andaman,andaman-&-nicobar-islands,south andaman,exact
+76128533B33103505211400,Nicobars,andaman-&-nicobar-islands,nicobar,alias
+76128533B6828791241172,Lohit,arunachal-pradesh,lohit,exact
+76128533B95764075909869,West Siang,arunachal-pradesh,west siang,exact
+76128533B84689409020934,Upper Subansiri,arunachal-pradesh,upper subansiri,exact
+76128533B9558749744242,Changlang,arunachal-pradesh,changlang,exact
+76128533B22715430000002,Longding,arunachal-pradesh,longding,exact
+76128533B90913053845537,Lower Subansiri,arunachal-pradesh,lower subansiri,exact
+76128533B76129461078086,East Kameng,arunachal-pradesh,east kameng,exact
+76128533B76058958071350,Upper Siang,arunachal-pradesh,upper siang,exact
+76128533B55878637000592,Anjaw,arunachal-pradesh,anjaw,exact
+76128533B95910687666425,Siang,arunachal-pradesh,siang,exact
+76128533B11651252780045,Dibang Valley,arunachal-pradesh,dibang valley,exact
+76128533B31405919461443,Kurung Kumey,arunachal-pradesh,kurung kumey,exact
+76128533B61235952222315,West Kameng,arunachal-pradesh,west kameng,exact
+76128533B38784530776316,Lower Dibang Valley,arunachal-pradesh,lower dibang valley,exact
+76128533B18668117085772,Tawang,arunachal-pradesh,tawang,exact
+76128533B17472905712757,Papum Pare,arunachal-pradesh,papum pare,exact
+76128533B91472319248603,Goalpara,assam,goalpara,exact
+76128533B40995085026980,Nalbari,assam,nalbari,exact
+76128533B25835998628545,Dhubri,assam,dhubri,exact
+76128533B21722277889516,Sivasagar,assam,sivasagar,exact
+76128533B23092176497025,Karimganj,assam,sribhumi,alias
+76128533B8920527783032,Tinsukia,assam,tinsukia,exact
+76128533B16749627383755,Hailakandi,assam,hailakandi,exact
+76128533B56012535339305,Chirang,assam,chirang,exact
+76128533B50650763703739,Dhemaji,assam,dhemaji,exact
+76128533B17968019348564,Morigaon,assam,morigaon,exact
+76128533B38548995376745,Karbi Anglong East,assam,karbi anglong,close spelling
+76128533B85627242103654,Lakhimpur,assam,lakhimpur,exact
+76128533B46490409917345,Bongaigaon,assam,bongaigaon,exact
+76128533B8221925175605,Baksa,assam,baksa,exact
+76128533B13437137070957,Nagaon,assam,nagaon,exact
+76128533B26964150246712,Cachar,assam,cachar,exact
+76128533B96719327593873,Darrang,assam,darrang,exact
+76128533B66682530790248,Kamrup,assam,kamrup,exact
+76128533B57825981663822,Dibrugarh,assam,dibrugarh,exact
+76128533B47772746709007,Barpeta,assam,barpeta,exact
+76128533B41005496708834,Sonitpur,assam,sonitpur,exact
+76128533B20307518801538,Udalguri,assam,udalguri,exact
+76128533B55519385298440,Golaghat,assam,golaghat,exact
+76128533B38230828972906,Kamrup Metropolitan,assam,kamrup metropolitan,exact
+76128533B66125202864966,Dima Hasao,assam,dima hasao,exact
+76128533B91480770176940,Kokrajhar,assam,kokrajhar,exact
+76128533B334793883930,Jorhat,assam,jorhat,exact
+76128533B83105693975079,Yanam,puducherry,yanam,"exact, other state"
+76128533B62624361588317,Karaikal,puducherry,karaikal,exact
+76128533B29873478326363,Puducherry,puducherry,puducherry,exact
+76128533B41246169049488,Mahe,puducherry,mahe,exact
+76128533B97836280165555,Lunglei,mizoram,lunglei,exact
+76128533B38141181853016,Kolasib,mizoram,kolasib,exact
+76128533B70210707786180,Lawngtlai,mizoram,lawngtlai,exact
+76128533B35468154415031,Saiha,mizoram,siaha,alias
+76128533B39039541714099,Champhai,mizoram,champhai,exact
+76128533B49456368048033,Serchhip,mizoram,serchhip,exact
+76128533B34203923268864,Aizawl,mizoram,aizawl,exact
+76128533B77336742344288,Mamit,mizoram,mamit,exact
+76128533B59855617266389,Chandel,manipur,chandel,exact
+76128533B11421856387892,Tamenglong,manipur,tamenglong,exact
+76128533B44190672061408,Ukhrul,manipur,ukhrul,exact
+76128533B14403163214152,Bishnupur,manipur,bishnupur,exact
+76128533B50969226102213,Churachandpur,manipur,churachandpur,exact
+76128533B44197302080139,Thoubal,manipur,thoubal,exact
+76128533B30779259886340,Imphal East,manipur,imphal east,exact
+76128533B56326354019534,Kangpokpi,manipur,kangpokpi,exact
+76128533B99807650893733,Imphal West,manipur,imphal west,exact
+76128533B23611090346849,Mon,nagaland,mon,exact
+76128533B82052450002431,Tuensang,nagaland,tuensang,exact
+76128533B82793215586362,Mokokchung,nagaland,mokokchung,exact
+76128533B66411945144923,Longleng,nagaland,longleng,exact
+76128533B13733639953372,Phek,nagaland,phek,exact
+76128533B53671786151110,Kohima,nagaland,kohima,exact
+76128533B67210465807627,Wokha,nagaland,wokha,exact
+76128533B58058152513003,Zunheboto,nagaland,zunheboto,exact
+76128533B49100243723360,Kiphire,nagaland,kiphire,exact
+76128533B85747247216737,Dimapur,nagaland,dimapur,exact
+76128533B2970909480221,Peren,nagaland,peren,exact
+76128533B67044589012853,Khowai,tripura,khowai,exact
+76128533B43965372582859,Sipahijula,tripura,sepahijala,alias
+76128533B97225684979956,West Tripura,tripura,west tripura,exact
+76128533B42970684683247,Dhalai,tripura,dhalai,exact
+76128533B4720703924950,Unokoti,tripura,unakoti,close spelling
+76128533B77134386587213,North Tripura,tripura,north tripura,exact
+76128533B94126463611805,Gomati,tripura,gomati,exact
+76128533B67748245133340,South Tripura,tripura,south tripura,exact
+76128533B79750857313751,South Garo Hills,meghalaya,south garo hills,exact
+76128533B70570208114113,Ribhoi,meghalaya,ri bhoi,exact
+76128533B49246671500878,East Khasi Hills,meghalaya,east khasi hills,exact
+76128533B42153891534463,West Khasi Hills,meghalaya,west khasi hills,exact
+76128533B27102120636500,South West Khasi Hills,meghalaya,south west khasi hills,exact
+76128533B96195300293897,West Garo Hills,meghalaya,west garo hills,exact
+76128533B52906466328910,South West Garo Hills,meghalaya,south west garo hills,exact
+76128533B70185077694103,East Jaintia Hills,meghalaya,east jaintia hills,exact
+76128533B84622469201834,West Jaintia Hills,meghalaya,west jaintia hills,exact
+76128533B40535123096970,East Garo Hills,meghalaya,east garo hills,exact
+76128533B35759455556328,North Garo Hills,meghalaya,north garo hills,exact
+76128533B73736605657091,Bemetra,chhattisgarh,bemetara,close spelling
+76128533B47840093719460,Bastar,chhattisgarh,bastar,exact
+76128533B17292264941997,Mungeli,chhattisgarh,mungeli,exact
+76128533B81964529079574,Bilaspur,chhattisgarh,bilaspur,exact
+76128533B93063337202124,Gariaband,chhattisgarh,gariaband,exact
+76128533B48077510234542,Kabeerdham,chhattisgarh,kabirdham,close spelling
+76128533B53316015271969,Sukma,chhattisgarh,sukma,exact
+76128533B26755490628656,Uttar Bastar Kanker,chhattisgarh,north bastar kanker,alias
+76128533B14292125820380,Dakshin Bastar Dantewada,chhattisgarh,dantewada,alias
+76128533B52487813780503,Surguja,chhattisgarh,surguja,exact
+76128533B14598081584747,Balrampur,chhattisgarh,balrampur ramanujganj,alias
+76128533B12144400448811,Kondagaon,chhattisgarh,kondagaon,exact
+76128533B89979485471283,Narayanpur,chhattisgarh,narayanpur,exact
+76128533B15993411864574,Durg,chhattisgarh,durg,exact
+76128533B46979893461805,Surajpur,chhattisgarh,surajpur,exact
+76128533B66145460152555,Bijapur,chhattisgarh,bijapur,exact
+76128533B57691508962219,Raipur,chhattisgarh,raipur,exact
+76128533B54306414631532,Baloda Bazar,chhattisgarh,balodabazar bhatapara,alias
+76128533B90169585758701,Balod,chhattisgarh,balod,exact
+76128533B1621599562140,Koriya,chhattisgarh,korea,alias
+76128533B71714250401862,Dhamtari,chhattisgarh,dhamtari,exact
+76128533B89438858641946,Korba,chhattisgarh,korba,exact
+76128533B67018657649043,Raigarh,chhattisgarh,raigarh,exact
+76128533B53609934827566,Jashpur,chhattisgarh,jashpur,exact
+76128533B9759621355294,Mahasamund,chhattisgarh,mahasamund,exact
+76128533B6310527412636,Janjgir-Champa,chhattisgarh,janjgir champa,exact
+76128533B25020556592153,Rajnandgaon,chhattisgarh,rajnandgaon,exact
+76128533B50374927918374,Nainital,uttarakhand,nainital,exact
+76128533B67005208112053,Dehradun,uttarakhand,dehradun,exact
+76128533B74917207853309,Almora,uttarakhand,almora,exact
+76128533B2761749808956,Champawat,uttarakhand,champawat,exact
+76128533B81694682724865,Uttarkashi,uttarakhand,uttarkashi,exact
+76128533B46926146855114,Garhwal,uttarakhand,pauri garhwal,alias
+76128533B87833640460819,Hardwar,uttarakhand,haridwar,alias
+76128533B46038384763988,Rudraprayag,uttarakhand,rudraprayag,exact
+76128533B61134942989820,Tehri Garhwal,uttarakhand,tehri garhwal,exact
+76128533B64217423710469,Bageshwar,uttarakhand,bageshwar,exact
+76128533B38561771925520,Pithoragarh,uttarakhand,pithoragarh,exact
+76128533B69844709752120,Chamoli,uttarakhand,chamoli,exact
+76128533B46531174070538,Udham Singh Nagar,uttarakhand,udham singh nagar,exact
+76128533B41976979530466,Kannur,kerala,kannur,exact
+76128533B29330052395581,Pathanamthitta,kerala,pathanamthitta,exact
+76128533B86368264587575,Alappuzha,kerala,alappuzha,exact
+76128533B75519739609062,Ernakulam,kerala,ernakulam,exact
+76128533B61117593923933,Kollam,kerala,kollam,exact
+76128533B63366045987285,Kasaragod,kerala,kasargod,close spelling
+76128533B35083559759016,Idukki,kerala,idukki,exact
+76128533B3985531353014,Kozhikode,kerala,kozhikode,exact
+76128533B2576169508425,Kottayam,kerala,kottayam,exact
+76128533B75696328527555,Thrissur,kerala,thrissur,exact
+76128533B19581555782120,Palakkad,kerala,palakkad,exact
+76128533B33162455176756,Thiruvananthapuram,kerala,thiruvananthapuram,exact
+76128533B83861010847920,Malappuram,kerala,malappuram,exact
+76128533B82539771173603,Wayanad,kerala,wayanad,exact
+76128533B41477629049356,Lakshadweep,lakshadweep,lakshadweep,exact
+76128533B65820903826030,North District,sikkim,mangan,alias
+76128533B10270619600482,South District,sikkim,namchi,alias
+76128533B30151252629779,West District,sikkim,gyalshing,alias
+76128533B67639510673366,East District,sikkim,gangtok,alias
+76128533B71390118115414,Nadia,west-bengal,nadia,exact
+76128533B43049220506604,Dakshin Dinajpur,west-bengal,dakshin dinajpur,exact
+76128533B51402332870635,Murshidabad,west-bengal,murshidabad,exact
+76128533B72507508533064,Kolkata,west-bengal,kolkata,exact
+76128533B36734405131975,Maldah,west-bengal,malda,alias
+76128533B2860535426345,South Twenty Four Parganas,west-bengal,south twenty four parganas,exact
+76128533B17109302371020,Darjiling,west-bengal,darjeeling,alias
+76128533B99051523080987,Jalpaiguri,west-bengal,jalpaiguri,exact
+76128533B7157007143985,Uttar Dinajpur,west-bengal,uttar dinajpur,exact
+76128533B25373378863054,Purba Medinipur,west-bengal,purba medinipur,exact
+76128533B22077262393417,Haora,west-bengal,howrah,alias
+76128533B93453964263910,North Twenty Four Parganas,west-bengal,north twenty four parganas,exact
+76128533B53366745705922,Birbhum,west-bengal,birbhum,exact
+76128533B59121537940607,Barddhaman,west-bengal,purba bardhaman,alias
+76128533B20752885472650,Bankura,west-bengal,bankura,exact
+76128533B16811573188243,Puruliya,west-bengal,purulia,alias
+76128533B64156747739715,Koch Bihar,west-bengal,cooch behar,alias
+76128533B88812350838807,Paschim Medinipur,west-bengal,paschim medinipur,exact
+76128533B81857725777974,Hugli,west-bengal,hooghly,alias
+76128533B19630094725383,Pathankot,punjab,pathankot,exact
+76128533B51331331726928,Gurdaspur,punjab,gurdaspur,exact
+76128533B39368211148513,Patiala,punjab,patiala,exact
+76128533B54652028494758,Tarn Taran,punjab,tarn taran,exact
+76128533B37199077904074,Kapurthala,punjab,kapurthala,exact
+76128533B99919205026025,Fatehgarh Sahib,punjab,fatehgarh sahib,exact
+76128533B82601690264832,Sangrur,punjab,sangrur,exact
+76128533B41499938690181,Mansa,punjab,mansa,exact
+76128533B8426545955058,Amritsar,punjab,amritsar,exact
+76128533B13552746017223,Faridkot,punjab,faridkot,exact
+76128533B46195204843409,Ludhiana,punjab,ludhiana,exact
+76128533B13791982054894,Bathinda,punjab,bathinda,exact
+76128533B91211372620495,Jalandhar,punjab,jalandhar,exact
+76128533B50184713016881,Muktsar,punjab,sri muktsar sahib,alias
+76128533B18834172694083,Moga,punjab,moga,exact
+76128533B41747884279129,Hoshiarpur,punjab,hoshiarpur,exact
+76128533B24759700890118,Rupnagar,punjab,rupnagar,exact
+76128533B421757708753,Firozpur,punjab,ferozepur,alias
+76128533B7291413308870,Fazilka,punjab,fazilka,exact
+76128533B39051871473194,Barnala,punjab,barnala,exact
+76128533B12197302963241,Sahibzada Ajit Singh Nagar,punjab,sas nagar,alias
+76128533B14984770113274,Shahid Bhagat Singh Nagar,punjab,shaheed bhagat singh nagar,close spelling
+76128533B43335986553000,Mandya,karnataka,mandya,exact
+76128533B95879808095476,Mysore,karnataka,mysuru,alias
+76128533B80772392204057,Chikkaballapura,karnataka,chikkaballapur,close spelling
+76128533B84927972855096,Yadgir,karnataka,yadgiri,close spelling
+76128533B15550697205080,Chikmagalur,karnataka,chikkamagaluru,alias
+76128533B47594161132413,Chitradurga,karnataka,chitradurga,exact
+76128533B86721175299079,Haveri,karnataka,haveri,exact
+76128533B54396396829952,Dakshina Kannada,karnataka,dakshina kannada,exact
+76128533B284680734793,Raichur,karnataka,raichur,exact
+76128533B29292403538801,Kolar,karnataka,kolar,exact
+76128533B40495457052818,Bijapur,karnataka,vijayapura,alias
+76128533B79180273895456,Uttara Kannada,karnataka,uttara kannada,exact
+76128533B49597693387243,Davanagere,karnataka,davanagere,exact
+76128533B75110579117636,Dharwad,karnataka,dharwad,exact
+76128533B9794868259401,Bidar,karnataka,bidar,exact
+76128533B16628456658675,Chamarajanagar,karnataka,chamarajanagar,exact
+76128533B1083016608278,Gulbarga,karnataka,kalaburagi,alias
+76128533B33966968116377,Gadag,karnataka,gadag,exact
+76128533B4839184447445,Udupi,karnataka,udupi,exact
+76128533B83278580643229,Bagalkot,karnataka,bagalkote,alias
+76128533B54775433755383,Hassan,karnataka,hassan,exact
+76128533B85389886560116,Shimoga,karnataka,shivamogga,alias
+76128533B92621859299479,Bellary,karnataka,ballari,alias
+76128533B57609583882472,Kodagu,karnataka,kodagu,exact
+76128533B48075109668277,Bangalore Rural,karnataka,bengaluru rural,alias
+76128533B64905184636422,Tumkur,karnataka,tumakuru,alias
+76128533B74319098136622,Belgaum,karnataka,belagavi,alias
+76128533B79601545186231,Koppal,karnataka,koppal,exact
+76128533B76927648517269,Bangalore,karnataka,bengaluru urban,alias
+76128533B79600797037735,Ramanagara,karnataka,bengaluru south,alias
+76128533B59866172845044,Washim,maharashtra,washim,exact
+76128533B47816398970283,Ahmadnagar,maharashtra,ahilyanagar,alias
+76128533B98050240849249,Latur,maharashtra,latur,exact
+76128533B62490300334729,Solapur,maharashtra,solapur,exact
+76128533B50056157736049,Nashik,maharashtra,nashik,exact
+76128533B20474666262371,Osmanabad,maharashtra,dharashiv,alias
+76128533B39238815774480,Sindhudurg,maharashtra,sindhudurg,exact
+76128533B66719908763317,Kolhapur,maharashtra,kolhapur,exact
+76128533B31342633028465,Chandrapur,maharashtra,chandrapur,exact
+76128533B12380735325851,Akola,maharashtra,akola,exact
+76128533B27609096170969,Parbhani,maharashtra,parbhani,exact
+76128533B61814103412294,Yavatmal,maharashtra,yavatmal,exact
+76128533B63783580004876,Nanded,maharashtra,nanded,exact
+76128533B25344721013980,Dhule,maharashtra,dhule,exact
+76128533B93152786731267,Satara,maharashtra,satara,exact
+76128533B9892158671522,Sangli,maharashtra,sangli,exact
+76128533B86424887513424,Hingoli,maharashtra,hingoli,exact
+76128533B71380851181380,Pune,maharashtra,pune,exact
+76128533B76286653784168,Gondiya,maharashtra,gondia,alias
+76128533B63815467309300,Amravati,maharashtra,amravati,exact
+76128533B61304308285665,Nandurbar,maharashtra,nandurbar,exact
+76128533B8575303957680,Ratnagiri,maharashtra,ratnagiri,exact
+76128533B37486272752374,Wardha,maharashtra,wardha,exact
+76128533B39329594544563,Aurangabad,maharashtra,chhatrapati sambhaji nagar,alias
+76128533B70021405538438,Buldana,maharashtra,buldhana,alias
+76128533B36958871695926,Gadchiroli,maharashtra,gadchiroli,exact
+76128533B40156838070,Jalgaon,maharashtra,jalgaon,exact
+76128533B99895802074414,Raigarh,maharashtra,raigad,alias
+76128533B14243635342908,Bhandara,maharashtra,bhandara,exact
+76128533B5215906594478,Bid,maharashtra,beed,alias
+76128533B55603381222870,Jalna,maharashtra,jalna,exact
+76128533B74859418903113,Thane,maharashtra,thane,exact
+76128533B37148244536449,Palghar,maharashtra,palghar,exact
+76128533B16442413169750,Mumbai,maharashtra,mumbai,exact
+76128533B67326016655833,Mumbai Suburban,maharashtra,mumbai suburban,exact
+76128533B3026318797185,Nagpur,maharashtra,nagpur,exact
+76128533B6884509901047,Subarnapur,odisha,subarnapur,exact
+76128533B80656256583567,Puri,odisha,puri,exact
+76128533B60186573304899,Anugul,odisha,angul,alias
+76128533B64749652826710,Debagarh,odisha,deogarh,alias
+76128533B47448948912370,Koraput,odisha,koraput,exact
+76128533B99037046327658,Nabarangapur,odisha,nabarangpur,alias
+76128533B74482494441458,Bargarh,odisha,bargarh,exact
+76128533B32949331695897,Jagatsinghapur,odisha,jagatsinghpur,close spelling
+76128533B8798165946807,Kandhamal,odisha,kandhamal,exact
+76128533B52802748445403,Khordha,odisha,khordha,exact
+76128533B34216851275023,Mayurbhanj,odisha,mayurbhanj,exact
+76128533B85917349021677,Malkangiri,odisha,malkangiri,exact
+76128533B81147724102706,Baleshwar,odisha,balasore,alias
+76128533B84129562351919,Sambalpur,odisha,sambalpur,exact
+76128533B73854359719990,Gajapati,odisha,gajapati,exact
+76128533B32509926596077,Dhenkanal,odisha,dhenkanal,exact
+76128533B77719785699048,Nayagarh,odisha,nayagarh,exact
+76128533B70842759816811,Cuttack,odisha,cuttack,exact
+76128533B91818883767147,Jajapur,odisha,jajpur,alias
+76128533B70759200975708,Kalahandi,odisha,kalahandi,exact
+76128533B84772375641700,Baudh,odisha,boudh,alias
+76128533B98951704707517,Kendrapara,odisha,kendrapara,exact
+76128533B59504628511334,Kendujhar,odisha,kendujhar,exact
+76128533B633842538351,Ganjam,odisha,ganjam,exact
+76128533B6128685860104,Sundargarh,odisha,sundargarh,exact
+76128533B58797478961083,Bhadrak,odisha,bhadrak,exact
+76128533B33451850475260,Nuapada,odisha,nuapada,exact
+76128533B93240759409313,Jharsuguda,odisha,jharsuguda,exact
+76128533B50498617372937,Rayagada,odisha,rayagada,exact
+76128533B44395557448920,Balangir,odisha,balangir,exact
+76128533B86135761305702,Jhunjhunun,rajasthan,jhunjhunu,alias
+76128533B14849085202492,Jaisalmer,rajasthan,jaisalmer,exact
+76128533B20732636837048,Sikar,rajasthan,sikar,exact
+76128533B92044109913630,Hanumangarh,rajasthan,hanumangarh,exact
+76128533B43544960343942,Nagaur,rajasthan,nagaur,exact
+76128533B75922461866405,Barmer,rajasthan,barmer,exact
+76128533B72079972234594,Ganganagar,rajasthan,sri ganganagar,alias
+76128533B84094142280102,Jodhpur,rajasthan,jodhpur,exact
+76128533B66825707357376,Churu,rajasthan,churu,exact
+76128533B55039756001726,Bikaner,rajasthan,bikaner,exact
+76128533B50613523798301,Pratapgarh,rajasthan,pratapgarh,exact
+76128533B93441663686573,Bhilwara,rajasthan,bhilwara,exact
+76128533B54301724756864,Tonk,rajasthan,tonk,exact
+76128533B69412164931619,Bundi,rajasthan,bundi,exact
+76128533B28755611410447,Jaipur,rajasthan,jaipur,exact
+76128533B74447895476194,Kota,rajasthan,kota,exact
+76128533B9783509419210,Pali,rajasthan,pali,exact
+76128533B11082155919544,Rajsamand,rajasthan,rajsamand,exact
+76128533B60180372390230,Ajmer,rajasthan,ajmer,exact
+76128533B25576352747885,Bharatpur,rajasthan,bharatpur,exact
+76128533B12079567451207,Dungarpur,rajasthan,dungarpur,exact
+76128533B58527154065354,Chittaurgarh,rajasthan,chittorgarh,alias
+76128533B37392223136185,Udaipur,rajasthan,udaipur,exact
+76128533B59459156188335,Jalor,rajasthan,jalore,close spelling
+76128533B73809971322123,Dausa,rajasthan,dausa,exact
+76128533B49867917697487,Sirohi,rajasthan,sirohi,exact
+76128533B16889790752134,Ariyalur,tamil-nadu,ariyalur,exact
+76128533B89925537847414,Sivaganga,tamil-nadu,sivaganga,exact
+76128533B54279577656282,Thanjavur,tamil-nadu,thanjavur,exact
+76128533B89575258858457,Tiruvannamalai,tamil-nadu,tiruvannamalai,exact
+76128533B1629699732681,Ramanathapuram,tamil-nadu,ramanathapuram,exact
+76128533B52639434516056,Tirunelveli,tamil-nadu,tirunelveli,exact
+76128533B70974512658911,Virudhunagar,tamil-nadu,virudhunagar,exact
+76128533B45072089356239,Thiruvarur,tamil-nadu,tiruvarur,close spelling
+76128533B45592431373253,Thiruvallur,tamil-nadu,tiruvallur,close spelling
+76128533B1645877589145,Tiruchirappalli,tamil-nadu,tiruchirappalli,exact
+76128533B57036825942975,Tiruppur,tamil-nadu,tiruppur,exact
+76128533B79135514077232,Theni,tamil-nadu,theni,exact
+76128533B52590639744160,Salem,tamil-nadu,salem,exact
+76128533B71824979235503,Madurai,tamil-nadu,madurai,exact
+76128533B51799781997546,Perambalur,tamil-nadu,perambalur,exact
+76128533B28879432621383,Dindigul,tamil-nadu,dindigul,exact
+76128533B19335918192159,Karur,tamil-nadu,karur,exact
+76128533B4743808419896,Dharmapuri,tamil-nadu,dharmapuri,exact
+76128533B51372664315362,Namakkal,tamil-nadu,namakkal,exact
+76128533B51849218363622,Moradabad,uttar-pradesh,moradabad,exact
+76128533B7545062765383,Sambhal,uttar-pradesh,sambhal,exact
+76128533B84679668760735,Budaun,uttar-pradesh,budaun,exact
+76128533B7643504807381,Kanshiram Nagar,uttar-pradesh,kasganj,alias
+76128533B66612397499770,Bahraich,uttar-pradesh,bahraich,exact
+76128533B87317961648652,Hapur,uttar-pradesh,hapur,exact
+76128533B8998698404381,Sitapur,uttar-pradesh,sitapur,exact
+76128533B35465481868600,Samli,uttar-pradesh,shamli,close spelling
+76128533B34832354589031,Shrawasti,uttar-pradesh,shravasti,close spelling
+76128533B61760400952464,Meerut,uttar-pradesh,meerut,exact
+76128533B60862799554879,Aligarh,uttar-pradesh,aligarh,exact
+76128533B13272482176343,Bulandshahr,uttar-pradesh,bulandshahr,exact
+76128533B14534161138054,Bijnor,uttar-pradesh,bijnor,exact
+76128533B46268976217915,Baghpat,uttar-pradesh,bagpat,close spelling
+76128533B76479861129777,Kheri,uttar-pradesh,lakhimpur kheri,alias
+76128533B46682008877369,Rampur,uttar-pradesh,rampur,exact
+76128533B68554447699730,Bareilly,uttar-pradesh,bareilly,exact
+76128533B88758450653156,Mathura,uttar-pradesh,mathura,exact
+76128533B15342706434354,Etah,uttar-pradesh,etah,exact
+76128533B25208535254310,Hardoi,uttar-pradesh,hardoi,exact
+76128533B87371000929659,Balrampur,uttar-pradesh,balrampur,exact
+76128533B8878807356913,Mahamaya Nagar,uttar-pradesh,hathras,alias
+76128533B96870418529164,Shahjahanpur,uttar-pradesh,shahjahanpur,exact
+76128533B59596968713717,Farrukhabad,uttar-pradesh,farrukhabad,exact
+76128533B80966996849325,Kannauj,uttar-pradesh,kannauj,exact
+76128533B90071703601852,Pilibhit,uttar-pradesh,pilibhit,exact
+76128533B84772439394056,Mainpuri,uttar-pradesh,mainpuri,exact
+76128533B21119051307760,Jyotiba Phule Nagar,uttar-pradesh,amroha,alias
+76128533B91640519747726,Firozabad,uttar-pradesh,firozabad,exact
+76128533B1996088953603,Sultanpur,uttar-pradesh,sultanpur,exact
+76128533B53725063754801,Chitrakoot,uttar-pradesh,chitrakoot,exact
+76128533B18648944871057,Basti,uttar-pradesh,basti,exact
+76128533B40226077866964,Gorakhpur,uttar-pradesh,gorakhpur,exact
+76128533B49436035281620,Lucknow,uttar-pradesh,lucknow,exact
+76128533B73925919155567,Azamgarh,uttar-pradesh,azamgarh,exact
+76128533B60320291189162,Faizabad,uttar-pradesh,ayodhya,alias
+76128533B7879459377699,Ambedkar Nagar,uttar-pradesh,ambedkar nagar,exact
+76128533B73769926250842,Ballia,uttar-pradesh,ballia,exact
+76128533B23710487943819,Kanpur Nagar,uttar-pradesh,kanpur nagar,exact
+76128533B87515288456202,Sant Ravidas Nagar (Bhadohi),uttar-pradesh,bhadohi,alias
+76128533B40509297062120,Siddharthnagar,uttar-pradesh,siddharthnagar,exact
+76128533B20660206691661,Auraiya,uttar-pradesh,auraiya,exact
+76128533B54279951806726,Sant Kabir Nagar,uttar-pradesh,sant kabir nagar,exact
+76128533B98420041301261,Kaushambi,uttar-pradesh,kaushambi,exact
+76128533B15835290978888,Jalaun,uttar-pradesh,jalaun,exact
+76128533B7622369120497,Varanasi,uttar-pradesh,varanasi,exact
+76128533B20647769792365,Pratapgarh,uttar-pradesh,pratapgarh,exact
+76128533B27201270098470,Hamirpur,uttar-pradesh,hamirpur,exact
+76128533B67530641452031,Gonda,uttar-pradesh,gonda,exact
+76128533B80299348876357,Kanpur Dehat,uttar-pradesh,kanpur dehat,exact
+76128533B64732849735713,Jaunpur,uttar-pradesh,jaunpur,exact
+76128533B74938989340684,Bara Banki,uttar-pradesh,barabanki,exact
+76128533B11083100419963,Mahoba,uttar-pradesh,mahoba,exact
+76128533B29554440319099,Mahrajganj,uttar-pradesh,maharajganj,close spelling
+76128533B18243475101734,Mirzapur,uttar-pradesh,mirzapur,exact
+76128533B26931973511551,Kushinagar,uttar-pradesh,kushinagar,exact
+76128533B40023971667984,Deoria,uttar-pradesh,deoria,exact
+76128533B42623703243160,Unnao,uttar-pradesh,unnao,exact
+76128533B7124697440629,Fatehpur,uttar-pradesh,fatehpur,exact
+76128533B88623139855224,Mau,uttar-pradesh,mau,exact
+76128533B74057284038879,Rae Bareli,uttar-pradesh,raebareli,exact
+76128533B13908294104682,Amethi,uttar-pradesh,amethi,exact
+76128533B68984344044805,Ghaziabad,uttar-pradesh,ghaziabad,exact
+76128533B87051210355251,Muzaffarnagar,uttar-pradesh,muzaffarnagar,exact
+76128533B34462889864078,Gautam Buddha Nagar,uttar-pradesh,gautambuddha nagar,exact
+76128533B33437990510331,Saharanpur,uttar-pradesh,saharanpur,exact
+76128533B79784438258239,Etawah,uttar-pradesh,etawah,exact
+76128533B26296891809198,Agra,uttar-pradesh,agra,exact
+76128533B61321395333865,Cuddalore,tamil-nadu,cuddalore,exact
+76128533B64003397477352,Pudukkottai,tamil-nadu,pudukkottai,exact
+76128533B89374164863010,Vellore,tamil-nadu,vellore,exact
+76128533B89024397489955,Chennai,tamil-nadu,chennai,exact
+76128533B88466433485589,Nagapattinam,tamil-nadu,nagapattinam,exact
+76128533B86430586962522,Viluppuram,tamil-nadu,viluppuram,exact
+76128533B83644689337946,Kancheepuram,tamil-nadu,kancheepuram,exact
+76128533B53796141759805,Kanniyakumari,tamil-nadu,kanniyakumari,exact
+76128533B31241181851990,Thoothukkudi,tamil-nadu,thoothukudi,alias
+76128533B51368558457506,Allahabad,uttar-pradesh,prayagraj,alias
+76128533B13673614951516,Chandauli,uttar-pradesh,chandauli,exact
+76128533B66072086060089,Jhansi,uttar-pradesh,jhansi,exact
+76128533B45099378029175,Banda,uttar-pradesh,banda,exact
+76128533B52058654769647,Sonbhadra,uttar-pradesh,sonbhadra,exact
+76128533B59256192226816,Lalitpur,uttar-pradesh,lalitpur,exact
+76128533B49460554954204,Ghazipur,uttar-pradesh,ghazipur,exact
+76128533B35717069663408,Krishnagiri,tamil-nadu,krishnagiri,exact
+76128533B15337568968545,Erode,tamil-nadu,erode,exact
+76128533B4753404177348,Coimbatore,tamil-nadu,coimbatore,exact
+76128533B21812274124310,The Nilgiris,tamil-nadu,the nilgiris,exact
+76128533B91943656836526,Jhalawar,rajasthan,jhalawar,exact
+76128533B5628791558965,Alwar,rajasthan,alwar,exact
+76128533B98308664713511,Baran,rajasthan,baran,exact
+76128533B64898456093948,Dhaulpur,rajasthan,dholpur,alias
+76128533B28138828116492,Sawai Madhopur,rajasthan,sawai madhopur,exact
+76128533B96584288929219,Banswara,rajasthan,banswara,exact
+76128533B34069028331411,Karauli,rajasthan,karauli,exact
+76128533B8930157583904,Jangaon,telangana,jangaon,exact
+76128533B30246762498957,Bhadradri,telangana,bhadradri kothagudem,alias
+76128533B84676164211579,Hydrabad,telangana,hyderabad,close spelling
+76128533B53018054761164,Mancherial,telangana,mancherial,exact
+76128533B58104976570569,Karimnagar,telangana,karimnagar,exact
+76128533B58493775523243,Nizamabad,telangana,nizamabad,exact
+76128533B97126567441665,Medak,telangana,medak,exact
+76128533B31175522938788,Rangareddy,telangana,rangareddy,exact
+76128533B8892495882090,Nalgonda,telangana,nalgonda,exact
+76128533B31246189674263,Nagarkurnool,telangana,nagarkurnool,exact
+76128533B38354309367879,Adilabad,telangana,adilabad,exact
+76128533B33226396095315,Komaram Bheem,telangana,kumuram bheem asifabad,alias
+76128533B25280172436550,Nirmal,telangana,nirmal,exact
+76128533B21068662878849,Kamareddy,telangana,kamareddy,exact
+76128533B67054925852429,Jagtial,telangana,jagtial,exact
+76128533B60322704115131,Jayashankar,telangana,jayashankar bhupalpally,alias
+76128533B53373614632193,Peddapalli,telangana,peddapalli,exact
+76128533B21485897206517,Rajanna Sircilla,telangana,rajanna sircilla,exact
+76128533B40480360118262,Sangareddy,telangana,sangareddy,exact
+76128533B31111781432113,Siddipet,telangana,siddipet,exact
+76128533B96571577519224,Khammam,telangana,khammam,exact
+76128533B28290181894983,Mahabubabad,telangana,mahabubabad,exact
+76128533B63833971372360,Warangal (R),telangana,warangal,alias
+76128533B34824326075805,Warangal (U),telangana,hanumakonda,alias
+76128533B24594618908349,Suryapet,telangana,suryapet,exact
+76128533B85157820615002,Yadadri Bhongiri,telangana,yadadri bhuvanagiri,close spelling
+76128533B71056110198347,Medchal,telangana,medchal malkajgiri,alias
+76128533B74887942950962,Vikarabad,telangana,vikarabad,exact
+76128533B72829420975835,Jogulamba,telangana,jogulamba gadwal,alias
+76128533B49394025943542,Wanaparthy,telangana,wanaparthy,exact
+76128533B58170186574016,Mahabubnagar,telangana,mahabubnagar,exact
+76128533B99469070633974,Tirap,arunachal-pradesh,tirap,exact
+76128533B1875965515331,Namsai,arunachal-pradesh,namsai,exact
+76128533B53717296822608,East Siang,arunachal-pradesh,east siang,exact
+76128533B12129983841645,Kra Daadi,arunachal-pradesh,kra daadi,exact
+76128533B89228414823983,Charaideo,assam,charaideo,exact
+76128533B15157901669242,Majuli,assam,majuli,exact
+76128533B40714385808093,Biswanath,assam,biswanath,exact
+76128533B70315194619807,Hojai,assam,hojai,exact
+76128533B57995625790051,Karbi Anglong West,assam,west karbi anglong,alias
+76128533B20298037622173,South Salmara-Mankachar,assam,south salmara mankachar,exact
+76128533B29721759389119,Agar,madhya-pradesh,agar malwa,alias
+76128533B71254158898830,Pherzawl,manipur,pherzawl,exact
+76128533B36594996191182,Noney,manipur,noney,exact
+76128533B61831576863813,Tengnoupal,manipur,tengnoupal,exact
+76128533B66815680293072,Kamjong,manipur,kamjong,exact
+76128533B95642877176862,Senapati,manipur,senapati,exact
+76128533B82279368215419,Kakching,manipur,kakching,exact
+76128533B64881202564500,Jiribam,manipur,jiribam,exact
+76128533B71353370080255,North West,delhi,north west,exact
+76128533B58262202014972,New Delhi,delhi,new delhi,exact
+76128533B72485933575946,East,delhi,east,exact
+76128533B53136419849111,South West,delhi,south west,exact
+76128533B68379889579232,West,delhi,west,exact
+76128533B97089774514948,South,delhi,south,exact
+76128533B45574198291616,North ,delhi,north,exact
+76128533B9976625304286,North East,delhi,north east,exact
+76128533B1420136949169,South East,delhi,south east,exact
+76128533B19832024635761,Central,delhi,central,exact
+76128533B81419063387740,Shahdara,delhi,shahdara,exact
+76128533B23858286755005,Alipurduar,west-bengal,alipurduar,exact
+76128533B24861976740713,Jhargram,west-bengal,jhargram,exact
+76128533B60845263086042,Paschim Barddhaman,west-bengal,paschim bardhaman,close spelling
+76128533B78458325839103,Kalimpong,west-bengal,kalimpong,exact
+76128533B14968875277413,Narayanpet,telangana,narayanpet,exact
+76128533B84398038505400,Mulugu,telangana,mulugu,exact
+76128533B38767180038480,Niwari,madhya-pradesh,niwari,exact
+76128533B24017517661394,Pakke Kessang,arunachal-pradesh,pakke kessang,exact
+76128533B19898496046456,Kamle,arunachal-pradesh,kamle,exact
+76128533B46084756537322,Shi Yomi,arunachal-pradesh,shi yomi,exact
+76128533B25448742967716,Leparada,arunachal-pradesh,lepa rada,exact
+76128533B49993259380917,Lower Siang,arunachal-pradesh,lower siang,exact
+76128533B64903504311414,Hnahthial,mizoram,hnahthial,exact
+76128533B62486414019241,Saitual,mizoram,saitual,exact
+76128533B41321006511827,Khawzawl,mizoram,khawzawl,exact
+76128533B11403491783632,Tirupathur,tamil-nadu,tirupathur,exact
+76128533B22687502928564,Ranipet,tamil-nadu,ranipet,exact
+76128533B88669134807148,Chengalputtu,tamil-nadu,chengalpattu,close spelling
+76128533B19545859035458,Kallakurichi,tamil-nadu,kallakurichi,exact
+76128533B63176236753619,Mayiladuthurai,tamil-nadu,mayiladuthurai,exact
+76128533B27604563137530,Tenkasi,tamil-nadu,tenkasi,exact
+76128533B38203190611533,Gaurella Pendra Marwahi,chhattisgarh,gaurela pendra marwahi,close spelling

@@ -1,0 +1,291 @@
+{{About|the district|its eponymous GHMC metropolitan area|Hyderabad}}
+{{Use dmy dates|date=February 2020}}
+{{Use Indian English|date=February 2020}}
+{{Infobox settlement
+| name               = Hyderabad district
+| type    = [[Districts of Telangana|District]]
+| image      = A_typical_charminar_evening.jpg
+| alt          = 
+| caption      = Panorama of [[Charminar|Charminar complex]]
+| image_map          = Hyderabad in Telangana (India).svg
+| map_alt            = 
+| map_caption        = Location in Telangana
+| coordinates        = {{coord|17.366|78.476}}
+| coor_pinpoint      = Hyderabad
+| subdivision_type   = Country
+| subdivision_name   = {{IND}}
+| subdivision_type1  = [[States and union territories of India|State]]
+| subdivision_name1  = {{seal|Telangana}}
+| subdivision_type2  = [[List of mandals in Telangana|Mandalas]]
+| subdivision_name2  = 16
+| established_title  = Established
+| established_date   = 1948
+| seat_type          = Headquarters
+| seat               = [[Hyderabad]]
+| area_total_km2     = 217
+| area_footnotes     = 
+| population_as_of   = 2011
+| population_total   = 3,943,323
+| population_footnotes = 
+| population_urban   = 100%
+| population_density_km2 = auto
+| demographics_type1 = Demographics
+| demographics1_title1 = [[Literacy in India|Literacy]]
+| demographics1_info1 = 83.25%
+| demographics1_title2 = Sex ratio
+| demographics1_info2 = 954
+| leader_title       = [[Parliament of India]]
+| leader_name        = [[Asaduddin Owaisi]]
+| leader_title1      = [[District Collector]]
+| leader_name1       = Harichandana Dasari , IAS<ref>{{URL|https://hyderabad.telangana.gov.in/about-district/whos-who//}}</ref>
+| leader_title2      = [[India Parliament|Parliament]] [[constituencies]]
+| leader_name2       = 1.[[Hyderabad (Lok Sabha constituency)|Hyderabad]]   
+2.[[Secunderabad (Lok Sabha constituency)|Secunderabad]]
+| leader_title3      = [[Telangana Legislative Assembly|Assembly constituencies]]
+| leader_name3       = {{bulleted list
+|1.[[Musheerabad (Assembly constituency)|Musheerabad]]
+|2.[[Malakpet (Assembly constituency)|Malakpet]]
+|3.[[Amberpet (Assembly constituency)|Amberpet]]
+|4.[[Khairatabad (Assembly constituency)|Khairatabad]]
+|5.[[Jubilee Hills (Assembly constituency)|Jubilee Hills]]
+|6.[[Sanathnagar (Assembly constituency)|Sanathnagar]]
+|7.[[Karwan (Assembly constituency)|Karwan]]
+|8.[[Nampally (Assembly constituency)|Nampally]]
+|9.[[Goshamahal (Assembly constituency)|Goshamahal]]
+|10.[[Charminar (Assembly constituency)|Charminar]]
+|11.[[Chandrayangutta (Assembly constituency)|Chandrayangutta]]
+|12.[[Yakutpura (Assembly constituency)|Yakutpura]]
+|13.[[Bahadurpura (Assembly constituency)|Bahadurpura]]
+|14.[[Secunderabad (Assembly constituency)|Secunderabad]]
+|15.[[Secunderabad Cantonment Assembly constituency|Secunderabad Cantt.]]
+}}
+| time_zone1          = [[Indian Standard Time|IST]]
+| utc_offset1        = +05:30
+| registration_plate = TG-09,10,11,12,13,14
+Police Department Vehicle Under '𝟎𝟗' Starting With '𝐏'
+| custom_label_sec1    = [[Roads in India|Major highways]]
+| custom_data_sec1    = [[National Highway 44 (India)|NH-44]], [[National Highway 65 (India)|NH-65]], [[National Highway 163 (India)|NH-163]], [[National Highway 765 (India)|NH-765]],
+| custom_label1_sec1   = Nominal GDP ( 2022-23 )
+| custom_data1_sec1   = {{INRConvert|228623.08|c|year=2022|mode=historical}} <ref>{{Cite web|title=Telangana Socio economic outlook|url=https://www.telangana.gov.in/wp-content/uploads/2024/07/Telangana-Socio-Economic-Outlook-2024.pdf}}</ref>
+| custom_label_sec2    = Average annual precipitation
+| custom_data_sec2    = 786.8 mm
+| custom_label1_sec2   = Per Capita Income (2022-23)
+| custom_data1_sec2   = {{INRConvert|494033|year=2022|mode=historical}}
+| website            = {{URL|http://hyderabad.telangana.gov.in/}}
+| official_name      = 
+}}
+
+'''Hyderabad district''' is a [[district]] in the state of [[Telangana]] in India that contains a part of the metropolitan area of [[Hyderabad]]. It is headed by a district collector who is drawn from the [[Indian Administrative Service|IAS]] cadre and is appointed by the [[Government of Telangana|state government]]. It is the smallest of all the districts in the state, but has the highest population density. Old MCH area, which is central region of Hyderabad city comes under this district. The district shares boundaries with [[Ranga Reddy district|Ranga Reddy]] and [[Medchal district|Medchal]] districts.
+
+== History ==
+[[File:Hyderabad District 1951&1961.jpg|thumb|Hyderabad District before and after 1956 with Taluks]]
+Hyderabad district was formed in 1948 after [[Operation Polo]] by merging [[Atraf-i-Balda|Atraf-a-Balda District]] and Baghat District. Baghat was previously a Taluk in Atraf-e-Balda District, and was made a separate district in 1931–34 under the subedar of Medak division. After formation of Andhra Pradesh by merging Telugu speaking of Hyderabad state in 1956 Hyderabad district boundary was altered Tandur Taluka which is Telugu speaking region of Gulbarga district was merged in Hyderabad district and Parigi Taluka of Mahabubnagar district and Vikarabad Taluka of Medak District also merged in Hyderabad district.<ref name="ap">{{cite web | url=http://www.aplegislature.org/c/document_library/get_file?uuid=e7f895b2-fcc2-456e-9f89-4f674bde3a6f&groupId=11343 | title=Hyderabad Legislative Assembly | publisher=AP Legislature | work=ECI | access-date=14 October 2014 | url-status=dead | archive-url=https://web.archive.org/web/20130804032941/http://www.aplegislature.org/c/document_library/get_file?uuid=e7f895b2-fcc2-456e-9f89-4f674bde3a6f&groupId=11343 | archive-date=4 August 2013 | df=dmy-all }}</ref> In 1978 Hyderabad district was later split into Hyderabad Urban District and [[Rangareddy|Hyderabad Rural District]]. Hyderabad Urban District was made by 4 Talukas are Charminar, Golkonda, Mushirabad and Secunderabad Talukas. [[Rangareddy|Hyderabad rural district]] was later renamed as [[Ranga Reddy District]].<ref name='Statoids'>{{cite web | url = http://www.statoids.com/yin.html | title = Districts of India | access-date = 2011-10-11 | last = Law | first = Gwillim | date = 2011-09-25 | work = Statoids}}</ref> Hyderabad Urban district subdivided in 16 Mandals in 1985 and consist of 2 Revenue division<ref>{{cite web|url=http://rangareddy.nic.in/profile-pdfs/1-13.pdf |title=Archived copy |access-date=2012-11-05 |url-status=dead |archive-url=https://web.archive.org/web/20120526071416/http://rangareddy.nic.in/profile-pdfs/1-13.pdf |archive-date=2012-05-26 }}</ref><ref>{{cite web |title=Welcome to Revenue Department| url = http://www.hyderabad.telangana.gov.in/revenue/revenue/index.aspx | access-date = 25 August 2014 | date = 2014|publisher=Revenue Department, Hyderabad}}</ref>
+
+== Administrative divisions ==
+
+Hyderabad District includes the area of the core area [[Greater Hyderabad Municipal Corporation]], Secunderabad Cantonment, and Osmania University. There are 16 administrative areas called [[tehsil|mandals (or tehsils)]] in Hyderabad. They are:<ref>{{cite web|title=Part-I State Administrative Divisions 2001–2011|url=http://www.censusindia.gov.in/2011census/maps/atlas/28part1.pdf|publisher=Census of India|access-date=18 January 2015|page=4,12}}</ref><ref>{{cite news|title=K Chandrasekhar Rao appoints collectors for new districts|url=https://www.deccanchronicle.com/nation/current-affairs/111016/k-chandrasekhar-rao-appoints-collectors-for-new-districts.html|access-date=13 October 2016|work=Deccan Chronicle|date=11 October 2016}}</ref>
+
+{| class="wikitable" style="width:425pt;"
+|-
+! # !! Hyderabad revenue division !! # !! Secunderabad revenue division
+|-
+|1 || [[Amberpet]] || 10 || [[Ameerpet]]
+|-
+|2 || [[Asifnagar]] || 11 || [[Khairtabad]]
+|-
+|3 || Bahadurpura || 12 || [[Marredpally]]
+|-
+|4 || Bandlaguda || 13 || [[Musheerabad]]
+|-
+|5 || [[Charminar]] || 14 || [[Tirumalagiri]]
+|-
+|6 || [[Golconda]] || 15 || [[Secunderabad]]
+|-
+|7 || [[Himayatnagar, Hyderabad|Himayatnagar]] || 16 ||   [[Shaikpet Hyderabad|Shaikpet]]
+|-
+|8 || [[Nampally, Hyderabad|Nampally]] || ||
+|-
+|9 || [[Saidabad mandal|Saidabad]]|| ||
+|-
+|}
+
+Hyderabad district comprises [[Greater Hyderabad Municipal Corporation#Administrative divisions of GHMC|15 Assembly constituencies]] in the core of the [[Greater Hyderabad Municipal Corporation]].<ref>{{Cite news|url=http://timesofindia.indiatimes.com/news/Voters-exceed-Hyderabads-population/articleshow/33715435.cms|title = Voters exceed Hyderabad's population! - Times of India|website = [[The Times of India]]| date=14 April 2014 }}</ref>
+
+== Geography ==
+[[File:Hyderabad District IN.jpg|thumb|270px|Hyderabad District]]
+Hyderabad district occupies an area of approximately {{convert|217|km2|sqmi}}.<ref name='Reference Annual'>{{cite book | editor-last = Srivastava | editor-first = Dayawanti | display-editors = etal | title = India 2010: A Reference Annual | chapter = States and Union Territories: Andhra Pradesh: Government | edition = 54th | publisher = Additional Director General, Publications Division, [[Ministry of Information and Broadcasting (India)]], [[Government of India]] | year = 2010 | location = New Delhi, India | pages = 1111–1112 | isbn = 978-81-230-1617-7}}</ref>
+
+== Demographics ==
+{{historical populations|11=1901|12=4,99,082|13=1911|14=6,27,720|15=1921|16=5,56,913|17=1931|18=5,88,217|19=1941|20=8,10,790|21=1951|22=10,83,634|23=1961|24=11,91,668|25=1971|26=16,82,284|27=1981|28=22,51,009|29=1991|30=31,45,939|31=2001|32=38,29,753|33=2011|34=39,43,323|percentages=pagr|footnote=source:<ref>[http://www.censusindia.gov.in/2011census/PCA/A2_Data_Table.html Decadal Variation In Population Since 1901]</ref>|align=middle}}
+In the [[2011 census of India|2011 census]] Hyderabad district's [[Demographics of India|population]] was 3,943,323, with a religious make-up of: Hindus (53.45%), Muslims (43.07%), Christians (2.22%), Jains (0.5%), Sikhs (0.29%) and Buddhists (0.03%);<ref>[https://www.census2011.co.in/data/religion/district/122-hyderabad.html] Hyderabad District Religion Census 2011</ref> 1.40% did not state any religion.<ref name="census2011">{{cite web| title = C-1 Population By Religious Community | url = http://www.censusindia.gov.in/2011census/c-01.html| publisher = Government of India, Ministry of Home Affairs| access-date =11 May 2016}} On this page, select "Andhra Pradesh" from the download menu. "District – Hyderabad" is at line 672 of the excel file.</ref> This gives it a ranking of 57th in India (out of a total of [[Districts of India|640]]).<ref name=districtcensus>{{cite web | url = http://www.census2011.co.in/district.php | title = District Census 2011 | access-date = 2011-09-30 | year = 2011 | publisher = Census2011.co.in}}</ref> The district has a population density of {{convert| 18480 |PD/sqkm|PD/sqmi}} .<ref name=districtcensus /> Its [[Family planning in India|population growth rate]] over the decade 2001–2011 was 4.71%.<ref name=districtcensus /> Hyderabad has a [[sex ratio]] of 943 [[Women in India|females]] for every 1000 males,<ref name=districtcensus /> and a [[Literacy in India|literacy rate]] of 80.96%.<ref name=districtcensus />
+{{bar box
+|title=Religions in Hyderabad district (2011)<ref name="Religion">{{cite web|title=C-16 Population By Religion - Andhra Pradesh|url=https://censusindia.gov.in/2011census/C-01/DDW28C-01%20MDDS.XLS|website=census.gov.in}}</ref>
+|titlebar=#Fcd116
+|left1=Religion
+|right1=Percent
+|float=left
+|bars=
+{{bar percent|[[Hinduism]]|darkorange|53.45}}
+{{bar percent|[[Islam]]|green|43.07}}
+{{bar percent|[[Christianity]]|blue|2.22}}
+{{bar percent|Other or not stated|black|1.40}}
+}}
+{| class="wikitable sortable"
+!Mandal
+!Hindu
+!Muslim 
+!Other 
+|-
+|[[Asif Nagar]]
+|195,068
+|style="background:green;color:white" |233,109
+|14,068
+|-
+|[[Golconda]]
+|71,624
+|style="background:green;color:white" |133,617
+|8,118
+|-
+|[[Bahadurpura]]
+|82,504
+|style="background:green;color:white" |375,729
+|9,925
+|-
+|[[Bandlaguda]]
+|106,806
+|style="background:green;color:white" |214,702
+|8,685
+|-
+|[[Charminar]]
+|21,939
+|style="background:green;color:white" |211,683
+|3,972
+|-
+|[[Saidabad]]
+|162,289
+|style="background:green;color:white" |174,555
+|8,878
+|-
+|[[Amberpet]]
+| style="background:darkorange" |117,554
+|31,310
+|4,694
+|-
+|[[Himayatnagar, Hyderabad|Himayathnagar]]
+| style="background:darkorange" |80,177
+|18,808
+|9,077
+|-
+|[[Nampally, Hyderabad|Nampally]]
+| style="background:darkorange" |134,578
+|38,918
+|15,883
+|-
+|[[Secunderabad]]
+| style="background:darkorange" |102,147
+|21,552
+|11,671
+|-
+|[[Ameerpet]]
+|style="background:darkorange" |51,069
+|3,625
+|4,376
+|-
+|[[Shaikpet]]
+| style="background:darkorange" |167831
+|71,461
+|11,600
+|-
+|[[Tirumalagiri]]
+| style="background:darkorange" |171,688
+|26,556
+|19,666
+|-
+|[[Marredpally]]
+| style="background:darkorange" |134,439
+|20,238
+|17,865
+|-
+|[[Musheerabad]]
+| style="background:darkorange" |261,404
+|67,376
+|19,081
+|-
+|[[Khairatabad]]
+|style="background:darkorange" |184,934
+|70,166
+|16,285
+|}
+{| class="wikitable"
+|+ Percent Muslim from 1981-2011<ref>{{ cite journal | url = https://www.cpsindia.org/dl/Blogs/Blog%2023%20Ch-AP.pdf| publisher = Centre for Policy Studies| title = What happened to the Christians of Andhra Pradesh| date = 2016| page = 9}}</ref>
+|-
+! Year !! Percent 
+|-
+| 1981 || 35.91
+|-
+| 1991 || 39.35
+|-
+| 2001 || 41.17
+|-
+| 2011 || 43.45
+|}
+
+===Language===
+{{Pie chart
+|thumb = left
+|caption = Languages of Hyderabad District (2011)<ref name="language">{{Cite web |title=Table C-16 Population by Mother Tongue: Andhra Pradesh (Urban)|url=https://censusindia.gov.in/nada/index.php/catalog/10254/download/13366/DDW-C16-TOWN-STMT-MDDS-2800.XLSX|website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+|label1 = [[Telugu language|Telugu]]
+|value1 = 46.35
+|color1 = steelblue
+|label2 = [[Urdu]]
+|value2 = 43.24
+|color2 = green
+|label3 = [[Hindi]]
+|value3 = 5.38
+|color3 = orange
+|label4 = [[Marathi language|Marathi]]
+|value4 = 1.73
+|color4 = red
+|label5 = [[Kannada language|Kannada]]
+|value5 = 1.15
+|color5 = darkslateblue
+|label6 = Others
+|value6 = 3.15
+|color6 = Grey
+}}
+{{clear}}
+
+== Climate ==
+{{Hyderabad weatherbox}}
+
+== Government ==
+The collectorate administers the district on behalf of the state government. The Hyderabad District does not have elected officials at the district level due to the absence of a [[District Councils of India|Zilla Parishad]] (District Legislature) although it has representations at the state ([[Member of the Legislative Assembly (India)|MLA]]) and Union level [[legislature]] ([[Member of Parliament#India|MP]]). In addition the entire district is contained within the jurisdiction of the [[GHMC]], the city administration. Representatives are popularly elected to various wards of GHMC.{{citation needed|date=February 2020}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{Commons category}}
+* [https://hyderabad.telangana.gov.in/ Official website]
+* [http://www.tsewallet.com/hyderabad-district-map-revenue-mandals-village-names-list/ Hyderabad new district map with villages and mandals list 2016]
+
+{{Geographic location
+|Centre = Hyderabad district
+|North = [[Medchal-Malkajgiri district]]
+|Northeast = [[Medchal-Malkajgiri district]]
+|East = [[Medchal-Malkajgiri district]]
+|Southeast =[[Medchal-Malkajgiri district]], [[Rangareddy district]]
+|South = [[Rangareddy district]]
+|Southwest = [[Rangareddy district]]
+|West = [[Rangareddy district]]
+|Northwest = [[Medchal-Malkajgiri district]], [[Rangareddy district]]
+}}
+{{Hyderabad district}}
+{{Hyderabad topics}}
+{{Neighbourhoods of Hyderabad}}
+{{Telangana}}
+{{Authority control}}
+
+[[Category:Hyderabad district, India| ]]
+[[Category:1948 establishments in India]]
+[[Category:Districts of Telangana]]

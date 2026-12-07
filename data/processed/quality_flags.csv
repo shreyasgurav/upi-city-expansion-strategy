@@ -1,0 +1,104 @@
+state,district,period,issue,detail
+andhra-pradesh,alluri sitharama raju,2026Q3,registered_users fell more than 10% in a quarter,"411,684 -> 286,338 (life-to-date counts should not fall)"
+andhra-pradesh,prakasam,2026Q3,registered_users fell more than 10% in a quarter,"1,391,582 -> 807,706 (life-to-date counts should not fall)"
+delhi,central,2026Q3,registered_users fell more than 10% in a quarter,"2,295,062 -> 1,159,911 (life-to-date counts should not fall)"
+delhi,new delhi,2026Q3,registered_users fell more than 10% in a quarter,"1,776,422 -> 982,296 (life-to-date counts should not fall)"
+delhi,north,2026Q3,registered_users fell more than 10% in a quarter,"2,039,167 -> 1,398,686 (life-to-date counts should not fall)"
+delhi,north west,2026Q3,registered_users fell more than 10% in a quarter,"2,150,430 -> 1,490,133 (life-to-date counts should not fall)"
+delhi,south west,2026Q3,registered_users fell more than 10% in a quarter,"2,807,436 -> 2,242,289 (life-to-date counts should not fall)"
+haryana,hisar,2026Q3,registered_users fell more than 10% in a quarter,"1,127,535 -> 921,745 (life-to-date counts should not fall)"
+jammu-&-kashmir,ganderbal,2026Q3,registered_users fell more than 10% in a quarter,"128,599 -> 112,650 (life-to-date counts should not fall)"
+uttarakhand,rudraprayag,2026Q2,registered_users fell more than 10% in a quarter,"118,655 -> 100,742 (life-to-date counts should not fall)"
+andaman-&-nicobar-islands,nicobar,2024Q1,registered_merchants fell more than 10% in a quarter,29 -> 26 (life-to-date counts should not fall)
+andhra-pradesh,alluri sitharama raju,2018Q2,registered_merchants fell more than 10% in a quarter,4 -> 3 (life-to-date counts should not fall)
+andhra-pradesh,alluri sitharama raju,2026Q3,registered_merchants fell more than 10% in a quarter,"11,247 -> 8,352 (life-to-date counts should not fall)"
+andhra-pradesh,ntr,2018Q2,registered_merchants fell more than 10% in a quarter,9 -> 8 (life-to-date counts should not fall)
+andhra-pradesh,prakasam,2026Q3,registered_merchants fell more than 10% in a quarter,"87,194 -> 51,319 (life-to-date counts should not fall)"
+arunachal-pradesh,anjaw,2023Q1,registered_merchants fell more than 10% in a quarter,8 -> 7 (life-to-date counts should not fall)
+bihar,nawada,2018Q3,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+chhattisgarh,janjgir champa,2018Q3,registered_merchants fell more than 10% in a quarter,9 -> 6 (life-to-date counts should not fall)
+chhattisgarh,sukma,2018Q2,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+delhi,central,2026Q3,registered_merchants fell more than 10% in a quarter,"209,427 -> 86,618 (life-to-date counts should not fall)"
+delhi,new delhi,2026Q3,registered_merchants fell more than 10% in a quarter,"127,391 -> 71,103 (life-to-date counts should not fall)"
+delhi,north,2026Q3,registered_merchants fell more than 10% in a quarter,"145,465 -> 124,297 (life-to-date counts should not fall)"
+delhi,north west,2026Q3,registered_merchants fell more than 10% in a quarter,"178,617 -> 128,956 (life-to-date counts should not fall)"
+delhi,south west,2026Q3,registered_merchants fell more than 10% in a quarter,"254,998 -> 186,890 (life-to-date counts should not fall)"
+gujarat,bhavnagar,2018Q3,registered_merchants fell more than 10% in a quarter,4 -> 3 (life-to-date counts should not fall)
+gujarat,panchmahals,2018Q3,registered_merchants fell more than 10% in a quarter,4 -> 2 (life-to-date counts should not fall)
+gujarat,sabarkantha,2018Q3,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+haryana,ambala,2018Q3,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+haryana,hisar,2026Q3,registered_merchants fell more than 10% in a quarter,"97,843 -> 76,923 (life-to-date counts should not fall)"
+himachal-pradesh,hamirpur,2018Q3,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+jammu-&-kashmir,jammu,2018Q3,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+madhya-pradesh,satna,2018Q3,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+manipur,pherzawl,2023Q4,registered_merchants fell more than 10% in a quarter,4 -> 3 (life-to-date counts should not fall)
+nagaland,meluri,2021Q4,registered_merchants fell more than 10% in a quarter,6 -> 5 (life-to-date counts should not fall)
+odisha,khordha,2018Q2,registered_merchants fell more than 10% in a quarter,4 -> 2 (life-to-date counts should not fall)
+odisha,koraput,2018Q2,registered_merchants fell more than 10% in a quarter,8 -> 4 (life-to-date counts should not fall)
+punjab,fazilka,2018Q3,registered_merchants fell more than 10% in a quarter,2 -> 1 (life-to-date counts should not fall)
+punjab,gurdaspur,2023Q1,registered_merchants fell more than 10% in a quarter,"38,175 -> 28,816 (life-to-date counts should not fall)"
+uttar-pradesh,lucknow,2023Q1,registered_merchants fell more than 10% in a quarter,"357,255 -> 320,646 (life-to-date counts should not fall)"
+west-bengal,alipurduar,2026Q3,registered_merchants fell more than 10% in a quarter,"56,482 -> 43,260 (life-to-date counts should not fall)"
+west-bengal,dakshin dinajpur,2018Q3,registered_merchants fell more than 10% in a quarter,6 -> 3 (life-to-date counts should not fall)
+andhra-pradesh,srikakulam,2019Q1,txn_count doubled or halved in one quarter,"1,240,632 -> 2,576,734"
+andhra-pradesh,tirupati,2019Q1,txn_count doubled or halved in one quarter,"2,578,141 -> 5,699,467"
+andhra-pradesh,visakhapatnam,2018Q3,txn_count doubled or halved in one quarter,"1,404,079 -> 2,825,221"
+andhra-pradesh,vizianagaram,2019Q1,txn_count doubled or halved in one quarter,"1,549,899 -> 3,243,425"
+delhi,central,2026Q3,txn_count doubled or halved in one quarter,"138,308,624 -> 68,719,951"
+delhi,east,2018Q4,txn_count doubled or halved in one quarter,"1,137,778 -> 2,387,471"
+delhi,north west,2018Q4,txn_count doubled or halved in one quarter,"1,269,410 -> 2,631,579"
+delhi,south east,2018Q4,txn_count doubled or halved in one quarter,"1,501,761 -> 3,128,651"
+haryana,faridabad,2018Q4,txn_count doubled or halved in one quarter,"1,088,345 -> 2,499,288"
+haryana,gurugram,2019Q1,txn_count doubled or halved in one quarter,"4,995,593 -> 10,105,116"
+jharkhand,bokaro,2018Q4,txn_count doubled or halved in one quarter,"1,796,148 -> 882,844"
+karnataka,bengaluru urban,2019Q1,txn_count doubled or halved in one quarter,"28,907,063 -> 59,064,825"
+maharashtra,pune,2020Q2,txn_count doubled or halved in one quarter,"85,765,872 -> 38,716,794"
+manipur,imphal west,2023Q2,txn_count doubled or halved in one quarter,"1,081,345 -> 534,199"
+odisha,balasore,2019Q4,txn_count doubled or halved in one quarter,"2,425,216 -> 5,356,560"
+odisha,dhenkanal,2018Q4,txn_count doubled or halved in one quarter,"1,740,572 -> 828,368"
+odisha,dhenkanal,2019Q4,txn_count doubled or halved in one quarter,"1,040,518 -> 2,095,008"
+odisha,khordha,2018Q3,txn_count doubled or halved in one quarter,"1,524,462 -> 5,876,048"
+odisha,nayagarh,2018Q4,txn_count doubled or halved in one quarter,"1,300,594 -> 642,313"
+rajasthan,jaipur,2019Q1,txn_count doubled or halved in one quarter,"7,928,107 -> 17,477,572"
+tamil-nadu,chengalpattu,2020Q2,txn_count doubled or halved in one quarter,"8,914,412 -> 4,254,564"
+tamil-nadu,chennai,2020Q2,txn_count doubled or halved in one quarter,"18,915,185 -> 9,051,786"
+telangana,hyderabad,2019Q1,txn_count doubled or halved in one quarter,"6,923,412 -> 14,543,912"
+telangana,hyderabad,2020Q2,txn_count doubled or halved in one quarter,"36,362,094 -> 17,074,901"
+telangana,medchal malkajgiri,2019Q1,txn_count doubled or halved in one quarter,"6,260,178 -> 14,462,336"
+telangana,rangareddy,2019Q1,txn_count doubled or halved in one quarter,"6,354,449 -> 14,534,815"
+telangana,sangareddy,2019Q1,txn_count doubled or halved in one quarter,"1,020,098 -> 2,168,068"
+uttar-pradesh,gautambuddha nagar,2018Q4,txn_count doubled or halved in one quarter,"3,065,832 -> 6,294,978"
+uttar-pradesh,sitapur,2018Q4,txn_count doubled or halved in one quarter,"1,375,605 -> 444,021"
+uttarakhand,rudraprayag,2024Q2,txn_count doubled or halved in one quarter,"1,130,022 -> 2,445,493"
+uttarakhand,rudraprayag,2025Q2,txn_count doubled or halved in one quarter,"1,391,321 -> 3,203,407"
+uttarakhand,rudraprayag,2026Q2,txn_count doubled or halved in one quarter,"1,477,452 -> 4,124,958"
+west-bengal,bankura,2018Q4,txn_count doubled or halved in one quarter,"5,781,016 -> 1,788,340"
+west-bengal,bankura,2019Q4,txn_count doubled or halved in one quarter,"2,789,574 -> 8,003,537"
+west-bengal,bankura,2020Q1,txn_count doubled or halved in one quarter,"8,003,537 -> 3,050,418"
+west-bengal,birbhum,2018Q4,txn_count doubled or halved in one quarter,"3,913,508 -> 1,511,800"
+west-bengal,birbhum,2019Q4,txn_count doubled or halved in one quarter,"2,213,381 -> 5,277,361"
+west-bengal,birbhum,2020Q1,txn_count doubled or halved in one quarter,"5,277,361 -> 2,202,906"
+west-bengal,kolkata,2018Q3,txn_count doubled or halved in one quarter,"1,223,739 -> 2,538,562"
+west-bengal,murshidabad,2018Q3,txn_count doubled or halved in one quarter,"1,461,280 -> 4,343,864"
+west-bengal,nadia,2018Q3,txn_count doubled or halved in one quarter,"1,139,868 -> 3,929,473"
+west-bengal,nadia,2018Q4,txn_count doubled or halved in one quarter,"3,929,473 -> 1,793,170"
+west-bengal,north twenty four parganas,2018Q3,txn_count doubled or halved in one quarter,"2,455,431 -> 5,396,753"
+west-bengal,paschim bardhaman,2018Q4,txn_count doubled or halved in one quarter,"3,161,076 -> 1,303,207"
+west-bengal,purba bardhaman,2018Q4,txn_count doubled or halved in one quarter,"4,051,451 -> 1,688,398"
+west-bengal,purba bardhaman,2019Q4,txn_count doubled or halved in one quarter,"2,457,871 -> 5,271,820"
+west-bengal,purba medinipur,2018Q3,txn_count doubled or halved in one quarter,"1,014,065 -> 3,009,112"
+west-bengal,purulia,2018Q4,txn_count doubled or halved in one quarter,"2,959,475 -> 1,015,000"
+west-bengal,purulia,2019Q4,txn_count doubled or halved in one quarter,"1,345,415 -> 4,045,698"
+west-bengal,purulia,2020Q1,txn_count doubled or halved in one quarter,"4,045,698 -> 1,473,229"
+andhra-pradesh,markapuram,2026Q3 to 2026Q3,district not present in every quarter,1 of 35 quarters
+andhra-pradesh,polavaram,2026Q3 to 2026Q3,district not present in every quarter,1 of 35 quarters
+arunachal-pradesh,anjaw,2018Q2 to 2026Q3,district not present in every quarter,34 of 35 quarters
+arunachal-pradesh,shi yomi,2018Q2 to 2026Q3,district not present in every quarter,33 of 35 quarters
+delhi,central north,2026Q3 to 2026Q3,district not present in every quarter,1 of 35 quarters
+delhi,old delhi,2026Q3 to 2026Q3,district not present in every quarter,1 of 35 quarters
+delhi,outer north,2026Q3 to 2026Q3,district not present in every quarter,1 of 35 quarters
+delhi,shahdara,2018Q1 to 2026Q2,district not present in every quarter,34 of 35 quarters
+goa,kushavati,2026Q3 to 2026Q3,district not present in every quarter,1 of 35 quarters
+haryana,hansi,2026Q3 to 2026Q3,district not present in every quarter,1 of 35 quarters
+nagaland,niuland,2018Q4 to 2026Q3,district not present in every quarter,32 of 35 quarters
+all,all,2018Q1 to 2022Q3,registered_merchants missing,"1,885 district-quarters, all in the early years"

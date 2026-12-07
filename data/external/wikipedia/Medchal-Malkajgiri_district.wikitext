@@ -1,0 +1,275 @@
+{{Use dmy dates|date=November 2026}}
+{{Use Indian English|date=November 2026}}
+
+{{Infobox settlement
+| name = Medchal–Malkajgiri
+| type = [[Districts of Telangana|District]] of [[Telangana]]
+| total_type = Total
+| native_name = మేడ్చల్ మల్కాజ్‌గిరి
+| image = {{Photomontage
+| photo1a      = Jagannath Temple Hyderabad.jpg
+| photo1b      = Birds at Pragathi Nagar Lake Hyderabad Telangana (53205).jpg
+| photo2a      = CDFD campus.jpg
+| photo2b      = Entrance of Shilparamam, Jubileehills.jpg
+| photo3a      = Uppal stadium Rajiv Gandhi International Cricket Stadium.jpg
+| spacing      = 2
+| color_border = white
+| size         = 250
+| color        = white
+| foot_montage = '''Clockwise from top:'''<br/> The Jagannath Temple in Hyderabad, Pragati Nagar lake, CDFD Campus, Shilparamam, [[Rajiv Gandhi International Cricket Stadium]]
+}}
+| alt = 
+| mapframe = yes
+| mapframe-point = none
+| map_alt = 
+| map_caption = Location in Telangana
+| coordinates = 
+| coor_pinpoint = Medchal
+| subdivision_type = Country
+| subdivision_name = {{flag|India}}
+| subdivision_type1 = [[States and union territories of India|State]]
+| subdivision_name1 = [[File:Emblem of Telangana.svg|25px|alt=Emblem of Telangana]] [[Telangana]]
+| established_title = Established
+| established_date = 11 October 2016
+| seat_type = Headquarters
+| seat = [[Shamirpet]]
+| parts_type = [[List of mandals in Telangana|Mandals]]
+| parts_style = para
+| p1 = 15
+| area_total_km2 = 1084
+| area_footnotes = 
+| population_as_of = 2020
+| population_total = 2440073<ref>{{cite web |title=Demography |url=https://medchal-malkajgiri.telangana.gov.in/demography/ |website=Medchal–Malkajgiri District, Government of Telangana |access-date=5 November 2026}}</ref>
+| population_footnotes = 
+| population_urban = 2230245
+| population_density_km2 = auto
+| demographics_type1 = Demographics
+| demographics1_title1 = [[Literacy in India|Literacy]]
+| demographics1_info1 = 82.49%
+| demographics1_title2 = Sex ratio
+| demographics1_info2 = 957
+| leader_title = [[District magistrate|District Collector]]
+| leader_name = Mikkilineni Manu Choudary, IAS
+| leader_title1 = [[Lok Sabha|Parliament]] constituencies
+| leader_name1 = 1 ([[Malkajgiri Lok Sabha constituency|Malkajgiri]])
+| leader_title2 = [[Telangana Legislative Assembly|Assembly]] constituencies
+| leader_name2 = 5<br/>([[Medchal Assembly constituency|Medchal]], [[Malkajgiri Assembly constituency|Malkajgiri]], [[Quthbullapur Assembly constituency|Quthbullapur]], [[Kukatpally Assembly constituency|Kukatpally]], [[Uppal Assembly constituency|Uppal]])
+| time_zone1 = [[Indian Standard Time|IST]]
+| utc_offset1 = +05:30
+| registration_plate = TG–08<ref>{{cite web |title=District Codes |url=https://www.transport.telangana.gov.in/html/registration-districtcodes.html |website=Government of Telangana, Transport Department}}</ref>
+| custom_label_sec1 = Nominal GDP (2022-23)
+| custom_data_sec1 = {{INRConvert|88866.72|c|year=2022|mode=historical}} <ref>{{cite web |url=https://www.telangana.gov.in/wp-content/uploads/2024/07/Telangana-Socio-Economic-Outlook-2024.pdf |title=Telangana Socio-Economic Outlook 2024 |publisher=Government of Telangana |format=PDF}}</ref>
+| custom_label_sec2 = Per Capita Income (2022-23)
+| custom_data_sec2 = {{INRConvert|295514|year=2022|mode=historical}}
+| website = {{URL|https://medchal-malkajgiri.telangana.gov.in/}}
+| official_name = 
+}}'''Medchal−Malkajgiri''' is a [[district]] in the [[Indian state]] of [[Telangana]]. [[Shamirpet]] is the headquarter of the district.<ref>{{Cite web|url=https://www.telangana360.com/p/medchal-malkajgiri-district.html?m=1|title=Medchal-Malkajgiri District|access-date=5 Nov 2026|website=Telangana 360|url-status=live}}</ref><ref name="district">{{cite web|title=Medchal−Malkajgiri district|url=http://newdistrictsformation.telangana.gov.in/uploads/gos-circulars/1476130732346249.Medchal.pdf|website=New Districts Formation Portal|publisher=Government of Telangana|access-date=23 March 2017|archive-url=https://web.archive.org/web/20161130125523/http://newdistrictsformation.telangana.gov.in/uploads/gos-circulars/1476130732346249.Medchal.pdf|archive-date=30 November 2016}}</ref> It is the second most populous district in the state with a population of 2.5 million, standing next only to Hyderabad district which has a population of 4 million. The district shares boundaries with [[Hyderabad District, India|Hyderabad]], [[Medak district|Medak]], [[Sangareddy district|Sangareddy]], [[Yadadri Bhuvanagiri district|Yadadri]], [[Siddipet district|Siddipet]] and [[Rangareddy district|Rangareddy]] districts. Most of the district falls under the jurisdiction of the [[Malkajgiri Municipal Corporation]], while other portions are administered by the [[Cyberabad Municipal Corporation]].
+
+== History ==
+
+=== Early and medieval history ===
+The region of Medchal–Malkajgiri district has a long history of human habitation dating to the prehistoric era, with several megalithic burial sites and stone circles identified in areas such as Muduchintalapalli and Keesara.<ref>{{Cite web |last=Akula |first=Yuvraj |date=14 Oct 2026 |title=Telangana to unravel mystery behind UNESCO-listed Mudumal Menhirs, excavations in November. |url=https://telanganatoday.com/telangana-to-unravel-mystery-behind-unesco-listed-mudumal-menhirs-excavations-in-november |url-status=live |access-date=5 Nov 2026 |website=Telangana Today}}</ref> 
+
+During the 4th to 7th centuries CE, the region was an important religious and administrative center under the [[Vishnukundina dynasty]].<ref>{{Cite web |title=Keesaragutta: Vishnukundin Capital |url=https://www.telangana360.com/2016/01/keesaragutta-temple.html |url-status=live |access-date=5 Nov 2026 |website=Telangana 360}}</ref> Extensive archaeological excavations at [[Keesaragutta Temple|Keesaragutta]] located near the present-day district administrative headquarters, unearthed ruins of 5th-century brick temples, rock-cut cisterns, Shiva lingas, and early Jain Tirthankara bronzes. The site also has an early [[Telugu language|Telugu]] label inscription (''"Toluchuvanru"'') dated to the 5th century CE.<ref>{{Cite web |last=Vardhini |first=Harsha |date=6 Oct 2026 |title=Keesaragutta: Unknown people dig for buried treasure |url=https://hyderabadmail.com/keesaragutta-treasure-digging-ancient-monastery/ |url-status=live |access-date=5 Nov 2026 |website=Hyderabad Mail}}</ref><ref>{{Cite web |last=Parthasarathi |first=B.N.V |date=9 Jan 2026 |title=Shree Ramalingeshwara Swamy Temple, Keesara Gutta, Hyderabad |url=https://hindupost.in/dharma-religion/shree-ramalingeshwara-swamy-temple-keesara-gutta-hyderabad/# |url-status=live |access-date=5 Nov 2026 |website=Hindu Post}}</ref><ref>{{cite web|url=http://timesofindia.indiatimes.com/india/Idols-of-Jain-Tirthankaras-belonging-to-4th-century-unearthed/articleshow/44895614.cms|archive-url=https://web.archive.org/web/20141021171323/http://timesofindia.indiatimes.com/india/Idols-of-Jain-Tirthankaras-belonging-to-4th-century-unearthed/articleshow/44895614.cms|url-status=dead|archive-date=2014-10-21|title=Idols of Jain Tirthankaras belonging to 4th century unearthed - Times of India|website=[[The Times of India]]|publisher=}}</ref> The territory subsequently came under the rule of the [[Chalukya dynasty|Chalukyas]], the [[Kakatiya dynasty]], the [[Bahmani Sultanate]], and later the [[Golconda Sultanate]].
+
+=== Modern era ===
+Under the [[Nizam of Hyderabad|Nizams of Hyderabad]] in the 18th and 19th centuries, Medchal served as a rural market along the northern routes toward Nizamabad. Following the construction of the [[Nizam's Guaranteed State Railway]] (NGSR), areas such as Malkajgiri, Moula Ali, and Alwal underwent urbanization and developed railway junctions and military cantonment extensions.<ref>{{Cite book |last=Subba Rao |first=Chennapragada Venkata |title=Hyderabad: the social context of industrialisation, 1875 - 1948 |date= |publisher=[[Orient Longman]] |year=2007 |isbn=978-81-250-3260-1 |edition=1. publ |location=New Delhi |language=En}}</ref> 
+
+After independence, the region transformed into an industrial and defense hub with the establishment of major public sector enterprises, including the [[Electronics Corporation of India Limited]] (ECIL) and the [[Nuclear Fuel Complex]] (NFC) in the 1960s and 1970s.<ref>{{Cite web |last=Srivastava |first=Dinesh |last2=Kapoor |first2=Komal |last3=Rao |first3=Y.Balaji |last4=Amarendra |first4=G |title=Nuclear Fuel Complex - Meeting the challenging requirements of Indian nuclear power programme over the last five decades. |url=https://www.barc.gov.in/ebooks/9789356590526/paper11.pdf |url-status=live |access-date=5 Nov 2026 |website=Barc.gov}}</ref><ref>{{Cite web |title=History of ECIL |url=https://www.ecil.co.in/history |url-status=live |access-date=5 Nov 2026 |website=Electronics Corporation of India}}</ref>
+
+=== District formation ===
+Administratively, the region was originally part of Hyderabad district before being included in [[Ranga Reddy district]], which was carved out of Hyderabad district in 1978.<ref name="rangareddy.telangana.gov-1">{{Cite web |title=History of Ranga Reddy |url=https://rangareddy.telangana.gov.in/history/ |url-status=live |access-date=5 Nov 2026 |website=rangareddy.telangana.gov}}</ref> Originally established as Hyderabad Rural district, it was later renamed in honour of [[K. V. Ranga Reddy|Konda Venkata Ranga Reddy]], a freedom fighter who fought for independence of Telangana from Nizam rule.<ref name="rangareddy.telangana.gov-1" /> On 11 October 2016, as part of the state-wide reorganization of districts by the Government of Telangana, Medchal–Malkajgiri district was officially carved out of the northern and eastern mandals of Ranga Reddy district, with its headquarters first established at Keesara, later moved to Anthaipally village in Shamirpet mandal.<ref>{{Cite web |title=Welcome note to prospective industrial entrepreneures. |url=https://ipass.telangana.gov.in/Industries/Library/DistrictNew/MEDCHAL.pdf |url-status=live |access-date=5 Nov 2026 |website=TG Ipass}}</ref><ref>{{Cite web |title=About District: Medchal – Malkajgiri District |url=https://medchal-malkajgiri.telangana.gov.in/about-district/ |url-status=live |access-date=5 Nov 2026 |website=medchal-malkajgiri.telangana.gov}}</ref>
+
+== Geography ==
+
+The district is spread over an area of 1,084 square kilometres (419 sq mi) at an average elevation of 505 metres (1,657 ft) above sea level on the Deccan Plateau.<ref>{{Cite web |title=Geographical Area |url=https://medchal-malkajgiri.telangana.gov.in/geographical-area/ |url-status=live |access-date=5 Nov 2026 |website=medchal-malkajgiri.telangana.gov}}</ref> Its landscape is characterized by rocky terrain, granite sheet rocks, and monolithic boulder formations characteristic of the Hyderabad region. The district hasnseveral prominent water bodies, including [[Shamirpet Lake]], [[Kapra Lake]], and Safilguda Lake.
+
+== Politics ==
+Medchal–Malkajgiri district falls under the [[Malkajgiri Lok Sabha constituency]] for parliamentary elections and consists of five [[Telangana Legislative Assembly]] constituencies: [[Medchal Assembly constituency|Medchal]], [[Malkajgiri Assembly constituency|Malkajgiri]], [[Quthbullapur Assembly constituency|Quthbullapur]], [[Kukatpally Assembly constituency|Kukatpally]], and [[Uppal Assembly constituency|Uppal]]. 
+
+=== Parliamentary constituency ===
+The district is represented in the [[Lok Sabha]] (the lower house of the Parliament of India) by the [[Malkajgiri Lok Sabha constituency]] (PC No. 7), which is the largest parliamentary constituency in India by number of electors.<ref name="The_Times_of_India-1">{{Cite web |title=Malkajgiri Lok Sabha Election results 2024. |url=https://timesofindia.indiatimes.com/elections/lok-sabha-constituencies/telangana/malkajgiri |url-status=live |access-date=5 Nov 2026 |website=The Times of India}}</ref><ref>{{Cite web |title=Total electors in the country |url=https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page53.html |url-status=live |website=eci.gov}}</ref> In addition to the five assembly segments within Medchal–Malkajgiri district, the parliamentary constituency also includes [[Lal Bahadur Nagar Assembly constituency|L. B. Nagar]] (in Ranga Reddy district) and [[Secunderabad Assembly constituency|Secunderabad Cantonment]] (in Hyderabad district).
+
+{| class="wikitable" style="text-align:center;"
+|+ 2024 Indian general election results: Malkajgiri Lok Sabha constituency<ref name="The_Times_of_India-1" />
+|-
+! PC No. !! Constituency !! Elected MP !! colspan="2" | Party !! Runner-up !! colspan="2" | Party !! Margin
+|-
+| 7 || [[Malkajgiri Lok Sabha constituency|Malkajgiri]] || [[Etela Rajender]] || style="background-color: {{Party color|Bharatiya Janata Party}}" | || [[Bharatiya Janata Party|BJP]] || Patnam Suneetha Mahender Reddy || style="background-color: {{Party color|Indian National Congress}}" | || [[Indian National Congress|INC]] || 3,91,475
+|}
+
+=== Legislative Assembly constituencies ===
+Medchal–Malkajgiri district has 5 seats in the [[Telangana Legislative Assembly]]. In the [[2023 Telangana Legislative Assembly election]], the [[Bharat Rashtra Samithi]] (BRS) swept all five assembly constituencies in the district.
+
+{| class="wikitable sortable" style="text-align:center;"
+|+ 2023 Telangana Legislative Assembly election results in Medchal–Malkajgiri district<ref>{{Cite web |title=Telangana Election Results 2023 Highlights: KCR misses hat-trick as Congress crosses halfway mark in state. |url=https://www.livemint.com/elections/assembly-elections/telangana-assembly-election-results-2023-live-updates-check-telangana-vidhan-sabha-chunav-gajwel-kamareddy-sircilla-kcr-11701530430692.html |url-status=live |access-date=5 Nov 2026 |website=Livemint}}</ref>
+|-
+! AC No. !! Constituency !! Elected MLA !! colspan="2" | Party !! Votes !! Vote % !! Runner-up !! colspan="2" | Party !! Votes !! Vote % !! Margin
+|-
+| 43 || style="text-align:left;" | [[Medchal Assembly constituency|Medchal]] || style="text-align:left;" | [[Malla Reddy|Chamakura Malla Reddy]] || style="background-color: {{Party color|Bharat Rashtra Samithi}}" | || [[Bharat Rashtra Samithi|BRS]] || 1,86,017 || 46.44% || style="text-align:left;" | Thotakura Vajresh Yadav || style="background-color: {{Party color|Indian National Congress}}" | || [[Indian National Congress|INC]] || 1,52,598 || 38.10% || 33,419
+|-
+| 44 || style="text-align:left;" | [[Malkajgiri Assembly constituency|Malkajgiri]] || style="text-align:left;" | [[Marri Rajasekhar Reddy]] || style="background-color: {{Party color|Bharat Rashtra Samithi}}" | || [[Bharat Rashtra Samithi|BRS]] || 1,25,049 || 47.12% || style="text-align:left;" | [[Mynampally Hanumanth Rao]] || style="background-color: {{Party color|Indian National Congress}}" | || [[Indian National Congress|INC]] || 75,519 || 28.45% || 49,530
+|-
+| 45 || style="text-align:left;" | [[Quthbullapur Assembly constituency|Quthbullapur]] || style="text-align:left;" | [[K. P. Vivekanand Goud|K. P. Vivekanand]] || style="background-color: {{Party color|Bharat Rashtra Samithi}}" | || [[Bharat Rashtra Samithi|BRS]] || 1,87,999 || 46.80% || style="text-align:left;" | [[Kuna Srisailam Goud]] || style="background-color: {{Party color|Bharatiya Janata Party}}" | || [[Bharatiya Janata Party|BJP]] || 1,02,423 || 25.50% || 85,576
+|-
+| 46 || style="text-align:left;" | [[Kukatpally Assembly constituency|Kukatpally]] || style="text-align:left;" | [[Madhavaram Krishna Rao]] || style="background-color: {{Party color|Bharat Rashtra Samithi}}" | || [[Bharat Rashtra Samithi|BRS]] || 1,35,635 || 54.08% || style="text-align:left;" | Bandi Ramesh || style="background-color: {{Party color|Indian National Congress}}" | || [[Indian National Congress|INC]] || 65,248 || 26.02% || 70,387
+|-
+| 47 || style="text-align:left;" | [[Uppal Assembly constituency|Uppal]] || style="text-align:left;" | [[Bandari Lakshma Reddy]] || style="background-color: {{Party color|Bharat Rashtra Samithi}}" | || [[Bharat Rashtra Samithi|BRS]] || 1,32,927 || 48.33% || style="text-align:left;" | M. Parameshwar Reddy || style="background-color: {{Party color|Indian National Congress}}" | || [[Indian National Congress|INC]] || 83,897 || 30.51% || 49,030
+|}
+
+== Demographics ==
+
+{{bar box
+|title=Religion in Medchal-Malkajgiri district (2011)<ref name="religion">{{Cite web|date=2011|title=Population by Religion - Andhra Pradesh|url=https://censusindia.gov.in/nada/index.php/catalog/11363/download/14476/DDW28C-01%20MDDS.XLS|website=[[Census of India]]|publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+|titlebar=#fcd116
+|float=left
+|bars=
+{{bar percent|[[Hinduism in Telangana|Hinduism]]|darkorange|84.85}}
+{{bar percent|[[Islam]]|green|9.24}}
+{{bar percent|[[Telugu Christians|Christianity]]|dodgerblue|4.02}}
+{{bar percent|Other or not stated|black|1.89}}
+}}
+
+{{As of|2011}} [[2011 census of India|census of India]], the district is the second most populous district in the state with a population of 2,440,073.<ref name="profile">{{Cite web|url=http://medchal.telangana.gov.in/wp-content/uploads/2017/03/16-Medchal-Malkajgiri.pdf|title=Medchal-Malkajgiri district|website=Official website of Medchal district|access-date=20 March 2017}}</ref> Medchal-Malkajgiri has a sex ratio of 957 females per 1000 males and a literacy rate of 82.49%. 285,044 (11.68%) are under 6 years of age. 2,230,245 (91.40%) live in urban areas, the second highest proportion in the state. Scheduled Castes and Scheduled Tribes make up 229,188 (9.39%) and 55,244 (2.26%) of the population respectively.<ref>{{Cite web |title=Know your district Plan your district - Medchal-Malkajgiri |url=http://www.trac.telangana.gov.in/trac/New_Districts/districts/16-Medchal-Malkajgiri.pdf |website=trac.telangana.gov.in |publisher=Telangana State Remote Sensing Applications Centre}}</ref>
+
+{{Pie chart
+|thumb = left
+|caption = Languages of Medchal-Malkajgiri district (2011)<ref name="language"/>
+|label1 = [[Telugu language|Telugu]] |value1 = 80.35 |color1 = steelblue
+|label2 = [[Urdu]] |value2 = 8.03 |color2 = green
+|label3 = [[Hindi]] |value3 = 3.94 |color3 = orange
+|label4 = [[Tamil language|Tamil]] |value4 = 1.76 |color4 = royalblue
+|label5 = [[Marathi language|Marathi]] |value5 = 1.28 |color5 = red
+|label6 = [[Lambadi]] |value6 = 0.92 |color6 = khaki
+|label7 = Others |value7 = 3.72 |color7 = grey
+}}
+
+At the time of the 2011 census, 80.35% of the population spoke [[Telugu language|Telugu]], 8.03% [[Urdu]], 3.94% [[Hindi]], 1.76% [[Tamil language|Tamil]], 1.28% [[Marathi language|Marathi]] and 0.92% [[Lambadi]] as their first language.<ref name="language">{{Cite web |title=Table C-16 Population by Mother Tongue: Andhra Pradesh |url=https://censusindia.gov.in/nada/index.php/catalog/10193/download/13305/DDW-C16-STMT-MDDS-2800.XLSX |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+{{clear left}}
+
+== Education and research ==
+
+Medchal–Malkajgiri district hosts major national research facilities, national academies, universities, and technical institutions in Telangana. They are concentrated primarily in the Shameerpet Genome Valley and life sciences corridor, the Ghatkesar educational zone, and the Dundigal aviation belt.<ref>{{Cite web |title=Incubators in Telangana |url=https://rich.telangana.gov.in/Incubators-in-Telangana.html |url-status=live |access-date=5 Nov 2026 |website=Rich.telangana.gov.in}}</ref>
+
+[[File:BITS, Pilani – Hyderabad Campus.jpg|thumb|BITS Pilani, Hyderabad]]
+
+[[File:Union Minister for Defence Rajnath Singh witnessing the Combined Graduation Parade of Autumn term, at Air Force Academy, Hyderabad 2020.jpg|thumb|Air Force Academy, Dundigal]]
+
+Notable colleges and universities based within the district include:
+
+{{div col}}
+*[[Institute of Forest Biodiversity|ICFRE – Institute of Forest Biodiversity (IFB)]]
+*[[National Institute of Preclinical Research (NIPCR)]]
+*[[National Animal Resource Facility for Biomedical Research|ICMR – National Animal Resource Facility for Biomedical Research (NARFBR)]]
+*[[Centre for DNA Fingerprinting and Diagnostics|Centre for DNA Fingerprinting and Diagnostics (CDFD)]]
+*[[Genome Valley|IKP Knowledge Park]]
+*[[Air Force Academy (India)|Air Force Academy (AFA), Dundigal]]
+*[[Air Force Academy (India)|Air Force Station, Hakimpet]]
+*[[Birla Institute of Technology and Science, Pilani – Hyderabad Campus|BITS Pilani, Hyderabad Campus]]
+*[[NALSAR University of Law]]
+*[[Mahindra University|Mahindra University (Bahadurpally)]]
+*[[Anurag University]]
+*[[Malla Reddy University]]
+*[[VNR Vignana Jyothi Institute of Engineering and Technology|VNR Vignana Jyothi Institute of Engineering and Technology (VNR VJIET)]]
+*[[Sreenidhi Institute of Science and Technology|Sreenidhi Institute of Science and Technology (SNIST)]]
+*[[CMR College of Engineering & Technology]]
+*[[ACE Engineering College]]
+*[[Geethanjali College of Engineering and Technology]]
+*[[Vignana Bharathi Institute of Technology|Vignana Bharathi Institute of Technology (VBIT)]]
+*[[Government Medical College, Medchal|Government Medical College, Medchal–Malkajgiri]]
+*[[MediCiti Institute of Medical Sciences|MediCiti Institute of Medical Sciences (MIMS)]]
+*[[Arundathi Institute of Medical Sciences]], Dundigal
+*[[Army College of Dental Sciences|Army College of Dental Sciences (ACDS)]]
+{{div col end}}
+
+== Administrative divisions ==
+[[File:Malkajgiri District Revenue divisions.png|thumb|280px|Medchal – Malkajgiri District Revenue divisions|left]]
+The district has two [[List of revenue divisions in Telangana|revenue divisions]] of [[Keesara]] and [[Malkajgiri]]. They are divided into 15 [[mandal]]s.<ref name="district" /> Sri Mikkilineni Manu Chowdary, IAS, is the District Collector.<ref name="A 2017 batch IAS officer takes charge as Medchal collector">{{cite news |last1= |first1= |title=A 2017 batch IAS officer takes charge as Medchal collector |url=https://www.thehindu.com/news/national/telangana/a-2017-batch-ias-officer-takes-charge-as-medchal-collector/article69691243.ece |access-date=15 June 2025 |publisher=The Hindu |date=13 June 2025 |archive-url=https://web.archive.org/web/20250615141243/https://www.thehindu.com/news/national/telangana/a-2017-batch-ias-officer-takes-charge-as-medchal-collector/article69691243.ece |archive-date=15 June 2025 |language=en-IN}}</ref>
+
+=== Mandals ===
+
+The below table categorizes mandals into their respective revenue divisions in the district:<ref name="district" />
+
+{| class="wikitable" style="width:325pt;"
+|-
+! # !! Malkajgiri revenue division !! # !! Keesara revenue division
+|-
+|1
+|[[Alwal]]
+|1
+|[[Ghatkesar]]
+|-
+|2
+|[[Bachupally]]
+|2
+|[[Kapra]]
+|-
+|3|| [[Balanagar, Medchal District|Balanagar]] ||3|| [[Keesara]]
+|-
+|4|| [[Dundigal Gandimaisamma]] ||4|| [[Medchal]]
+|-
+|5
+|[[Kukatpally]]
+|5
+|[[Medipally, Telangana]]
+|-
+|6 || [[Malkajgiri mandal|Malkajgiri]] ||6 || [[Shamirpet]]
+|-
+|7|| [[Quthbullapur]] ||7
+|[[Uppal Village|Uppal]]
+|-
+| ||                  ||8 
+| [[Mudichintalapalle|Muduchintalpalli]]
+|}
+
+== Transportation ==
+
+The [[Telangana State Road Transport Corporation]] (TGSRTC) operates high-frequency city and suburban bus services across the district. Key bus depots and major transit terminals include [[ECIL Bus Station|ECIL Bus Terminal]], [[Medchal Bus Station]], [[Kushaiguda Depot]], [[Uppal Bus Depot]], [[Balanagar Depot|Balanagar]], and [[Chengicherla Depot]].
+
+[[File:AII - HYB Exp. (31929063512).jpg|thumb|KZJ WDM-3A 14031 cruising through Cavalry Barracks on a misty morning with 17019 Ajmer - Hyderabad Express.]]
+
+The district is a core corridor for the [[Hyderabad Multi-Modal Transport System|Multi-Modal Transport System]] (MMTS) operated by [[South Central Railway]] (SCR). [[Secunderabad–Bolarum route|Secunderabad – Bolarum – Medchal]] line connects northern suburbs directly to central Hyderabad with suburban stations including [[Dayanandnagar railway station|Dayanand Nagar]], [[Safilguda railway station|Safilguda]], [[Ramakistapuram Gate railway station|Ramakistapuram]] (RK Puram) Gate, [[Ammuguda railway station|Ammuguda]], [[Cavalry Barracks railway station|Cavalry Barracks]], [[Alwal railway station|Alwal]], [[Bolarum railway station|Bolarum]], [[Gundlapochampally railway station|Gundlapochampally]], and [[Medchal railway station|Medchal]]. The Moula Ali – Ghatkesar/Cherlapally section connects eastern areas through [[Moula Ali railway station|Moula Ali]], Cherlapally, and [[Ghatkesar railway station|Ghatkesar]].
+
+[[File:CHZ8.jpg|thumb|Charlapalli railway station]]
+
+The newly developed [[Charlapalli railway station|Cherlapally Railway Terminal]], positioned as Hyderabad's fourth major mega railway terminal (alongside Secunderabad, Hyderabad Deccan/Nampally, and Kacheguda), falls right in the Medchal-Malkajgiri district.
+
+[[File:Raidurg synchrony metro.jpg|thumb|Raidurg metro station]]
+
+The district hosts multiple stations across two major lines of the [[Hyderabad Metro Rail]] (HMRL). The [[Blue Line (Hyderabad Metro)|Blue Line]] ([[Nagole metro station|Nagole]] – [[Raidurg metro station|Raidurg]]) passes directly through the eastern revenue limits of the district, Nagole and Uppal. The [[Red Line (Hyderabad Metro)|Red Line]] ([[Miyapur metro station|Miyapur]] – [[LB Nagar metro station|LB Nagar]]) serves parts of the northwestern industrial and residential belt around [[Balanagar, Medchal district|Balanagar]], [[Kukatpally]], and [[Jawaharlal Nehru Technological University, Hyderabad|JNTU]].
+
+There is no active commercial passenger airport within Medchal-Malkajgiri district. The district is served by [[Rajiv Gandhi International Airport]] (RGIA - HYD), located south of the city in [[Shamshabad]] (Rangareddy district). It connects to RGIA via the Nehru Outer Ring Road (ORR). 
+
+[[File:Hyderabad Outer Ring Road.jpg|thumb|Outer Ring Road (ORR), Malkajgiri]]
+
+Medchal-Malkajgiri is served by [[Nehru Outer Ring Road]] (ORR-NH 765D), [[National Highway 44 (India)|National Highway 44]] (NH-44) and [[National Highway 65 (India)|National Highway 65]] (NH-65). The [[National Highway 163 (India)|National Highway 163]] (NH-163) connects Jharkhand to [[Kodangal]], [[Vikarabad]] in western Telangana passing through Malkajgiri, The [[State Highway 1 (Telangana)|State Highway 1]] connects Hyderabad through Shamirpet towards [[Karimnagar]] and northern Telangana.
+
+== See also ==
+{{Portal|Geography|South Asia|India|Hyderabad}}
+* [[List of districts in Telangana]]
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+{{Commons category}}
+* [https://medchal-malkajgiri.telangana.gov.in/ Official website]
+
+{{Geographic location
+|Centre = Medchal district
+|North = [[Medak district]], [[Siddipet district]]
+|Northeast = [[Siddipet district]], [[Yadadri district]]
+|East = [[Yadadri district]]
+|Southeast = [[Ranga Reddy district]]
+|South = [[Hyderabad district, India|Hyderabad district]]
+|Southwest = [[Ranga Reddy district]]
+|West = [[Sangareddy district]]
+|Northwest = [[Sangareddy district]]
+}}{{Medchal-Malkajgiri district}}{{Telangana|state=expanded}}
+
+{{DEFAULTSORT:Medchal-Malkajgiri district}}
+[[Category:Districts of Telangana]]
+[[Category:Medchal–Malkajgiri district| ]]
+[[Category:Hyderabad State]]
+[[Category:District headquarters of Telangana]]

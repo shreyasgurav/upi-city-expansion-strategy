@@ -1,0 +1,312 @@
+{{Use dmy dates|date=July 2020}}
+{{Use Indian English|date=July 2020}}
+{{Infobox settlement
+| name = Chennai district
+| other_name = 
+| nickname = *[[Detroit of Asia]]<ref name="chennai">{{cite news|url=http://www.deccanherald.com/content/137425/chennai-has-emerged-indias-detroit.html|title=Chennai has emerged as India's Detroit|work=Deccan Herald|accessdate=7 June 2017}}</ref>
+*[[Healthcare in Chennai|Healthcare]] Capital of India<ref>{{cite web|url=http://www.businessinsider.com/india-is-becoming-a-hub-for-medical-tourists-2014-6?IR=T|title=India Is Becoming A Hub For 'Medical Tourists' — Despite The 'Million Dollar Difference' In Care|date=12 June 2014|publisher=Business Insider|accessdate=21 March 2017}}</ref>
+*City of [[Flyovers in Chennai|Flyovers]]
+*Gateway of [[South India]]
+| type = [[Districts of Tamil Nadu|District]] of [[Tamil Nadu]]
+| image = Chennai - bird's-eye view.jpg
+| alt = 
+| caption = View of [[Marina Beach]]
+| image_map = Chennai in Tamil Nadu (India).svg
+| map_alt = 
+| map_caption = Location in Tamil Nadu
+| coordinates = {{Coord|13|5|2|N|80|16|12|E|region:IN-TN_type:city(6,700,000)|display=title,inline}}
+| subdivision_type = [[Country]]
+| subdivision_name = {{flag|India}}
+| subdivision_type1 = [[States and territories of India|State]]
+| subdivision_name1 = [[File:Seal of Tamil Nadu.svg|22px]] [[Tamil Nadu]]
+| subdivision_type2 = [[Region]]
+| subdivision_name2 = Tondai Nadu or Tondaimandalam
+| established_title = <!-- Established -->India - Pulicat Lake - 023 - lake landscape.jpg
+| established_date = 
+| founder = 
+| named_for = 
+| parts_type = [[Taluka]]s
+| parts = Alandur, Aminjikarai, Ambattur, Ayanavaram, Egmore, Guindy, Kolathur, Madhavaram, Manali, Maduravoyal, Mylapore, Mambalam, Purasawalkam, Perambur, Shollinganallur, Thiruvottiyur, Tondiarpet, Velachery
+| seat_type = Headquarters
+| seat = [[Chennai]]
+| government_type = 
+| governing_body = 
+| leader_title1 = [[District Collector]]
+| leader_name1 = Rashmi Siddharth Zagade, [[Indian Administrative Service|IAS]]
+| leader_title2 = 
+| leader_name2 = 
+| leader_title3 = 
+| leader_name3 = 
+| unit_pref = Metric
+| area_footnotes = <ref name="TH-5Jan"/>
+| area_rank = 
+| area_total_km2 = 426
+| elevation_footnotes = 
+| elevation_m = 6.7
+| population_total = 67,48,026
+| population_as_of = 2011
+| population_rank = 
+| population_density_km2 = auto
+| population_demonym = Chennaiite<br > Chennai karan <br> Chennai wasi
+| population_footnotes = <ref name="distwebsite"/>
+| demographics_type1 = Languages
+| demographics1_title1 = Official
+| demographics1_info1 = [[Tamil language|Tamil]], [[English language|English]]|
+| time_zone1 = [[Indian Standard Time|IST]]
+| utc_offset1 = +5:30
+| postal_code_type = [[Postal Index Number|PIN]]
+| postal_code = 600XXX
+| area_code_type = Telephone code
+| area_code = 44
+| iso_code = 044
+| registration_plate = TN01 - TN14<br >TN18<br >TN22<br >TN85
+| custom_label_sec1 = Per capita income (2022-23)
+| custom_data_sec1 = {{INRConvert|585501|year=2022|mode=historical}}<ref name="Di1">{{Cite web|title= District Income estimates|url=https://drive.google.com/file/d/1ACy4CmwnWHZqLCRvL4vNWyHQbKvRLq8E/view?usp=sharing}}</ref>
+| custom_label1_sec1 = [[Human sex ratio|Sex ratio]]
+| custom_data1_sec1 = 951 female / 1000 male<ref name="dchb-b"/>
+| custom_label_sec2 = 
+| custom_label2_sec1 = 
+| custom_data2_sec1 = 
+| custom_label3_sec1 = 
+| custom_data3_sec1 = 
+| custom_label4_sec1 = 
+| custom_data4_sec1 = 
+| custom_label5_sec1 = 
+| custom_data5_sec1 = 
+| custom_label1_sec2 = [[Nominal GDP]] (2022-23)
+| custom_data1_sec2 = {{INRConvert|289481.19|c|year=2022|mode=historical}}<ref name="Di1"/>
+| custom_label2_sec2 = 
+| custom_data2_sec2 = 
+| website = {{Url |https://chennai.nic.in}}
+| footnotes = 
+| official_name = 
+}}
+
+'''Chennai district''', also known as '''Madras district''',{{efn|Both of these terms are also often used as metonyms for the [[Chennai metropolitan area]]'s trading and financial services industries, which continue a notable history of being largely based in the city. The name Chennai is colloquially used for a far wider area than just the city. Chennai most often denotes the sprawling Chennai metropolis, including parts from the three districts of Tamil Nadu adjacent to the city/district of Chennai itself. This wider usage of Chennai is documented as far back as 1639, when the Madras Municipal Corporation was created.}} It is one of the [[List of districts of Tamil Nadu|38 districts]] in the [[Indian state|state]] of [[Tamil Nadu]], [[India]]. It is the smallest and the most densely populated district in the state. The district is coterminous with the city of [[Chennai]], which is administered by the [[Greater Chennai Corporation]] It is surrounded by [[Tiruvallur district]] in the north and the west, [[Kanchipuram district]] in the south-west, [[Chengalpattu district|Chenglpattu district]] in the south, and the [[Bay of Bengal]] in the east.
+
+Chennai district was originally created as Madras district by the [[British East India Company]] in 1798 for the revenue administration of the [[presidency town]] of Madras. The district has been existence since then barring a short period between 1860 and 1870 when the Madras district was abolished and its area administered as part of [[Chingleput District (Madras Presidency)|Chingleput district]]. Chennai district comprises only a single municipal body - the [[Greater Chennai Corporation]] and for most its history, it has been the smallest, most populous, most urbanised as well as the most densely populated district in the state.
+
+As of 2011, the district had a population of 67,48,026 with a sex ratio of 989 females for every 1,000 males.<ref name="dchb-b" /> In 2018, the district's limits were expanded, aligning with that of the newly expanded Greater Chennai Corporation, which had annexed adjacent municipalities. This resulted in the area being increased from {{convert|175|km2|mi2}} to {{convert|426|km2|mi2}}.<ref name="TH-5Jan" /><ref name="ToI-19Jan">{{cite news|last1=Yogesh|first1=Kabirdoss|title=Chennai district boundaries likely to be redrawn on April 1|url=https://timesofindia.indiatimes.com/city/chennai/chennai-district-boundaries-likely-to-be-redrawn-on-april-1/articleshow/62560754.cms|work=The Times of India|date=19 January 2018 |access-date=23 November 2019}}</ref> The district is divided into three [[revenue division]]s and sixteen [[taluk]]s.
+
+== Etymology ==
+{{Main|Chennai#Etymology}}
+The name ''Chennai'' was derived from [[Damarla Chennapa Nayakadu|Damarla Chennappa Nayak]], the father of a general of the [[Vijayanagar Empire]].<ref>{{cite web|url=http://www.chennai.tn.nic.in/chndistprof.htm#hist|title=District Profile, Chennai|publisher=Government of Tamil Nadu|access-date=27 November 2015|archive-url=https://web.archive.org/web/20120415034631/http://www.chennai.tn.nic.in/chndistprof.htm#hist|archive-date=2012-04-15|url-status=dead}}</ref>
+
+== Geography ==
+Chennai district covers an area of 426&nbsp;km<sup>2</sup> located on the [[Eastern Coastal Plains]] of India. It is situated on the northeastern corner of Tamil Nadu along the [[Coramandel coast]], a region bounded by the [[Bay of Bengal]] and is surrounded inland by the districts of [[Tiruvallur District|Tiruvallur]], [[Kanchipuram District|Kanchipuram]] and [[Chengalpattu district|Chengalpattu]]. It lies between 12°59' and 13°9' of the northern [[latitude]] and 80°12' and 80°19' of the eastern [[longitude]] at an average [[altitude]] of 6 metres above [[sea level]] on a 'sandy shelving breaker swept' beach. Terrain slope varies from 1:5000 to 1:10,000.<ref>{{cite web
+  | title = Session-3 River and Drainage System in CMA
+  | publisher = CMDA
+  | url = http://www.cmdachennai.gov.in/pdfs/SeminarOnWaterways/5.pdf
+  | access-date = 30 Dec 2011}}</ref> The terrain is very flat with contours ranging from 2&nbsp;m to 10&nbsp;m above [[mean sea level]] with a few isolated hillocks in the southwest beyond the district limits at [[St. Thomas Mount]], [[Pallavaram]] and [[Tambaram]].<ref>[http://www.cmdachennai.gov.in/Volume1_English_PDF/Vol1_Chapter09_Macro%20Drainage%20System%20in%20CMA.pdf Chapter IX Macro Drainage System in CMA]</ref>
+
+The district runs inland in a rugged semi-circular fashion and its coastline is about 25.60&nbsp;km (2.5% of the total coastline of Tamil Nadu). Because of its strategic location and economic importance, it is referred to as the "Gateway of South India." The drainage system includes two [[river]]s, namely, [[Cooum River|Cooum]] (flowing in the northern part) and [[Adyar River|Adyar]] (flowing in the southern part), a [[canal]] (the [[Buckingham Canal|Buckingham]]), and a [[stream]] (the [[Otteri Nullah]]) slicing the district into several islands.
+
+The district falls under [[Seismic hazard|Seismic Zone III]] indicating a moderate risk of [[earthquake]]. Geologically the district is divided into three regions, namely, sandy, clayey and hard-rock regions. The [[soil]] comprises [[clay]], [[shale]] and [[sandstone]].<ref>{{cite news | last = John | first = Ekatha Ann | title = Disaster body for panel to monitor highrises in Chennai | location = Chennai | date = 29 September 2012 | url = https://timesofindia.indiatimes.com/city/chennai/Disaster-body-for-panel-to-monitor-highrises-in-Chennai/articleshow/16596651.cms | archive-url = https://web.archive.org/web/20130429200323/http://articles.timesofindia.indiatimes.com/2012-09-29/chennai/34162823_1_ndma-cmda-highrise-buildings | url-status = live | archive-date = 29 April 2013 | newspaper = [[The Times of India]] | access-date =25 July 2015}}</ref>
+
+Of the total land area, reserved forests cover 2.71&nbsp;km<sup>2</sup> and is concentrated in and around the [[Guindy National Park]] region, one of the few national parks in the world located within a city. The forest cover of the district is as follows:<ref>{{cite web 
+  | title = Forest at Glance 
+  | publisher = Tamil Nadu Forest Department 
+  | url = http://www.forests.tn.nic.in/forestatglance/forestatglance_district.html#Dist 
+  | archive-url = https://web.archive.org/web/20110520225819/http://www.forests.tn.nic.in/ForestAtGlance/forestatglance_district.html#Dist 
+  | archive-date = 2011-05-20 
+  | url-status = dead 
+  }}</ref>
+
+{| class="wikitable sortable"
+|-
+! Class 
+! Area (ha)
+! Percentage
+|-
+| Dense forest ||align="right"| 151.01 ||align="right"| 1.16
+|-
+| Moderate dense TOF{{clarify|date=September 2026}} ||align="right"| 121.16 ||align="right"| 0.93
+|-
+| Non-forest ||align="right"| 12,215.56 ||align="right"| 94.06
+|-
+| Open forest ||align="right"| 114.24 ||align="right"| 0.88
+|-
+| Open TOF ||align="right"| 153.73 ||align="right"| 1.18
+|-
+| Water ||align="right"| 231.46 ||align="right"| 1.78
+|- class="sortbottom"
+| Total ||align="right"| 12,987.16 ||align="right"| 100
+|}
+
+=== Climate ===
+Chennai has a [[Tropical savanna climate]] ([[Köppen climate classification|Köppen]]: ''As'', bordering ''Aw'').
+
+{{Weather box
+|location=Chennai, India
+|metric first=Yes
+|single line=Yes
+|Jan record high C=33
+|Feb record high C=37
+|Mar record high C=39
+|Apr record high C=43
+|May record high C=45
+|Jun record high C=43
+|Jul record high C=41
+|Aug record high C=40
+|Sep record high C=39
+|Oct record high C=39
+|Nov record high C=34
+|Dec record high C=33
+|year record high C=45
+|Jan high C=29
+|Feb high C=31
+|Mar high C=33
+|Apr high C=35
+|May high C=38
+|Jun high C=38
+|Jul high C=36
+|Aug high C=35
+|Sep high C=34
+|Oct high C=32
+|Nov high C=29
+|Dec high C=29
+|Jan low C=19
+|Feb low C=20
+|Mar low C=22
+|Apr low C=26
+|May low C=28
+|Jun low C=27
+|Jul low C=26
+|Aug low C=26
+|Sep low C=25
+|Oct low C=24
+|Nov low C=22
+|Dec low C=21
+|Jan record low C=14
+|Feb record low C=15
+|Mar record low C=17
+|Apr record low C=20
+|May record low C=21
+|Jun record low C=21
+|Jul record low C=22
+|Aug record low C=21
+|Sep record low C=21
+|Oct record low C=17
+|Nov record low C=15
+|Dec record low C=14
+|year record low C=14
+|Jan precipitation mm=16.2
+|Feb precipitation mm=3.7
+|Mar precipitation mm=3.0
+|Apr precipitation mm=13.6
+|May precipitation mm=48.9
+|Jun precipitation mm=53.7
+|Jul precipitation mm=97.8
+|Aug precipitation mm=149.7
+|Sep precipitation mm=109.1
+|Oct precipitation mm=282.7
+|Nov precipitation mm=350.3
+|Dec precipitation mm=138.2
+|year precipitation mm=1266.9
+|source 1=Indian Meteorological Department<ref name=weather>{{cite web|url=http://www.imd.gov.in/section/climate/chennai1.htm|title=Climatological Information for Chennai|access-date=2009-01-25|publisher=Indian Meteorological Department|url-status=dead|archive-url=https://web.archive.org/web/20090205211109/http://www.imd.gov.in/section/climate/chennai1.htm|archive-date=2009-02-05}}</ref>
+|date=August 2010
+}}
+
+== History ==
+
+On 2 November 1798, the territory under the [[Corporation of Madras]] and the villages of the ''jaghire'' of Chingleput that formed part of the jurisdiction of the Recorder's Court at Madras were made the charge of a separate Sheristadar directly subordinate to the Board of Revenue.<ref name="chingleput_1879_p22">{{cite book|title=The Chingleput late Madras District, A Manual Compiled under the Orders of the Madras Government|first=Charles Stewart|last=Crole|year=1879|pages=22-23}}</ref> A few years later, the Sheristadar, originally called "Land Customer", was elevated to the status of a District Collector with his duties having been extended to the collection of [[abkari]] and sea customs, which were previously under a "Sea Customer".<ref name="chingleput_1879_p22" />The arrangement lasted till 1860, when the district of Madras was merged with that of Chingleput.<ref name="chingleput_1879_p22" /> The old boundaries were subsequently restored in July 1870.<ref name="chingleput_1879_p22" />
+
+The Collectorate of Madras District functioned from 1807 to 1992 from Bentinck Building, named after [[Lord William Bentinck]], who served as Governor of Madras from 1803 to 1807 and Governor-General of India from 1834 to 1835. In 1992, the building - a heritage structure on [[Rajaji Salai, Chennai|Rajaji Salai]] was demolished. A new collectorate building, [[M. Singaravelar Maligai]] named in honour of a trade union leader was built at the same spot.
+
+Until 2011, the boundaries of Chennai district were co-terminus with that of the [[Greater Chennai Corporation]]. However, on 1 October 2011, the Chennai Corporation was expanded to include 25 village and 8 town panchayats and 9 municipalities from Kanchipuram and Tiruvallur districts while the revenue administrations of these newly incorporated areas continued under existing arrangements. However, due to coordination issues, in 2018, the boundaries of Chennai district were regularized by incorporating the revenue administrations of these areas in Chennai district.
+
+The city district of Madras originally consisted of a single taluk but in 1951, for administrative reasons, was sub-divided into a Madras North and Madras South taluks with the [[Poonamallee High Road]] forming the boundary between the two taluks and a sub-taluk (''firka'') comprising of 30 revenue villages including the taluk headquarters that had been transferred to Madras District from the [[Saidapet taluk]] of Chingleput district in 1946.<ref name="Madrashandbook1951p1">{{cite book|title=1951 Census Handbook: Madras District|chapter=Introduction to Madras District|page=1|first=J. I.|last=Arputhanathan|year=1953|publisher=Government Press, Madras}}</ref><ref>The 30 revenue villages that were transferred from Saidapet taluk of Chingleput district to Madras district in 1946, according to the 1951 Census Handbook for Madras District, were [[Sembiam]], [[Siruvallur]], [[Peruvallur]], Chinna Chembarambakkam, [[Ayanavaram]], [[Puliyur, Chennai|Puliyur]], [[Saligrammam]], [[Mambalam taluk|Mambalam]], [[Kodambakkam]], [[Saidapet]], Government Farm, [[Adyar, Chennai|Adyar]], Mullam, [[Aminjikarai]], Periakudal, [[Naduvakkarai]], Chinnakudal, [[Arumbakkam]], Agaram (Vada), [[Velachery]] (Part), [[Urur Olcott Kuppam|Urur]], [[Kotturpuram|Kottur]], [[Pallipattu]], Kalikunram, [[Guindy National Park|Guindy Park]], [[Ekkaduthangal]], [[Alandur]], [[Thirumangalam, Chennai|Thirumangalam]] (Part)</ref>In 1971, the number of taluks was increased to five - Madras North-West, Madras North-East, Madras Central, Madras South-West and Madras South-East. The taluks were subsequently renamed as Egmore-Nungambakam, Fort-Tondiarpet, Mambalam-Guindy, Mylapore-Triplicane and Perambur-Purasawalkam. The district was completely reorganized into 10 taluks in 2013. In 2018, with the addition of revenue villages from the Tiruvallur and Kanchipuram districts and expansion of the city district's boundaries, the number of taluks was increased to 16.
+
+== Demographics ==
+According to [[2011 census of India|2011 census]], Chennai district had a population of 4,646,732 in unexpanded old limits area of 176 sq.km. with a sex ratio of 989 females for every 1,000 males, much above the national average of 929. [[Scheduled Castes and Scheduled Tribes]] accounted for 16.78% and 0.22% of the population respectively. The average literacy of the district was 81.27%, compared to the national average of 72.99%.<ref name="dchb-b">{{cite web|title=District Census Handbook Chennai, Part XII - B|url=http://www.censusindia.gov.in/2011census/dchb/3302_PART_B_DCHB_CHENNAI.pdf|publisher=Census of India 2011|date=16 June 2014}}</ref> With the expanded limits to 426 sq. km. Chennai district had a population of 6,748,026 as per 2011 census data.<ref name="distwebsite">{{Cite web |title=Chennai District {{!}} Government of Tamil Nadu {{!}} Gateway of South India {{!}} India |url=https://chennai.nic.in/|language=en-US}}</ref>
+
+The district had a total of 1,154,982 households. There were a total of 1,817,297 workers, being 10,210 cultivators, 10,251 main agricultural labourers, 29,143 in household industries, 1,569,950 other workers, 197,743 marginal workers, 4,244 marginal cultivators, 3,423 marginal agricultural labourers, 8,202 marginal workers in household industries and 181,874 other marginal workers.<ref name=2011census>{{cite web|title=Census Info 2011 Final population totals – Chennai district|url=http://www.censusindia.gov.in/pca/SearchDetails.aspx?Id=674666|publisher=Office of The Registrar General and Census Commissioner, Ministry of Home Affairs, Government of India|year=2013|access-date=26 January 2014}}</ref>
+
+===Religion===
+{{bar box
+|title=Religion in Chennai district (2011)
+|titlebar=#Fcd116
+|left1=Religion
+|right1=Percent
+|float=left
+|bars=
+{{bar percent|[[Hinduism in Karnataka|Hinduism]]|darkorange|80.73}}
+{{bar percent|[[Islam]]|green|9.45}}
+{{bar percent|[[Christianity in Tamil Nadu|Christianity]]|dodgerblue|7.72}}
+{{bar percent|[[Jainism in Tamil Nadu|Jainism]]|pink|1.11}}
+{{bar percent|Other or not stated|black|0.93}}
+}}
+
+==Administration and politics==
+[[File:Chennai District.png|280px|thumb|Divisions of Chennai district]]
+
+In 2013, five taluks on the district were split to create five new ones: [[Velachery taluk|Velachery]], [[Purasawalkam taluk|Purasawalkam]], [[Ayanavaram taluk|Ayanavaram]], [[Aminjikarai taluk|Aminjikarai]] and [[Guindy taluk|Guindy]].<ref name="ToI-Dec13">{{cite news|url=http://timesofindia.indiatimes.com/city/chennai/Chennai-now-has-10-taluks-as-govt-gets-close-to-you/articleshow/27694284.cms |last=Mariappan |first=Julie |work= [[The Times of India]] |title=Chennai now has 10 taluks, as govt gets close to you |date=21 December 2013 |access-date=23 November 2019}}</ref>
+
+In January 2018, the state government announced that the district will be expanded to match the boundaries of the [[Greater Chennai Corporation]]. This integrated six additional taluks from [[Tiruvallur district|Tiruvallur]] and [[Kanchipuram district|Kanchipuram]] districts into the Chennai district. The new divisions and taluks of the district are:<ref name="TH-5Jan">{{cite news|url=https://www.thehindu.com/news/cities/chennai/chennai-district-doubles-in-size/article61496857.ece |archive-url=https://web.archive.org/web/20220527010815/https://www.thehindu.com/news/cities/chennai/chennai-district-doubles-in-size/article61496857.ece |url-status=live |archive-date=27 May 2022 |title=Chennai district doubles in size |author=Dennis S. Jesudasan |work=The Hindu |date=5 January 2018 |url-access=limited |access-date=23 November 2019}}</ref><ref name="ToI-19Jan"/>
+
+=== Revenue divisions and taluks ===
+* [[North Chennai Revenue Division]], headquartered at [[Tondiarpet]], contains taluks of [[Tiruvottiyur taluk|Tiruvottiyur]], [[Madhavaram taluk|Madhavaram]], [[Perambur taluk|Perambur]], [[Tondiarpet taluk|Tondiarpet]], and [[Purasaiwalkam taluk|Purasaiwalkam]].
+* [[Central Chennai Revenue Division]], headquartered at [[Ambattur]], contains the taluks of [[Mambalam taluk|Mambalam]], [[Egmore taluk|Egmore]], [[Aminjikarai taluk|Aminjikarai]], [[Ayanavaram taluk|Ayanavaram]], [[Kolathur taluk|Kolathur]], [[Ambattur taluk|Ambattur]], and [[Maduravoyal taluk|Maduravoyal]].
+* [[South Chennai Revenue Division]], headquartered at [[Guindy]], contains the taluks of [[Mylapore taluk|Mylapore]], [[Guindy taluk|Guindy]], [[Velachery taluk|Velachery]], [[Alandur taluk|Alandur]], and [[Sholinganallur taluk|Sholinganallur]].
+
+=== Members of Parliament ===
+{| class="wikitable" style="margin-left: .5em; text-align: center;"
+|-
+!PC No.
+!Constituency
+!Political <br />party
+!Elected <br /> representative
+|-
+| 1
+| [[Chennai North Lok Sabha constituency|Chennai North]]
+| style="background-color: #D80000"| [[Dravida Munnetra Kazhagam|DMK]]
+| [[Kalanidhi Veeraswamy]]
+|-
+| 2
+| [[Chennai South Lok Sabha constituency|Chennai South]]
+| style="background-color:#D80000" | [[Dravida Munnetra Kazhagam|DMK]]
+| [[Thamizhachi Thangapandian|T. Thamizhachi Thangapandian]]
+|-
+| 3
+| [[Chennai Central Lok Sabha constituency|Chennai Central]]
+| style="background-color: #D80000" | [[Dravida Munnetra Kazhagam|DMK]]
+| [[Dayanidhi Maran]]
+|-
+| 4
+| [[Sriperumbudur Lok Sabha constituency|Sriperumbudur]] (partially)
+| style="background-color: #D80000" | [[Dravida Munnetra Kazhagam|DMK]]
+| [[T R Baalu|T. R. Baalu]]
+|-
+|}
+
+===Assembly constituencies===
+{{transcluded section|source=17th Tamil Nadu Assembly}}
+{{#section:17th Tamil Nadu Assembly|MLA Header}}
+{{#section:17th Tamil Nadu Assembly|Chennai district}}
+|}
+
+== See also ==
+{{Portal|India}}
+* [[Chennai metropolitan area]]
+* [[Delhi]]
+* [[Kolkata district]]
+* [[List of districts of Tamil Nadu]]
+* [[Mumbai City district]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{commons category}}
+* [https://chennai.nic.in/ Chennai district]
+
+{{Tamil Nadu}}
+{{Chennai district}}
+{{Chennai Topics}}
+
+{{DEFAULTSORT:Chennai District}}
+[[Category:Chennai district| ]]
+[[Category:Districts of Tamil Nadu]]

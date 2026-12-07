@@ -1,0 +1,342 @@
+{{Infobox settlement
+| name = Nashik district
+| type = [[List of districts of Maharashtra|District of Maharashtra]]
+| total_type = Total
+| native_name = 
+| image = {{Photomontage
+|size = 250
+|photo1a = Nasik, Ramkund (6362131297).jpg
+|photo1b = Pandav Gufa, Nashik - panoramio (57).jpg
+|photo2a = Malegaon Fort.jpg
+|photo2b = Triambakeshwar Temple Back Corner View.jpg
+|photo3a = View around Salher Fort.jpg
+}}
+| caption = Clockwise from top-left: Ramkund Ghat in [[Nashik]], [[Pandavleni|Pandavleni Caves]], [[Trimbakeshwar Shiva Temple|Triambakeshwar Temple]] in [[Trimbak]], [[Salher]] Fort, [[Malegaon fort]]
+| image_map = Nashik in Maharashtra (India).svg
+| image_map1 = {{maplink |frame=yes
+|frame- style="width:225px;"|frame-height=225 |frame-align=center
+|text= '''Nashik district'''
+|type=shape |id=Q1797269
+|stroke-colour=#C60C30
+|stroke-width=2
+|title= Nashik district of Maharashtra
+|type2=line|id2=Q1191|stroke-width2=1|stroke-colour2=#0000ff|title2=Maharashtra
+}}
+| map_alt = 
+| map_caption = Location in Maharashtra
+| coordinates = 
+| coor_pinpoint = Nashik
+| subdivision_type = Country
+| subdivision_name = {{flag|India}}
+| subdivision_type1 = [[States and union territories of India|State]]
+| subdivision_name1 = [[File:Seal of Maharashtra.svg|20px]] [[Maharashtra]]
+| subdivision_type2 = Division
+| subdivision_name2 = [[Nashik Division|Nashik]]
+| established_title = Established
+| established_date = {{start date and age|1869}}<ref>{{cite web|url=https://nashik.gov.in/about-district/history/#:~:text=Before%201982%20both%20the%20city,has%20changed%20to%20Nashik%20City.|title=Nashik District was established by British Government|website=nashik.gov.in|access-date=16 August 2021}}</ref>
+| seat_type = Headquarters
+| seat = [[Nashik]]
+| parts_type = [[Tehsils of India|Tehsils]]
+| parts_style = para
+| p1 = {{hlist|[[Nashik]]|[[Sinnar taluka|Sinnar]]|[[Igatpuri]]|[[Trimbak]]|[[Niphad]]|[[Yeola]]|[[Peint|Peth]]|[[Dindori, Maharashtra|Dindori]]|[[Chandwad]]|[[Baglan taluka|Baglan]]|[[Deola]]|[[Kalwan]]|[[Malegaon]]|[[Nandgaon, Maharashtra|Nandgaon]]|[[Surgana]]}}
+| area_total_km2 = 15,582
+| area_footnotes = 
+| population_as_of = 2011
+| population_total = 8,107,186
+| population_rank = 8th (In India),<br />3rd (In Maharashtra)
+| population_footnotes = 
+| population_urban = 42.53%
+| population_density_km2 = auto
+| demographics_type1 = Demographics
+| demographics1_title1 = [[Literacy in India|Literacy]]
+| demographics1_info1 = 80.96%<ref>{{cite web|url=https://nashik.gov.in/about-district/demography/#:~:text=Nashik%20city%20had%20an%20average,1000%20males%20for%20Nashik%20city. |title=Nashik District record literacy rate}}</ref>
+| demographics1_title2 = [[Sex ratio]]
+| demographics1_info2 = 931 [[female|♀]] / 1000 [[male|♂]]<ref>{{cite web|url=https://nashik.gov.in/about-district/demography/#:~:text=Nashik%20city%20had%20an%20average,1000%20males%20for%20Nashik%20city. |title=Nashik District record of sex ratio}}</ref>
+| government_type = Zilla Parishad
+| governing_body = '''Nashik Zilla Parishad'''
+| leader_title = Guardian Minister
+| leader_name = '''[[Devendra Fadnavis]]''' <br /> (additional charge)
+| leader_title1 = President Zilla Parishad
+| leader_name1 = *President<br />  '''Balasaheb Ramnath Kshirsagar'''
+*Vice President<br />  '''NA'''
+| leader_title2 = District Collector
+| leader_name2 = '''Mr. Ayush Prasad, IAS'''
+| leader_title3 = CEO Zilla Parishad
+| leader_name3 = '''NA'''
+| leader_title4 = [[List of members of the 17th Lok Sabha|MPs]]
+| leader_name4 = *'''[[Rajabhau Waje]]'''<br /> {{small|([[Nashik (Lok Sabha constituency)|Nashik]])}}
+*'''[[Bhaskar Bhagare]]'''<br /> {{small|([[Dindori (Lok Sabha constituency)|Dindori]])}}
+| time_zone1 = [[Indian Standard Time|IST]]
+| utc_offset1 = +05:30
+| registration_plate = MH 15 (Nashik city) <br />
+MH 41 (Malegaon)
+| custom_label_sec1 = [[Roads in India|Major highways]]
+| custom_data_sec1 = [[National Highway 3 (India, old numbering)|NH-3]], [[National Highway 60 (India)|NH-60]]
+| custom_label_sec2 = 
+| custom_data_sec2 = 
+| website = {{URL|https://nashik.gov.in/}}
+| official_name = 
+| custom_data1_sec1 =
+}}
+
+'''Nashik district''', formerly known as '''Nasik district''', is a district in [[Maharashtra]], [[India]]. The city of [[Nashik]] is the administrative headquarters of the district. Nashik is well known for the production of wine. Nashik is also known as Mini Maharashtra, because the climate and soil conditions of Surgana, Peth, Igatpuri resembles the Konkan region; Niphad, Sinnar, Dindori, Baglan blocks are like Western Maharashtra; and Yeola, [[Nandgaon, Maharashtra|Nandgaon]], Chandwad blocks are like the Vidarbha Region. Nashik is the biggest city in the district while [[Malegaon]] is the second biggest city. Manmad, Igatpuri, and Sinnar are some of the big cities situated in Nashik District. [[Manmad]] is one of the biggest railway junctions in India while the city of Malegaon is famous for its power looms.
+
+Nashik district is the third largest district in [[Maharashtra]] state in terms of population of 8,107,187 and occupying an area of 15,582 square kilometres in the north Maharashtra region. It is bounded by [[Dhule district]] to the north, [[Jalgaon district]] to the east, [[Aurangabad district, Maharashtra|Aurangabad District]] to the southeast, [[Ahmadnagar district]] to the south, [[Thane district]] to the southwest, [[Valsad district|Valsad]] and [[Navsari district|Navsari]] districts of Gujarat to the west, and [[The Dangs]] district of [[Gujarat]] state to the northwest.
+
+The [[Western Ghats]] or Sahyadri range stretches from north to south across the western portion of the district. With the exception of the westernmost few villages, the western portion is hilly, and intersected by ravines, and only the simplest kind of cultivation is possible. The western slope of the Ghats is drained by several rivers, including the [[Daman Ganga River]], which drains westwards to the [[Arabian Sea]].
+
+The larger eastern portion of the district, which lies on the [[Deccan Plateau]], is open, fertile, and well cultivated. The [[Satmala Range|Satmala-Chandwad Range]], which runs east and west, forms the chief divide of the plateau region. Peninsular [[India]]'s largest river, the [[Godavari River|Godavari]], originates in the district in the [[Trimbakeshwar Range]] and continues eastwards through the district.<ref>{{cite EB1911 |wstitle=Nasik |volume=19 |pages=247–248}}</ref> The Satmala-Chandwad Range forms a watershed, such that the rivers emerging to its south drain into the [[Godavari]]. These include the [[Kadva River|Kadva]] and [[Darna River|Darna]], both of which are tributaries of the [[Godavari]]. To the north of the Satmala-Chandwad Range, the [[Girna River]] and its tributary, the [[Mausam River|Mosam]], flow eastward through fertile valleys into the [[Tapti River]].
+
+The [[Trimbakeshwar Shiva Temple]] is located in [[Trimbak]], one of the twelve [[Jyotirlinga]]s, where a set of [[Trimbakeshwar Shiva Temple#Genealogy registers|Hindu genealogy registers]] at Trimbakeshwar are maintained. The origin of the sacred [[Godavari River]] is at [[Brahmagiri (Maharashtra)|Brahmagiri]] peak near Trimbak.
+
+[[File:Shri 1008 Rishabdev Bhagwan 108 idol at Mangi Tungi.jpg|left|thumb|108 feet Rishabdev Bhagwan at [[Mangi Tungi]]]]
+[[File:Trimbak Mandir.jpg|thumb|Trimbakeshwar Temple near Nashik]]
+In February 2016, the [[Statue of Ahimsa]], a 108&nbsp;ft idol of the first Jain [[tirthankara]] [[Rishabhanatha|Rishabhdev]] carved in monolithic stone was consecrated at [[Mangi Tungi]]. It is recorded in the Guinness Book of World Records as the tallest [[Jain]] idol in the world.<ref>{{cite news|url=https://timesofindia.indiatimes.com/city/nashik/Guinness-Book-to-certify-Mangi-Tungi-idol/articleshow/51275366.cms|title=Guinness Book to certify Mangi Tungi idol|work=The Times of India|access-date=17 April 2018|archive-url=https://web.archive.org/web/20180207235500/https://timesofindia.indiatimes.com/city/nashik/Guinness-Book-to-certify-Mangi-Tungi-idol/articleshow/51275366.cms|archive-date=7 February 2018|url-status=live}}</ref>
+
+==History==
+[[File:Nasik district 1896.jpg|thumb|Nasik district 1896]]
+{{Main|History of Nashik}}
+
+=== Ancient ===
+Archaeological excavations indicate the territory around Nashik was occupied in the early Stone Age. Cleavers, scrapers and hand axes have been found in Gangavadi. Other excavations from the Chalcolithic age indicate the region was occupied by a pastoral and hunting people. According to the [[Ramayana]], Rama stayed in the region for a time in caves now called Sita Gufa, and killed Rakshasas who were harassing rishis. From here Ravana abducted Sita.
+
+The earliest mention of Nashik comes from a [[Vārttikakāra|''Varttika'']] (commentary) by [[Kātyāyana|Katyanana]] on the Panini Sutra, where he calls the town of Nashika a ''[[Nagara (ancient city)|Nagara]]''. It is mentioned again in the [[Bṛhat Saṃhitā|Brihatsamhita]] of [[Varāhamihira|Varamihira]], as well as the [[Vayu Purana|Vayu]], [[Varaha Purana|Varaha]] and other [[Puranas]], as a ''[[Tirtha (Hinduism)|Tirtha]]'' (pilgrimage). At the time Govardhana was the main town in the region. The [[Maurya Empire|Mauryas]] ruled Nashik, and after them came the [[Satavahana dynasty|Satavahanas]]. The Satavahanas, originally called Andhras, came from western Maharashtra as indicated by inscriptions near Nashik. Initially the Satavahana kingdom under its first king [[Simuka]] contained Nashik district, and under his successor [[Kanha (Satavahana dynasty)|Krishna]] his ''[[Mahamatra]]'' (governor) made caves for Buddhist monks in Nashik. The king [[Satakarni|Satakarni I]] expanded his kingdom, but during his reign [[Kharavela]] of [[Kalinga (region)|Kalinga]] raided [[Vidarbha]]. Soon the [[Western Satraps|Saka Kshatrapas]] conquered Nashik from the Satavahanas, who were forced to retreat southeast to a small territory around their capital [[Paithan|Pratishthana]]. Nashik was ruled by the Saka king [[Nahapana]] in the 1st century CE. Nahapana's son in law, Ushadevata, described his charitable contributions of donating villages to gods and Brahmins, and constructing infrastructure such as dharamshalas and ferries, in inscriptions in the [[Nasik Caves|Pandavleni Gutta Caves]]. He had a cave excavated near Nashik for Buddhist monks and assigned a village to Bhikkus for their maintenance.
+
+Later the Satavahanas under Gautamiputra Sakarni defeated Nahapana and restored their rule in Nashik, as evidenced by an inscription in the Nashik Caves. During Satavahana times, Nashik district was very prosperous. It was on the highway from Prathisthana to [[Bharuch]], and therefore was important for trade.
+
+In 250 CE the [[Abhira dynasty|Abhiras]] under [[Ishwarsena|Ishwarasena]] displaced the Satavahanas, and patronized Buddhist works near Nashik. In the west of the district ruled the [[Traikutaka dynasty|Traikutakas]], whose name derives from Trikuta Hill, where inscriptions of the kings [[Indradatta (Traikutaka ruler)|Indradatta]], Dahrasena and Vyaghrasena are found. During Vyaghrasena's reign, the Traikutakas were feudatories of the [[Vakataka dynasty|Vakatakas]]. The Vakatakas then took over Nashik and ruled it until their downfall around the turn of the 6th century CE. Afterwards, [[Vishnukundina dynasty|Vishnukundin]] ruler [[Madhava Varma II|Madhavavarman]] extended his rule to Nashik.
+
+In 550 however, the Vishnukundinas were displaced by the [[Kalachuris of Mahishmati|Kalachuris]] of [[Mahishmati]]. Coins of Kalachuri king Krishnaraja have been found in Nashik district. However the Kalahchuris under Buddharaja were defeated by the [[Chalukya dynasty|Chalukyas]] under [[Mangalesha]], and were made their feudatories. Under his successor [[Pulakeshin II]], Nashik was formally annexed into the Chalukya empire. Several scholars have claimed  [[Xuanzang]] met Pulakeshin in what is now Nashik district. After the defeat of the Kalachuris, the Chalukyas assigned the Sendrakas to govern southern Gujarat and Khandesh, including Nashik. When Pulakeshin II was killed by the Pallavas, his son [[Vikramaditya II]] appointed his brother Jayasimha to govern Nashik.
+
+During the 7th and 8th centuries, Nashik was ruled by a feudal family who claimed descent from [[Harishchandra]]. However this family was overthrown by the [[Rashtrakuta dynasty|Rashtrakutas]] under [[Dantidurga]]. Afterwards, the Rashtrakutas held this territory and there are records of land grants to Brahmins from king [[Govinda III]]. The Rashtrakutas eventually became weak and were replaced by the [[Western Chalukya Empire|Western Chalukyas]].
+
+The [[Seuna (Yadava) dynasty|Seuna dynasty]], or Yadava dynasty, originated around Nashik, with their first ruler, [[Dridhaprahara|Dridhapahara]], ruling from Srinagara, now in Nashik district. His successor Seunachandra lent his name to the country, Seunadesha, and his empire extended from Nashik to [[Daulatabad Fort|Devagiri]]. In [[Anjaneri]] near Nashik ruled a minor branch of the Yadavas. Originally feudatories of the Western Chalukyas, the Yadavas expanded their empire, defeating the [[Kakatiya dynasty|Kakakiyas]], [[Paramara dynasty|Paramaras]] and other foes, and shifted their capital to Devagiri.
+
+=== Medieval ===
+In 1298 however, [[Alauddin Khalji|Alauddin Khilji]]'s army invaded the Yadavas and forced king [[Ramachandra of Devagiri|Ramachandra]] to pay tribute. At this time, his power extended to [[Baglana]] in what is now Nashik district. Near Baglana ruled [[Karna (Vaghela dynasty)|Rai Kiran]], the last king of the [[Vaghela dynasty|Vaghela Dynasty]], who had sought shelter with the Yadavas after his kingdom fell to Khilji. When Ramachandra's successor stopped payment in 1311, [[Malik Kafur]] killed the Yadava king and annexed his domains into the [[Delhi Sultanate]].
+
+In 1342, Sultan [[Muhammad bin Tughluq|Muhammad Tughluq]] defeated rebels in Gujarat on the banks of the [[Narmada River|Narmada]] river, with many of the most important rebel leaders fleeing south into the mountains. There Man Dev, ruler of the mountainous region of [[Salher]] and Malher, took the rebels captive and seized their goods. A large portion of Nashik fell under the province of [[Daulatabad Fort|Daulatabad]] in the Delhi Sultanate.
+
+In 1347, when the Delhi Sultanate lost control of the Deccan and the [[Bahmani Kingdom|Bahmani Sultanate]] rose, much of Nashik became independent. Parts of Nashik continued to be under the province of Daulatabad under the Bahmanis, but neither they or the Delhi Sultanate had any control over the Chandvad or Satmala Hills, or Baglana. In 1366, when the Bahamani sultan had to withdraw troops for fighting elsewhere in the Deccan, the Baglana chief took part in an unsuccessful Maratha revolt along with Bahram Khan against the Bahamanis. At the turn of the 15th century, Baglana had become a tributary to the [[Gujarat Sultanate]]. During a war between the Bahmani and Gujarat Sultanates, [[Ahmad Shah I Wali|Ahmad Shah Bahmani]] ravaged Baglana and tried to take the fort of Tambol.
+
+Near the end of the 15th century, a Maratha chieftain took the fort of [[Galna Fort|Galna]] near Malegaon and plundered the surrounding land. In 1487 the governor of Daulatabad, Malik Ashraf, along with his brother Malik Wagi, retook Galna and restored peace to the roads so that merchants were safe again. In 1498, the [[Ahmadnagar Sultanate|Ahmadnagar]], [[Sultanate of Bijapur|Bijapur]] and [[Berar sultanate|Berar]] Sultanates made an alliance under which Galna became part of Ahmadnagar. in 1499, [[Malik Ahmad Nizam Shah I|Ahmad Nizam Shah]] subjugated the ruler of Galna, but after Malik Wagi's murder the local chiefs of Nashik reasserted their independence. In 1507, Ahmad Nizam Shah reconquered the chiefs, but after his death in 1508, the ruler of Galna threw off Sultanate rule again. He was only brought to heel again in 1530, when [[Burhan Nizam Shah I|Burhan Nizam Shah]] stormed the fort.
+
+At this time, the Gujarat Sultanate was at its most powerful and included Nashik, Trimbakeshwar and Baglana, whose chief was a tributary to Gujarat. Meanwhile, the Galna chiefs again regained their independence, and it was only in 1559 when Burhan Nizam Shah would pacify them. At this time, he also laid siege to Mushir-Mulher fort, but lifted the siege after a letter from Gujarat informed him the fort was under their protection. The Baglana chiefs continued to pay tribute and send soldiers to Gujarat.
+
+=== Mughal ===
+In 1573, after he was defeated, rebel Mirza Sharaf-ud-din Hussein fled towards the Deccan, but was captured by the Raja of Baglana, who surrendered the rebel to [[Mughal Empire|Mughal]] emperor [[Akbar]]. After the annexation of Khandesh in 1599, Akbar attempted to take Baglana and laid siege to it for 7 years. However, because of the plentiful food and pastures as well as the difficulty of marching through the passes, Akbar was forced to negotiate with the chief Pratapshah. In the [[Ain-i-Akbari]], Baglan is described as mountainous and containing 8000 cavalry and 5000 infantry with seven forts, of which Mulher and Salher were particularly strong.<ref name=":0">{{Cite web |title=Maharashtra State Gazetteers: Nasik District, Rev. ed. |url=http://www.indianculture.gov.in/gazettes/maharashtra-state-gazetteers-nasik-district-rev-ed |access-date=2023-01-21 |website=INDIAN CULTURE |language=en}}</ref>
+
+Elsewhere, the district enjoyed peace under Salabat Khan, the minister of the [[Ahmadnagar Sultanate]]. However, in 1600, Ahmadnagar fell to the Mughals and Nashik fort fell soon after in 1601. Most of Nashik then fell into the hands of Mian Raju, who divided the territory with his rival [[Malik Ambar]]. After Raju's defeat to Malik Ambar, Nashik again enjoyed peace. However, in 1611, the Mughals launched another invasion of Ahmadnagar led by Abdullah Khan, which passed through Nashik. When Malik Ambar and the Marathas crushed this invasion, the remnants fled back to Baglana.<ref name=":0" />
+
+Early in the reign of [[Shah Jahan]], the Mughals launched 8000 cavalry, bolstered with 400 cavalry from Baglana, to take Nashik, Trimbak and Sangamner and to crush a rebellion by the former governor of [[Malwa Subah|Malwa]]. They were soon reinforced and ravaged much of what is now Nashik district. At this time [[Shahaji|Shahuji Bhosle]] now claimed rulership over much of Nashik, and was soon to be given Galna fort, but it was taken by the Mughals. In 1633, Shah Jahan himself came to the Deccan and conquered the various hill forts in Nashik district from Shahaji.<ref name=":0" /> In 1637, the Mughals under then-governor [[Aurangzeb]] decided to conquer Baglana, which soon submitted. French merchant [[Jean-Baptiste Tavernier|Tavernier]] noted Baglana was particularly wealthy due to being on the trade route between [[Surat]] and [[Golconda]].
+
+=== Maratha ===
+In 1664, [[Shivaji|Chhatrapati Shivaji Maharaj]] marched through Nashik district to [[Sack of Surat|sack Surat]]. in 1670, he attacked the Mughals again, entered Baglana and captured several forts in the region. In October 1670, Shivaji sacked Surat again, and while he was returning he was intercepted by the Mughals between [[Vani, India|Vani]] and [[Dindori, Maharashtra|Dindori]] in Nashik district. He defeated the Mughals in the [[Battle of Vani Dindori]]. Eventually Shivaji captured Samner. For some time afterwards, Shivaji and the Mughals engaged in back-and-forth raiding, but in 1672 another battle was fought before Salher, where the Marathas destroyed the Mughal force.<ref name=":0" />
+
+In 1681, [[Muhammad Akbar (Mughal prince)|Muhammad Akbar]], a son of Aurangzeb, fled through Baglana on his way to seek shelter in [[Sambhaji]]'s court. Nashik was the site of many other battles between the Marathas and Mughals, and forts were taken and re-taken constantly. At the time of Aurangzeb's death, Nashik was part of the Sangamner Sarkar under Aurangabad Subah, while Baglana was part of the Khandesh subah.<ref name=":0" />
+
+In 1715, Khandoji Dabhade collected [[chauth]] on behalf of the Maratha Emperor, particularly targeting merchants coming from Surat. The Mughals sent an expedition against him but were utterly crushed in the mountains near Nashik. Another expedition failed to stop the Marathas. The [[Sayyid brothers]] then ruling Delhi sought a negotiated peace, and Peshwa [[Balaji Vishwanath]] negotiated a peace which saw the Marathas gaining grants of Chauth and Sardeshmukhi over Nashik, the northern part of which comprised the districts of Bagalana and Galna, although the territory was still nominally under Mughal control.<ref name=":0" />
+
+However [[Nizam-ul-Mulk, Asaf Jah I|Nizam-ul-Mulk]] soon gained power in the Deccan and became independent, and held present-day Nashik district. When [[Trimbak Rao Dabhade|Trimbakrao Dabhade]], supported by the Nizam, rose up against [[Bajirao I]], the Nizam ravaged the territory of the enemy chiefs of Baglana and other areas in northern Nashik, but he and Dabhade were crushed. Soon the Nizam's own son, who controlled Baglana fort, rebelled, and rebellion spread to other parts in the district, but this was soon crushed.<ref name=":0" />
+
+In 1751, Nizam [[Salabat Jung]] led a campaign against the Marathas. Meanwhile, the Marathas intended to install Salabat Jung's brother Gaziuddin as Nizam in return for ceding all lands between the Tapi and Godavari to the west of Berar. Although Gaziuddin died suddenly, allegedly due to poisoning, the Marathas surrounded Salabat Jung at [[Bhalki]] and forced him to give up the territory Gaziuddin had agreed to. So Nashik officially became part of the [[Maratha Empire]].
+
+In 1768, [[Raghunath Rao|Raghunathrao]], who had fallen out of favour with the Peshwa, rebelled at Nashik. Although he failed in this rebellion, he soon [[Assassination of Narayan Rao|murdered]] his nephew [[Narayan Rao]], then the Peshwa and usurped the seat, but was soon forced to flee to the English. During the [[First Anglo-Maratha War]], the [[Koli people|Kolis]] of Khandesh were incited to rebellion by Raghunathrao, but this was soon crushed. In 1802, a civil war broke out in the Maratha camp and [[Pindari]] raiders devastated Nashik, resulting in a famine. During the famine the [[Bhil|Bhils]] fled to the hills, and after the famine raided the plains villages. The Marathas responded with brutal massacres of the Bhils, but this failed to stop the raiding, and landlords soon hired Arab mercenaries who soon became the main moneylenders.
+
+During the [[Third Anglo-Maratha War]] the [[House of Holkar|Holkars]] were forced to give up northern Khandesh. In 1818, Trimbakji Dengle organised the Bhils to fight against the British. However, eventually the district fell to the British.<ref name=":0" />
+
+=== British ===
+In the 18th century, present-day Nashik district was part of the [[Maratha Confederacy]], within the territory controlled directly by the Maratha [[Peshwa]]. The district contains several old hill forts, the scenes of many engagements during the [[Anglo-Maratha Wars (disambiguation)|Anglo-Maratha Wars]]. The district became British territory in 1818 after the overthrow of the Peshwa. The present-day district was initially divided between [[Kandesh District|Kandesh]] and [[Ahmadnagar District|Ahmadnagar]] districts of [[Bombay Presidency]], a province of [[British India]]. Nashik district was created in 1869. The population in 1901 was 816,504, showing a decrease of 3% in the decade 1891–1901. The principal crops were millet, wheat, pulse, oil-seeds, cotton and sugar cane. There were also some vineyards, and much garden cultivation. [[Yeola]] was an important centre for weaving silk and cotton goods. There were flour-mills at [[Malegaon]], railway workshops at [[Manmad]] and [[Igatpuri]], and cantonments at [[Deolali]] and Malegaon. At [[Sharanpur]] was a Christian village, with an orphanage of the [[Church Missionary Society]], founded in 1854. In 1861 the main northeast line of the [[Great Indian Peninsula Railway]] was completed across the district, and in 1878 a chord line was completed between [[Manmad]], on the northeast line in Nashik district, and [[Daund taluka|Daund]], on the southeast line in [[Pune District|Pune district]]. From India's independence in 1947 up to 1960, Nashik district was part of [[Bombay State]], which split into the states of Maharashtra and [[Gujarat]].
+
+==Geology==
+[[File:Fluorite-Quartz-62820.jpg|thumb|Red-orange [[fluorite]] balls on drusy [[quartz]], Mahodari, Nasik District. These are considered to be the finest red fluorite balls in the world. ]]
+The entire Nashik district is underlain by basaltic lava flows. These flows are normally horizontally disposed over a wide stretch and give rise to a table land type of topography also known as a plateau. These flows occur in layered sequences and represented by massive unit at the bottom and vesicular unit at the top of the flow. The shallow alluvial formation of recent age also occurs as narrow stretch along the banks of the Godavari River. The soils are the weathering products of Basalt and have various shades from gray to black, red and pink colour.<ref>Deshpande S. M.and Aher K. R. 'Quality of Groundwater from Tribakeswar-Peth area of Nashik District and its Suitability for Domestic and Irrigation Purpose', Gondwana Geological Magazine, 26 (2), 2011. {{ISSN|0970-261X}}.</ref>
+
+==Geography==
+{{Main|Geography of Nashik District}}
+
+Nashik District is noted for the mountains and hills occupying the north and north-east of its territory. These hill ranges are eastward spurs of the [[Western Ghats]] and form prominent landmarks in the district, some noted for the shrines they harbor while others for the trekking adventures which can be undertaken while ascending the peaks. 
+Broadly categorized, the hills can be segregated into 3 noteworthy ranges:
+* [[Selbari Range]] which may be inclusive of the Dholbari range, alternately called Selbari-Dholbari range.
+* [[Satmala Range]] also called the Satmala-Ajanta range.
+* [[Trimbakeshwar Range]] constituting the Trimbak-Anjaneri hills.
+
+==Climate==
+
+The region has a [[tropical savanna]] climate. 
+
+Extremes: max 42.4&nbsp;°C (108.3&nbsp;°F) on May 12, 1960, at Nasik. The lowest, also at Nasik, was 0.6&nbsp;°C (33.1&nbsp;°F) on January 7, 1945.<ref>{{cite web|url=http://www.maharashtra.gov.in/english/gazetteer/nasik/004%20General/003%20Climate.htm |title=सर्व्हर दोष ! |publisher=Maharashtra.gov.in |date= |accessdate=2022-08-11}}</ref>
+
+{{Weather box
+|location = Nashik district
+|metric first = Yes
+|single line = Yes
+|Jan high C = 29
+|Feb high C = 31
+|Mar high C = 35
+|Apr high C = 37
+|May high C = 37
+|Jun high C = 32
+|Jul high C = 28
+|Aug high C = 27
+|Sep high C = 29
+|Oct high C = 32
+|Nov high C = 31
+|Dec high C = 29
+|year high C = 31
+|Jan low C = 10
+|Feb low C = 12
+|Mar low C = 16
+|Apr low C = 20
+|May low C = 22
+|Jun low C = 23
+|Jul low C = 22
+|Aug low C = 21
+|Sep low C = 21
+|Oct low C = 18
+|Nov low C = 14
+|Dec low C = 12
+|year low C = 18
+|Jan precipitation mm = 1.2
+|Feb precipitation mm = 0.5
+|Mar precipitation mm = 1.0
+|Apr precipitation mm = 4.7
+|May precipitation mm = 15.1
+|Jun precipitation mm = 154.9
+|Jul precipitation mm = 315.0
+|Aug precipitation mm = 259.0
+|Sep precipitation mm = 183.3
+|Oct precipitation mm = 68.0
+|Nov precipitation mm = 22.3
+|Dec precipitation mm = 4.6
+|year precipitation mm =
+|source 1 = wunderground.com<ref name=weatherbox>{{cite web | url =http://www.wunderground.com/NORMS/DisplayIntlNORMS.asp?CityCode=42182&Units=both | title =Historical Weather for Delhi, India | access-date =November 27, 2008 | publisher =Weather Underground | date =June 2011 | archive-date =January 6, 2019 | archive-url =https://web.archive.org/web/20190106223201/https://www.wunderground.com/NORMS/DisplayIntlNORMS.asp?CityCode=42182&Units=both%20 | url-status =dead }}</ref>
+|source 2 = data.gov.in<ref name=weatherbox1>{{cite web
+| url = http://data.gov.in/catalog/district-rainfall-normal-mm-monthly-seasonal-and-annual-data-period-1951-2000#web_catalog_tabs_block_10 | title =District Rainfall Normal (in mm) Monthly, Seasonal And Annual : Data Period 1951-2000 | access-date = November 5, 2014 | publisher =Government of India }}</ref>
+|date=November 2014
+}}
+
+==Demographics==
+{{historical populations|11=1901|12=823,080|13=1911|14=915,698|15=1921|16=845,783|17=1931|18=1,009,583|19=1941|20=1,127,597|21=1951|22=1,429,916|23=1961|24=1,855,246|25=1971|26=2,369,221|27=1981|28=2,991,739|29=1991|30=3,851,352|31=2001|32=4,993,796|33=2011|34=8,107,187|percentages=pagr|footnote=source:<ref>[http://www.censusindia.gov.in/2011census/PCA/A2_Data_Table.html Decadal Variation In Population Since 1901]</ref>|align=center}}
+
+According to the [[2011 census of India|2011 census]] Nashik district has a [[Demographics of India|population]] of 6,107,187,<ref name=districtcensus>{{cite web |title=District Census Hand Book – Nashik |url=https://censusindia.gov.in/nada/index.php/catalog/814/download/2906/DH_2011_2720_PART_A_DCHB_NASHIK.pdf |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref> roughly equal to the nation of [[El Salvador]],<ref name="cia">{{cite web | author = US Directorate of Intelligence | title = Country Comparison: Population | url = https://www.cia.gov/library/publications/the-world-factbook/rankorder/2119rank.html | archive-url = https://web.archive.org/web/20070613004507/https://www.cia.gov/library/publications/the-world-factbook/rankorder/2119rank.html | url-status = dead | archive-date = June 13, 2007 | access-date = 2011-10-01 | quote =El Salvador 6,071,774 July 2011 est.}}</ref> or the US state of [[Missouri]].<ref>{{cite web|url=http://2010.census.gov/2010census/data/apportionment-pop-text.php|title=2010 Resident Population Data|publisher=U. S. Census Bureau|access-date=2011-09-30|quote=Missouri 5,988,927|archive-date=2010-12-27|archive-url=https://archive.today/20101227010452/http://2010.census.gov/2010census/data/apportionment-pop-text.php|url-status=dead}}</ref> This gives it a ranking of 11th in India (out of a total of [[Districts of India|640]]). The district has a population density of {{convert|393|PD/sqkm|PD/sqmi}}. Its [[Family planning in India|population growth rate]] over the decade 2001-2011 was 22.33%.<ref name=districtcensus/> Nashik has a [[sex ratio]] of 931 [[Women in India|females]] for every 1000 males,<ref name=districtcensus/> and a [[Literacy in India|literacy rate]] of 80.96%. 42.53% of the population lived in urban areas. Scheduled Castes and Scheduled Tribes make up 9.08% and 25.62% of the population respectively.<ref name=districtcensus/>
+
+=== Religion ===
+{{bar box
+|title=Religions in Nashik district (2011)<ref name="Religion"/>
+|titlebar=#FCD116
+|left1=Religion
+|right1=Percent
+|float=left
+|bars=
+{{bar percent|[[Hinduism in Maharashtra|Hinduism]]|darkorange|85.75}}
+{{bar percent|[[Islam in Maharashtra|Islam]]|green|11.35}}
+{{bar percent|[[Marathi Buddhists|Buddhism]]|yellow|1.55}}
+{{bar percent|[[Jainism in Maharashtra|Jainism]]|pink|0.63}}
+{{bar percent|Other or not stated|black|0.72}}
+}}
+
+Hinduism is the main religion, and is over 97% in rural areas. Islam and Buddhism are smaller religions. Malegaon, the second-largest city, is a Muslim-majority city.<ref name="Religion">{{Cite web|date=2011|title=Population by Religion - Maharashtra |url=https://censusindia.gov.in/nada/index.php/catalog/11382/download/14495/DDW27C-01%20MDDS.XLS |website=censusindia.gov.in|publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+
+Nashik is a center of Hindu pilgrimage as the source of the Godavari River. There are many ancient Buddhist monuments in the region.
+
+===Language===
+
+{{Pie chart
+|thumb = right
+|caption = Languages in Nashik district (2011)<ref name="languages"/>
+|label1 = [[Marathi language|Marathi]] |value1 = 72.42 |color1 = red
+|label2 = [[Urdu]] |value2 = 8.56 |color2 = green
+|label3 = [[Khandeshi language|Khandeshi]] |value3 = 5.74 |color3 = coral
+|label4 = [[Hindi]] |value4 = 5.15 |color4 = orange
+|label5 = [[Bhili language|Bhili]] |value5 = 2.44 |color5 = indianred
+|label6 = [[Dhodia-Kukna language|Kukna]] |value6 = 2.08 |color6 = darksalmon
+|label7 = Other |value7 = 3.61 |color7 = gray
+}}
+At the time of the [[2011 Census of India]], 72.42% of the population in the district spoke [[Marathi language|Marathi]], 8.56% [[Urdu]], 5.74% [[Khandeshi language|Khandeshi]], 5.15% [[Hindi]], 2.44% [[Bhili language|Bhili]] and 2.08% [[Dhodia-Kukna language|Kukna]] as their first language.<ref name="languages">{{cite web |title=Table C-16 Population by Mother Tongue: Maharashtra |url=https://censusindia.gov.in/nada/index.php/catalog/10212/download/13324/DDW-C16-STMT-MDDS-2700.XLSX |website=censusindia.gov.in|publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+
+[[Marathi language|Marathi]] is the official and main language spoken. Bhil languages are spoken in the northwest of the district, while Khandeshi is the dialect of the northeastern part of the district.<ref name='ethnoahirani'>{{cite encyclopedia | editor = M. Paul Lewis | encyclopedia = Ethnologue: Languages of the World | title = Ahirani: A language of India | url = http://www.ethnologue.com/show_language.asp?code=ahr | access-date = 2011-09-28 | edition = 16th | year = 2009 | publisher = SIL International | location = Dallas, Texas}}</ref>
+
+==Divisions==
+Administratively, the district is divided into fifteen [[Tehsil|talukas]], which are grouped into four sub-divisions:
+* Nashik sub-division: [[Dindori, Maharashtra|Dindori]], [[Igatpuri]], [[Nashik]], [[Nashik Road]], [[Peint|Peth]], [[Trimbakeshwar tehsil|Trimbakeshwar]],
+* Malegaon sub-division: [[Chandwad]], [[Malegaon]], [[Nandgaon, Maharashtra|Nandgaon]]
+* Niphad sub-division: [[Niphad]], [[Sinnar taluka|Sinnar]], [[Yeola]]
+* Kalwan sub-division, [[Deola]], [[Kalwan]], [[Baglan taluka|Baglan]] ([[Satana, India|Satana]]), [[Surgana]]
+* Nashik district is under proposal to be bifurcated and a separate Malegaon District be carved out of existing Nashik district with the inclusion of the north eastern parts of Nashik district which include [[Malegaon]], [[Nandgaon, Maharashtra|Nandgaon]], [[Deola]], [[Baglan Taluka|Baglan]], and [[Kalwan]] talukas in the proposed Malegaon district.
+
+== Administration ==
+
+===Members of Parliament===
+*'''[[Rajabhau Waje]]''' ([[Shiv Sena|SS UBT]])<br /> {{small|([[Nashik (Lok Sabha constituency)|Nashik]])}}
+*'''[[Bhaskar Bhagare|Bhaskar Bhagare Sir]]''' ([[Nationalist Congress Party – Sharadchandra Pawar|NCP SP]])<br /> {{small|([[Dindori (Lok Sabha constituency)|Dindori]])}}
+*'''[[Bachhav Shobha Dinesh|Shobha Bachhav]]''' ([[Indian national congress|INC]])<br /> {{small|([[Dhule (Lok Sabha constituency)|Dhule]])}}
+{{small|* [[Dhule (Lok Sabha constituency)|Dhule]] Includes [[Malegaon Central Assembly constituency|Malegaon Central]], [[Malegaon Outer Assembly constituency|Malegaon Outer]] & [[Baglan Assembly constituency|Baglan]] constituencies of Nashik district.}}
+
+===Guardian Minister===
+
+* '''[[Devendra Fadnavis]]''' <br /> '''{{small|(additional charge)}}'''<br/> 29 January 2025 - Incumbent
+
+===District Magistrate / Collector===
+
+* Ayush Prasad (IAS)<br/> (2025 – present)
+
+==Places of interest==
+The [[Nashik-Trimbakeshwar Simhastha]] ([[Kumbh Mela|Kumbha Mela]]) is held after every twelve years at Nashik.
+* [[Malegaon]]
+*[[Galna]]
+* [[Trimbakeshwar]] One of the twelve [[Jyotirlingas]]
+* [[Saptashrungi|Vani]] or [[SaptaShrungi]]
+* [[Muktidham]]
+* [[Kalaram Temple]]
+* [[Ozar, Nashik District|Ozar]]
+* [[Kalsubai]]
+* [[Chandwad]]
+* [[Someshwar Waterfall|Someshwar]]
+* [[Gondeshwar Temple, Sinnar]]
+* [[Mangi Tungi]]
+* [[Devlali]]
+* [[Manmad]]
+* [[Ankai Fort]]
+* [[Yeola]]
+* [[Sula Vineyards]]
+
+== See also ==
+* Koli rebellions
+* [[List of Koli people]]
+* [[List of Koli states and clans]]
+
+==Notes==
+{{Reflist}}
+==References==
+* Hunter, William Wilson, Sir, et al. (1908). ''Imperial Gazetteer of India'', Volume 18, pp 398–409. 1908–1931; Clarendon Press, Oxford.
+
+==External links==
+{{Commons category}}
+* [http://nashik.gov.in Nashik district, official website]
+* [http://www.mindat.org/loc-55821.html Minerals of Mahodari, Nasik District]
+* [https://web.archive.org/web/20140918232117/http://realestatenashik.com/about-nashik/ Nashik District in Brief]
+
+{{Geographic location
+|Centre    = Nashik district
+|North     = [[Dang District, India|Dang district]], [[Gujarat]]
+|Northeast = [[Dhule district]]
+|East      = [[Jalgaon district]] <br /> [[Aurangabad district, Maharashtra|Aurangabad district]]
+|Southeast = 
+|South     = [[Ahmadnagar district]]
+|Southwest = [[Thane district]]
+|West      = [[Valsad district]], [[Gujarat]]
+|Northwest = [[Navsari district]], [[Gujarat]]
+}}
+
+{{Maharashtra}}
+{{Nashik district topics}}
+{{Godavari basin}}
+{{Authority control}}
+
+{{Coord|19|59|39|N|73|47|50|E|region:IN-MH_type:adm2nd_source:kolossus-nowiki|display=title}}
+
+[[Category:Nashik district| ]]
+[[Category:Districts of Maharashtra]]
+[[Category:Nashik division]]
+[[Category:1869 establishments in India]]

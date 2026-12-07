@@ -1,0 +1,248 @@
+{{Infobox settlement
+| name                   = Surat district
+| native_name            = 
+| native_name_lang       = 
+| other_name             = 
+| nickname               = 
+| type                   = [[List of districts of Gujarat|District]] of [[Gujarat]]
+| image                  = {{Photomontage
+|size = 250
+|photo1a = University Road.jpg
+|photo1b = Tapi river.jpg
+|photo2b = BKedar Guj11.JPG
+|photo2a = Dumas Beach.JPG
+|photo3a = Vesu area Surat.jpg
+}}
+| alt                    = 
+| caption                = Clockwise from top-left: University Road, Tapi River, Kedareshwar Temple in [[Bardoli]], Apartments in [[Vesu]], Dumas Beach and [[Hazira Port]]
+| image_map              = {{maplink|frame=yes|frame-width=300|frame-height=300|frame-align=center|type=shape|id=Q1797317|stroke-colour=#C60C30|stroke-width=2|text=Interactive Map Outlining Surat District}}
+| map_caption            = 
+| coordinates            = {{Coord|region:IN-GJ|format=dms|display=inline,title}}
+| subdivision_type       = Country
+| subdivision_name       = {{flag|India}}
+| subdivision_type1      = [[States and territories of India|State]]
+| subdivision_name1      = [[Gujarat]]
+| established_title      = <!-- Established -->
+| established_date       = 
+| founder                = 
+| named_for              = 
+| seat_type              = Headquarters
+| seat                   = [[Surat]]
+| government_type        = 
+| governing_body         = 
+| leader_title           = District Collectorate
+| leader_name            = 
+| unit_pref              = Metric
+| area_footnotes         = 
+| area_rank              = 
+| area_total_km2         = 4,418
+| elevation_footnotes    = 
+| elevation_m            = 
+| population_total       = 9,758,263
+| population_as_of       = 2023
+| population_rank        = 10 of 640 in India<br>2 of 33 in Gujarat
+| population_density_km2 = auto
+| population_demonym     = 
+| population_footnotes   = <ref name="districtcensus"/><ref name=gujd>{{cite web|url=https://www.census2011.co.in/census/state/districtlist/gujarat.html|title=Districts of Gujarat}}</ref>
+| demographics_type1     = Languages
+| demographics1_title1   = Official
+| demographics1_info1    = [[Gujarati language|Gujarati]], [[Hindi language|Hindi]]
+| time_zone1             = [[Indian Standard Time|IST]]
+| utc_offset1            = +5:30
+| postal_code_type       = <!-- [[Postal Index Number|PIN]] -->
+| postal_code            = 
+| registration_plate     = GJ 05, GJ 19 & GJ 28
+| website                = {{URL|https://surat.gujarat.gov.in}}
+| footnotes              = 
+| image_map1             = Surat in Gujarat (India).svg
+| map_caption1           = Location of district in Gujarat
+}}
+'''Surat district''' is a district in the state of [[Gujarat]], [[India]], with [[Surat]] city as the administrative headquarters. It is surrounded by [[Bharuch]], [[Narmada District|Narmada]] (North), [[Navsari]]  (South) districts and east [[Tapi district]] To the west is the [[Gulf of Cambay]]. It is the second-most advanced district in Gujarat. It had a population of 6,081,322, of which 79.68% were urban as of 2011.
+On 2 October 2007 Surat district was split into two by the creation of a new Tapi district, under the Surat District Re-organisation Act 2007.
+
+During the [[Quit India Movement]] of [[Mahatma Gandhi]] in 1942, A large number of 3,000 [[Koli people|Koli]] [[cultivator]]s from Matwad, Karadi, Machhad and Kothmadi in [[Surat]] [[List of districts of Gujarat|District]] fought against British soldiers at Matwad with lathis and dharias on 21 August 1942. In this fight, four persons including one policeman died. The kolis also snatched away four police muskets and two bayonets. Kolis smashed up the [[Jalalpore]] [[List of railway stations in India|Railway Station]], removed the Rails and burnt down the post office. After this, the situation in the neighbouring villages of [[Borsad]], [[Anand, Gujarat|Anand]] and [[Thasra]] [[Tehsil|taluqas]] became so aggravated that British troops was marched through the villages between 22 and 24 August 1942.<ref>{{Cite book|last=Krishan|first=Shri|url=https://books.google.com/books?id=7sOGAwAAQBAJ&q=Matwad+Koli|title=Political Mobilization and Identity in Western India, 1934-47|date=2005-04-07|publisher=SAGE Publications India|isbn=978-81-321-0208-3|location=[[New Delhi]], [[India]]|pages=226|language=en}}</ref><ref>{{Cite book|last=Hardiman|first=David|url=https://books.google.com/books?id=QNA-AQAAIAAJ|title=Histories for the Subordinated|publisher=[[Seagull Books]]|year=2007|isbn=978-1-905422-38-8|location=New Delhi, India|pages=157|language=en}}</ref>
+
+As of 2011 it is the 12th most populous district of India (out of 640), and the second most populous district of Gujarat (out of [[Districts of Gujarat|33]]) after [[Ahmedabad district|Ahmadabad]].<ref name="districtcensus"/><ref name=gujd/>
+
+==Geography==
+[[File:Surat district 1877 map.jpg|thumb|Map of Surat district, Bombay Presidency, British India 1877|left]]Surat District's total area is 4,418&nbsp;km <sup>2</sup>, and the density of Surat District was 1,376 per km <sup>2</sup> at the 2011 Census. The region has the highest population density in the State, followed by Ahmedabad region. There are 10 sub-districts in Surat district. These include Surat city, Mandvi, Bardoli, Palsana, Mahuva, Kamrej,  Mangrol, Choryasi, Olpad and Umarpada.
+
+===Climate===
+Surat has a [[tropical savanna climate]] ([[Köppen-Geiger climate classification system|Köppen]]: Aw), moderated strongly by the Sea to the Gulf of Cambay. The summer begins in early March and lasts until June. April and May are the hottest months, the average maximum temperature being {{convert|37|C|F|0}}. [[Monsoon]] begins in late June, and the city receives about {{convert|1200|mm|in}} of rain by the end of September, with the average maximum being {{convert|32|C|F}} during those months. October and November see the retreat of the monsoon and a return of high temperatures until late November. Winter starts in December and ends in late February, with average mean temperatures of around {{convert|23|C|F}}, and negligible rain.
+
+Since the 20th century, Surat has experienced 14 floods.<ref name ="citiscope.org">{{Cite web|url=http://citiscope.org/story/2015/what-surat-learned-preventable-flood|title=What Surat learned from a preventable flood {{!}} Citiscope|website=citiscope.org|language=en|archive-url=https://web.archive.org/web/20180308103442/http://citiscope.org/story/2015/what-surat-learned-preventable-flood|archive-date=8 March 2018|url-status=live|access-date=2018-03-08|df=dmy-all}}</ref> In 1968, most parts of the city were flooded and in 1994 a flood caused a country-wide plague outbreak, Surat being the epicenter. In 1998, 30 per cent of Surat had gone under water due to flooding in [[Tapti River|Tapti river]] following release of water from [[Ukai Dam|Ukai dam]] located 90&nbsp;km from Surat and in Aug, 2006 more than 95 per cent of the city was under Tapti river waters, killing more than 120 people, stranding tens of thousands in their homes without food or electricity and closing businesses and schools for weeks.<ref>{{Cite news|url=https://timesofindia.indiatimes.com/State-fails-to-find-solution-to-Surat-floods/articleshow/1929043.cms|title=State fails to find solution to Surat floods – Times of India|work=The Times of India|access-date=2018-03-08|archive-url=https://web.archive.org/web/20180308173510/https://timesofindia.indiatimes.com/State-fails-to-find-solution-to-Surat-floods/articleshow/1929043.cms|archive-date=8 March 2018|url-status=live|df=dmy-all}}</ref><ref name="citiscope.org" />
+
+{{Weather box|date=August 2019
+|location = Surat, Gujarat (1932–1980)
+|metric first = yes
+|single line = yes
+
+|source 1 = Sistema de Clasificación Bioclimática Mundial<ref>{{cite web
+| url = http://www.ucm.es/info/cif/station/in-surat.htm
+| title = INDIA – SURAT | access-date = 2011-09-24 | publisher = Centro de Investigaciones Fitosociológicas
+}}</ref>
+|source 2 = World Climate Guide (sunshine only)<ref>{{cite web
+| url = http://www.worldclimateguide.co.uk/climateguides/india/surat.php
+| title = Surat Climate Guide | access-date = 2011-09-24 | publisher = World Climate Guide
+}}</ref>
+}}
+
+==Talukas==
+* Surat City (included Udhna, Katargam, Puna & Majura)
+* Bardoli
+* Choryasi
+* Kamrej
+* Mandavi
+* Mahuva
+* Mangrol
+* Olpad
+* Palsana
+* Umarpada
+* Ambika
+* Areth
+
+==Demographics==
+{{historical populations|11=1901|12=4,62,643|13=1911|14=4,94,771|15=1921|16=4,96,671|17=1931|18=5,46,018|19=1941|20=6,58,719|21=1951|22=7,81,625|23=1961|24=9,84,689|25=1971|26=13,29,422|27=1981|28=19,65,240|29=1991|30=27,70,921|31=2001|32=42,75,540|33=2023|34=97,58,263|percentages=pagr|footnote=source:<ref>[http://www.censusindia.gov.in/2011census/PCA/A2_Data_Table.html Decadal Variation In Population Since 1901]</ref>|align=left}}
+
+According to the [[2011 census of India|2011 census]] Surat district has a [[Demographics of India|population]] of 6,081,322,<ref name="districtcensus">{{cite web |title=District Census Hand Book – Surat |url=https://censusindia.gov.in/nada/index.php/catalog/422/download/1336/DH_2011_2425_PART_A_DCHB_SURAT.pdf |website=[[Census of India]] |publisher=[[Registrar General and Census Commissioner of India]]}}</ref> roughly equal to the nation of [[El Salvador]]<ref name="cia">{{cite web | author = US Directorate of Intelligence | title = Country Comparison:Population | url = https://www.cia.gov/library/publications/the-world-factbook/rankorder/2119rank.html | archive-url = https://web.archive.org/web/20070613004507/https://www.cia.gov/library/publications/the-world-factbook/rankorder/2119rank.html | url-status = dead | archive-date = June 13, 2007 | access-date = 2011-10-01 | quote = El Salvador 6,071,774 July 2011 est.
+ }}</ref> or the US state of [[Missouri]].<ref>{{cite web|url=http://2010.census.gov/2010census/data/apportionment-pop-text.php|title=2010 Resident Population Data|publisher=U. S. Census Bureau|access-date=2011-09-30| quote =Missouri 5,988,927
+ }}</ref> This gives it a ranking of 12th in India (out of a total of [[Districts of India|640]]).<ref name=districtcensus/> The district has a population density of {{convert| 1376 |PD/sqkm|PD/sqmi}} .<ref name=districtcensus/> Its [[Family planning in India|population growth rate]] was 42.24% over the decade 2001–2011 and 54.30% over the decade 1991–2001.<ref>{{cite web|url=https://www.census2011.co.in/census/district/206-surat.html|title=Surat District : Census 2011 data|publisher=Census 2011}}</ref> Surat has a [[sex ratio]] of 788 [[Women in India|females]] for every 1000 males,<ref name=districtcensus/> and a [[Literacy in India|literacy rate]] of 86.5%. 79.74% of the population lives in urban areas. Scheduled Castes and Scheduled Tribes make up 2.60% and 14.09% of the population respectively.<ref name=districtcensus/>
+
+===Religion===
+
+{{bar box
+|title=Religions in Surat district (2011)<ref name="Religion"/>
+|titlebar=#Fcd116
+|float=right
+|bars=
+{{bar percent|[[Hinduism]]|darkorange|86.50}}
+{{bar percent|[[Islam]]|green|10.87}}
+{{bar percent|[[Jainism in Gujarat|Jainism]]|brown|1.86}}
+{{bar percent|Other or not stated|black|0.77}}
+|caption=Distribution of religions
+}}
+
+Hinduism is the main religion. Islam and Jainism are also present.<ref name="Religion">{{Cite web |date=2011 |title=Population by Religion - Gujarat |url=https://censusindia.gov.in/nada/index.php/catalog/11373/download/14486/DDW24C-01%20MDDS.XLS |website=censusindia.gov.in |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+
+===Language===
+{{Pie chart
+| thumb = right
+| caption = Languages of Surat district (2011)<ref name="language"/>
+| label1 = [[Gujarati language|Gujarati]] | value1 = 60.06 | color1 = skyblue
+| label2 = [[Hindi]] | value2 = 19.62 | color2 = orange
+| label3 = [[Marathi language|Marathi]] | value3 = 8.03 | color3 = Red
+| label4 = [[Odia language|Odia]] | value4 = 2.60 | color4 = gold
+| label5 = [[Urdu]] | value5 = 2.47  | color5 = green
+| label6 = [[Marwari language|Marwari]] | value6 = 1.44 | color6 = maroon
+| label7 = [[Bhojpuri language|Bhojpuri]] | value7 = 1.30 | color7 = goldenrod
+| label8 = [[Chodri language|Chodri]] | value8 = 1.01 | color8 = lightseagreen
+| label9 = Others | value9 =3.47 | color9 = grey
+}}
+
+At the time of the 2011 census, 60.06% of the population spoke [[Gujarati language|Gujarati]], 19.62% [[Hindi]], 8.03% [[Marathi language|Marathi]], 2.60% [[Odia language|Odia]], 2.47% [[Urdu]], 1.44% [[Marwari language|Marwari]], 1.30% [[Bhojpuri language|Bhojpuri]] and 1.01% [[Chodri language|Chodri]] as their first language.<ref name="language">{{cite web |title=Table C-16 Population by Mother Tongue: Gujarat |url=https://censusindia.gov.in/nada/index.php/catalog/10212/download/13324/DDW-C16-STMT-MDDS-2700.XLSX |website=censusindia.gov.in |publisher=[[Registrar General and Census Commissioner of India]]}}</ref>
+
+==Politics==
+{{transcluded section|source=15th Gujarat Assembly}}  
+{{#section:15th Gujarat Assembly|MLA Header}}
+{{#section:15th Gujarat Assembly|Surat district}}
+|}
+
+==Culture==
+
+Places of tourist interest in [[Surat]] include the beautiful beaches of [[Dumas Beach|Dumas]] and [[Ubhrat]], the [[Swaminarayan Mandir]], the [[Science Centre, Surat]], the village of Bardoli among many others.
+
+== Industry at a Glance ==
+{|class="wikitable"
+|+
+Industry and data
+!No
+!Head
+!Unit
+!Particulars
+|-
+!1
+|REGISTERED INDUSTRIAL UNIT
+|Number
+|52,252
+|-
+!2
+|TOTAL INDUSTRIAL UNIT
+|Number
+|52,252
+|-
+!3
+|REGISTERED MEDIUM & LARGE UNIT
+|Number
+|805
+|-
+!4
+|ESTIMATED AVERAGE NO. OF DAILY & WORKER EMPLOYED IN SMALL SCALE INDUSTRIES
+|Number
+|1,45,527
+|-
+!5
+|EMPLOYMENT IN LARGE & MEDIUM INDUSTRIES
+|Number
+|1,68,987
+|-
+!6
+|NO. OF INDUSTRIAL AREA
+|Number
+|10
+|-
+!7
+|TURNOVER OF SMALL SCALE INDUSTRIES
+|Rs. (in Lacs)
+|6,180
+|-
+!8
+|TURNOVER OF MEDIUM & LARGE SCALE INDUSTRIES
+|Rs. (in Lacs)
+|34,862
+|}
+The above details has been taken from ''Brief Industrial Profile of Surat District''<ref>{{Cite web|url=http://dcmsme.gov.in/dips/BIP%20SURAT_guj.pdf|title=Profile of Surat District}}</ref>
+
+==Notable personalities==
+
+* [[Narmadashankar Dave]] (1833–1886) Author, poet, scholar and public speaker. Born in [[Surat]].
+* [[Nuruddin ar-Raniri|Shaikh Randeri]] (a.k.a. Shaikh Raneri) was famous for spreading the Islamic faith to [[Indonesia]].
+* [[Navalram]] (1836–1888) Author and literary critic. Born in [[Surat]].
+* [[Ranjitram Mehta]] (1881–1917) Author. Born in [[Surat]].
+* [[Naval Hormusji Tata]] (1904–1989) Industrialist, Tata Family. Born in [[Surat]].
+* [[Gunvant Shah]] (1937– ) Author. Born in Rander, Surat.<ref>[http://www.deshvidesh.com/aboutgunvantshah.htm Basic Information about Gunvant Shah]</ref>
+* [[Hardik Pandya]] (1993–) Cricketer. Born in [[Choryasi, Surat]].
+* [[Wadia family]] Industrialists. From [[Surat]].
+
+==See also==
+*[[List of tourist attractions in Surat]]
+*[[Barbodhan]]
+*[[Raniamba]]
+*[[Udhana Taluka]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category}}
+* [https://surat.nic.in/ Official website]
+* [http://surat.gujarat.gov.in/ Collectorate site]
+* {{osmrelation-inline|1952514}}
+
+{{Geographic location
+|Centre    = Surat district
+|North     = [[Bharuch district]]
+|Northeast = [[Narmada district]]
+|East      = [[Tapi district]]
+|Southeast = 
+|South     = [[Navsari district]]
+|Southwest = ''[[Arabian Sea]]''
+|West      = 
+|Northwest = ''[[Gulf of Khambhat]]''
+}}
+
+{{Surat district}}
+{{Gujarat}}
+{{Authority control}}
+
+[[Category:Surat district| ]]
+[[Category:Districts of Gujarat]]
