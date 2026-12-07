@@ -25,7 +25,7 @@ These are the three highest-scoring cities, out of ten, whose 24-month P&L can p
 
 - **Surat** has the fastest growth of all ten cities and few PhonePe merchants per person, so there is room for a new soundbox. It is four hours from Mumbai.
 - **Ahmedabad** has the same strengths at a larger size and shares a state set-up with Surat (one GST registration, one language).
-- **Hyderabad** is the largest market on the list after Bengaluru, with the highest transactions per user. It is also the most crowded, so it goes last, once the playbook is proven.
+- **Hyderabad** is the largest market on the list after Bengaluru, with the highest transactions per user. It is also the most crowded of the three picks, so it goes last, once the playbook is proven.
 
 The choice holds when the weights change. With the same P&L test, Hyderabad is in the top three under all six weight sets I tried, and Surat and Ahmedabad under five of six. Bengaluru replaces one of them only if size is weighted heavily or the ease of operations score is dropped.
 

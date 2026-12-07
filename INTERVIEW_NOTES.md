@@ -66,7 +66,7 @@ If Surat churn runs above 3.5% a month for two months, sales cost goes above ₹
 It is built on PhonePe data and my own cost estimates. Pulse is about 45% of UPI, and its share varies by state. The cost inputs are reasoned estimates, not quotes. I have tried to make both visible: every assumption has a confidence level, and the plan is designed to replace the weak ones with real numbers within 90 days.
 
 **20. Why is Hyderabad last if it ranks first?**
-It is the most crowded market (151 PhonePe merchants per 1,000 people, against 66 in Surat), it costs more to run, and its city spreads over three districts. It is better to prove the playbook in Surat and Ahmedabad first.
+It is the most crowded of the three picks (151 PhonePe merchants per 1,000 people, against 66 in Surat), it costs more to run, and its city spreads over three districts. It is better to prove the playbook in Surat and Ahmedabad first.
 
 ## Guesstimates
 

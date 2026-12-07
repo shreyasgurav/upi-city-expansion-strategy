@@ -196,9 +196,9 @@ PAGE = """<!DOCTYPE html>
 <p class="sub">A portfolio case study using PhonePe Pulse district data (to {latest}), Census 2011 and an Excel model. The company is fictional; its prices and costs are assumptions.</p>
 
 <div class="card">
-<p><b>Answer: Hyderabad, Surat and Ahmedabad.</b> Open Surat first as a test, then Ahmedabad (same state, shared set-up), then Hyderabad (the biggest market, and the most cash).
+<p><b>Answer: Hyderabad, Surat and Ahmedabad.</b> Open Surat first as a test, then Ahmedabad (same state, shared set-up), then Hyderabad (a large market that needs the most cash).
 Each city covers its running costs within about 6 to 7 months in the Base case, but the money put in does not come back within 24 months.
-That only happens if price, churn or app take-up beat the Base case, so the plan comes with kill criteria.</p>
+It comes back sooner only if price, churn or app take-up beat the Base case, so the plan comes with kill criteria.</p>
 </div>
 
 <div class="kpis">

@@ -6,7 +6,7 @@ The company is live in Mumbai and Pune. These are the ten cities it could open n
 
 I started from the cities a Mumbai-based field-sales team could realistically reach, then kept a mix so the scorecard has real choices to make:
 
-- **Large metros** (Bengaluru, Hyderabad, Chennai): biggest markets, but the most crowded and the most expensive to run.
+- **Large metros** (Bengaluru, Hyderabad, Chennai): very large populations, but expensive to run. Bengaluru and Hyderabad are also the most crowded with PhonePe merchants.
 - **Gujarat** (Ahmedabad, Surat): close to Mumbai, many Mumbai traders have links there, fast growth.
 - **Large non-metro state capitals** (Jaipur, Lucknow): big populations, a new state to set up in.
 - **Mid-size cities with a strong trading base** (Indore, Nagpur, Nashik): cheaper to run. Nagpur and Nashik are in Maharashtra, so no new state set-up.
