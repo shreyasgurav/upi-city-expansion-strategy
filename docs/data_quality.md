@@ -14,7 +14,7 @@ I opened the cloned repo before writing any parser, because the folder layout ha
 | `data/map/transaction/hover/country/india/<year>/<q>.json` | Count and amount per state | checking the district sums |
 | `data/aggregated/transaction/country/india/state/<state>/<year>/<q>.json` | Count per state and payment type (P2P, Retail, Utility) | `state_quarter_txn_by_type.csv` |
 
-**Not in this release:** app opens, phone brands, and amounts by payment type. So the brief's "app opens per user" metric cannot be built. I used transactions per registered user per quarter as the engagement measure instead.
+**Not in this release:** app opens, phone brands, and amounts by payment type. So an "app opens per user" metric cannot be built. I used transactions per registered user per quarter as the engagement measure instead.
 
 **Pulse calls merchant payments "Retail".** In this repo "Retail" and "merchant payments" mean the same thing.
 
